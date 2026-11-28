@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T16:55:34+00:00",
+ "atualizado": "2026-11-28T19:54:55+00:00",
  "dia": "2026-11-28",
  "rotulo": "Sábado · 28 de novembro de 2026",
  "titulo": "Apostas de hoje",
@@ -256,22 +256,26 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,50",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Arouca vence o Rio Ave (0-0) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "15:30",
        "j": "Arouca vence o Rio Ave",
        "m": "Resultado final",
        "o": "1,67",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "no",
+       "x": "0-0"
       },
       {
        "h": "17:45",
        "j": "PSV Eindhoven vence o Go Ahead Eagles",
        "m": "Resultado final",
        "o": "1,19",
-       "comp": "Eredivisie"
+       "comp": "Eredivisie",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "19:45",
@@ -287,7 +291,7 @@
      "c": "t3",
      "total": "3,36",
      "e": "perdido",
-     "d": "Falhou: Dundee United vence o St Johnstone (2-7) · 0 certas, 2 por jogar",
+     "d": "Falhou: Dundee United vence o St Johnstone (2-7) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "15:00",
@@ -303,7 +307,9 @@
        "j": "Estugarda–Eintracht Frankfurt",
        "m": "Dupla hipótese: Estugarda ou empate",
        "o": "1,25",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "2-2"
       },
       {
        "h": "20:30",
@@ -9326,10 +9332,10 @@
   }
  ],
  "estatisticas": {
-  "decididos": 247,
+  "decididos": 248,
   "ganhos": 131,
-  "pernas": 462,
-  "pernas_ok": 330,
+  "pernas": 465,
+  "pernas_ok": 332,
   "dias": 66,
   "odd_media": "1,38",
   "tipos": [
@@ -9342,10 +9348,10 @@
    },
    {
     "ok": 34,
-    "dec": 61,
-    "pct": 56,
+    "dec": 62,
+    "pct": 55,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 24,
@@ -9364,9 +9370,9 @@
   ],
   "mercados": [
    {
-    "ok": 164,
-    "dec": 258,
-    "pct": 64,
+    "ok": 165,
+    "dec": 260,
+    "pct": 63,
     "nome": "Resultado final"
    },
    {
@@ -9434,6 +9440,12 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Benfica ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
+    "nome": "Dupla hipótese: Estugarda ou empate"
    },
    {
     "ok": 1,
@@ -10099,12 +10111,6 @@
     "ok": 0,
     "dec": 1,
     "pct": 0,
-    "nome": "Dupla hipótese: Estugarda ou empate"
-   },
-   {
-    "ok": 0,
-    "dec": 1,
-    "pct": 0,
     "nome": "Dupla hipótese: Brest ou empate"
    },
    {
@@ -10152,8 +10158,8 @@
   ],
   "faixas": [
    {
-    "ok": 172,
-    "dec": 208,
+    "ok": 174,
+    "dec": 210,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -10165,7 +10171,7 @@
    },
    {
     "ok": 70,
-    "dec": 136,
+    "dec": 137,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
@@ -10173,10 +10179,10 @@
   "por_dia": [
    {
     "ok": 0,
-    "dec": 2,
+    "dec": 3,
     "pct": 0,
     "nome": "Sábado, 28 de novembro",
-    "pend": 2
+    "pend": 1
    },
    {
     "ok": 1,
