@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,25",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0) · 0 certas",
     "legs": [
      {
       "h": "14:30",
       "j": "Bayern Munique vence o Hamburger SV",
       "m": "Resultado final",
       "o": "1,25",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "no",
+      "x": "0-0"
      }
     ]
    },
@@ -53,15 +55,17 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,36",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Dundee United vence o St Johnstone (2-7) · 0 certas, 2 por jogar",
     "legs": [
      {
       "h": "15:00",
       "j": "Dundee United vence o St Johnstone",
       "m": "Resultado final",
       "o": "1,60",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "no",
+      "x": "2-7"
      },
      {
       "h": "17:30",
@@ -357,8 +361,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,61",
-    "e": "nao verificado",
-    "d": "2 de 4 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0) · 0 certas, 3 por jogar",
     "legs": [
      {
       "h": "14:30",
@@ -366,7 +370,9 @@
       "j": "Bayern Munique vence o Hamburger SV",
       "m": "Resultado final",
       "o": "1,21",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "no",
+      "x": "0-0"
      },
      {
       "h": "19:45",
@@ -504,7 +510,7 @@
     "c": "t4",
     "total": "3,09",
     "e": "perdido",
-    "d": "Falhou: Groningen vence o Willem II (1-1) · 2 certas, 1 por jogar",
+    "d": "Falhou: Groningen vence o Willem II (1-1); Bayern Munique vence o Hamburger SV (0-0) · 2 certas",
     "legs": [
      {
       "h": "00:00",
@@ -542,7 +548,9 @@
       "j": "Bayern Munique vence o Hamburger SV",
       "m": "Resultado final",
       "o": "1,21",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "no",
+      "x": "0-0"
      }
     ]
    }

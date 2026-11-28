@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27T23:22:38+00:00",
+ "atualizado": "2026-11-28T16:55:34+00:00",
  "dia": "2026-11-28",
  "rotulo": "Sábado · 28 de novembro de 2026",
  "titulo": "Apostas de hoje",
@@ -238,15 +238,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,25",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0) · 0 certas",
      "legs": [
       {
        "h": "14:30",
        "j": "Bayern Munique vence o Hamburger SV",
        "m": "Resultado final",
        "o": "1,25",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "no",
+       "x": "0-0"
       }
      ]
     },
@@ -284,15 +286,17 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,36",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Dundee United vence o St Johnstone (2-7) · 0 certas, 2 por jogar",
      "legs": [
       {
        "h": "15:00",
        "j": "Dundee United vence o St Johnstone",
        "m": "Resultado final",
        "o": "1,60",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "2-7"
       },
       {
        "h": "17:30",
@@ -588,8 +592,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "1,61",
-     "e": "nao verificado",
-     "d": "2 de 4 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0) · 0 certas, 3 por jogar",
      "legs": [
       {
        "h": "14:30",
@@ -597,7 +601,9 @@
        "j": "Bayern Munique vence o Hamburger SV",
        "m": "Resultado final",
        "o": "1,21",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "no",
+       "x": "0-0"
       },
       {
        "h": "19:45",
@@ -735,7 +741,7 @@
      "c": "t4",
      "total": "3,09",
      "e": "perdido",
-     "d": "Falhou: Groningen vence o Willem II (1-1) · 2 certas, 1 por jogar",
+     "d": "Falhou: Groningen vence o Willem II (1-1); Bayern Munique vence o Hamburger SV (0-0) · 2 certas",
      "legs": [
       {
        "h": "00:00",
@@ -773,7 +779,9 @@
        "j": "Bayern Munique vence o Hamburger SV",
        "m": "Resultado final",
        "o": "1,21",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "no",
+       "x": "0-0"
       }
      ]
     }
@@ -9318,19 +9326,19 @@
   }
  ],
  "estatisticas": {
-  "decididos": 244,
+  "decididos": 247,
   "ganhos": 131,
-  "pernas": 460,
+  "pernas": 462,
   "pernas_ok": 330,
   "dias": 66,
   "odd_media": "1,38",
   "tipos": [
    {
     "ok": 52,
-    "dec": 62,
-    "pct": 84,
+    "dec": 63,
+    "pct": 83,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 34,
@@ -9341,23 +9349,23 @@
    },
    {
     "ok": 24,
-    "dec": 60,
-    "pct": 40,
+    "dec": 61,
+    "pct": 39,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 21,
-    "dec": 61,
+    "dec": 62,
     "pct": 34,
     "nome": "Múltipla dos próximos dias",
-    "pend": 4
+    "pend": 3
    }
   ],
   "mercados": [
    {
     "ok": 164,
-    "dec": 256,
+    "dec": 258,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -10145,7 +10153,7 @@
   "faixas": [
    {
     "ok": 172,
-    "dec": 207,
+    "dec": 208,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -10157,18 +10165,18 @@
    },
    {
     "ok": 70,
-    "dec": 135,
-    "pct": 52,
+    "dec": 136,
+    "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
     "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "dec": 2,
+    "pct": 0,
     "nome": "Sábado, 28 de novembro",
-    "pend": 4
+    "pend": 2
    },
    {
     "ok": 1,
@@ -10179,10 +10187,10 @@
    },
    {
     "ok": 3,
-    "dec": 3,
-    "pct": 100,
+    "dec": 4,
+    "pct": 75,
     "nome": "Quinta-feira, 26 de novembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 1,
