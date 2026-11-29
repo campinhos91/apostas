@@ -229,7 +229,7 @@
     "c": "t4",
     "total": "2,37",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
@@ -237,7 +237,9 @@
       "j": "Everton–Liverpool",
       "m": "Dupla hipótese: Liverpool ou empate",
       "o": "1,19",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "17:00",

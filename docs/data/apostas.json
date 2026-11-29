@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T23:24:38+00:00",
+ "atualizado": "2026-11-29T13:55:01+00:00",
  "dia": "2026-11-29",
  "rotulo": "Domingo · 29 de novembro de 2026",
  "titulo": "Apostas de hoje",
@@ -29,7 +29,7 @@
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 4 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -464,7 +464,7 @@
      "c": "t4",
      "total": "2,37",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "12:00",
@@ -472,7 +472,9 @@
        "j": "Everton–Liverpool",
        "m": "Dupla hipótese: Liverpool ou empate",
        "o": "1,19",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "17:00",
@@ -9479,8 +9481,8 @@
  "estatisticas": {
   "decididos": 249,
   "ganhos": 131,
-  "pernas": 468,
-  "pernas_ok": 333,
+  "pernas": 469,
+  "pernas_ok": 334,
   "dias": 67,
   "odd_media": "1,38",
   "tipos": [
@@ -9591,6 +9593,12 @@
     "dec": 2,
     "pct": 50,
     "nome": "Dupla hipótese: Estugarda ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Liverpool ou empate"
    },
    {
     "ok": 1,
@@ -9777,12 +9785,6 @@
     "dec": 1,
     "pct": 100,
     "nome": "Dupla hipótese: Besiktas ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
-    "nome": "Dupla hipótese: Liverpool ou empate"
    },
    {
     "ok": 1,
@@ -10303,9 +10305,9 @@
   ],
   "faixas": [
    {
-    "ok": 174,
-    "dec": 211,
-    "pct": 82,
+    "ok": 175,
+    "dec": 212,
+    "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
