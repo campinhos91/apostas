@@ -1,5 +1,120 @@
 [
  {
+  "dia": "2026-11-30",
+  "rotulo": "Segunda-feira · 30 de novembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,17",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:15",
+      "j": "Benfica vence o Famalicão",
+      "m": "Resultado final",
+      "o": "1,17",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,66",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "17:30",
+      "j": "Lecce–Atalanta",
+      "m": "Dupla hipótese: Atalanta ou empate",
+      "o": "1,21",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "19:45",
+      "j": "Cagliari–Milan",
+      "m": "Dupla hipótese: Milan ou empate",
+      "o": "1,17",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:15",
+      "j": "Benfica vence o Famalicão",
+      "m": "Resultado final",
+      "o": "1,17",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,42",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "17:30",
+      "j": "Atalanta vence o Lecce",
+      "m": "Resultado final",
+      "o": "1,75",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "19:45",
+      "j": "Milan vence o Cagliari",
+      "m": "Resultado final",
+      "o": "1,67",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:15",
+      "j": "Benfica vence o Famalicão",
+      "m": "Resultado final",
+      "o": "1,17",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,83",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:30",
+      "d": "QUA",
+      "j": "Manchester City vence o Leeds",
+      "m": "Resultado final",
+      "o": "1,61",
+      "comp": "Premier League"
+     },
+     {
+      "h": "19:30",
+      "d": "QUA",
+      "j": "Chelsea vence o Crystal Palace",
+      "m": "Resultado final",
+      "o": "1,53",
+      "comp": "Premier League"
+     },
+     {
+      "h": "19:30",
+      "d": "SEX",
+      "j": "Bayern Munique vence o Paderborn",
+      "m": "Resultado final",
+      "o": "1,15",
+      "comp": "Bundesliga"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-11-29",
   "rotulo": "Domingo · 29 de novembro de 2026",
   "boletins": [
@@ -97,8 +212,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,82",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "19:30",
