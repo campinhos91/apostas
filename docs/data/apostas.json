@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T13:55:01+00:00",
+ "atualizado": "2026-11-29T16:54:47+00:00",
  "dia": "2026-11-29",
  "rotulo": "Domingo · 29 de novembro de 2026",
  "titulo": "Apostas de hoje",
@@ -258,15 +258,17 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,35",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
      "legs": [
       {
        "h": "14:00",
        "j": "Napoli vence o Sassuolo",
        "m": "Resultado final",
        "o": "1,61",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "0-0"
       },
       {
        "h": "16:30",
@@ -288,15 +290,17 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,34",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
      "legs": [
       {
        "h": "14:00",
        "j": "Napoli vence o Sassuolo",
        "m": "Resultado final",
        "o": "1,61",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "0-0"
       },
       {
        "h": "16:30",
@@ -9479,9 +9483,9 @@
   }
  ],
  "estatisticas": {
-  "decididos": 249,
+  "decididos": 251,
   "ganhos": 131,
-  "pernas": 469,
+  "pernas": 470,
   "pernas_ok": 334,
   "dias": 67,
   "odd_media": "1,38",
@@ -9495,17 +9499,17 @@
    },
    {
     "ok": 34,
-    "dec": 62,
-    "pct": 55,
+    "dec": 63,
+    "pct": 54,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 24,
-    "dec": 61,
+    "dec": 62,
     "pct": 39,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 21,
@@ -9518,7 +9522,7 @@
   "mercados": [
    {
     "ok": 166,
-    "dec": 262,
+    "dec": 263,
     "pct": 63,
     "nome": "Resultado final"
    },
@@ -10318,18 +10322,18 @@
    },
    {
     "ok": 70,
-    "dec": 138,
-    "pct": 51,
+    "dec": 139,
+    "pct": 50,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
     "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "dec": 2,
+    "pct": 0,
     "nome": "Domingo, 29 de novembro",
-    "pend": 4
+    "pend": 2
    },
    {
     "ok": 0,

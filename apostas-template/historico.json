@@ -23,15 +23,17 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,35",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
     "legs": [
      {
       "h": "14:00",
       "j": "Napoli vence o Sassuolo",
       "m": "Resultado final",
       "o": "1,61",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "no",
+      "x": "0-0"
      },
      {
       "h": "16:30",
@@ -53,15 +55,17 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,34",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
     "legs": [
      {
       "h": "14:00",
       "j": "Napoli vence o Sassuolo",
       "m": "Resultado final",
       "o": "1,61",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "no",
+      "x": "0-0"
      },
      {
       "h": "16:30",
