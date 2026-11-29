@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,17",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Roma vence o Monza (4-0)",
     "legs": [
      {
       "h": "17:00",
       "j": "Roma vence o Monza",
       "m": "Resultado final",
       "o": "1,17",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    },
@@ -24,7 +26,7 @@
     "c": "t2",
     "total": "2,35",
     "e": "perdido",
-    "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
+    "d": "Falhou: Napoli vence o Sassuolo (0-0) · 2 certas",
     "legs": [
      {
       "h": "14:00",
@@ -40,14 +42,18 @@
       "j": "Arsenal–Manchester City",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,25",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-2"
      },
      {
       "h": "17:00",
       "j": "Roma vence o Monza",
       "m": "Resultado final",
       "o": "1,17",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    },
@@ -56,7 +62,7 @@
     "c": "t3",
     "total": "3,34",
     "e": "perdido",
-    "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
+    "d": "Falhou: Napoli vence o Sassuolo (0-0); Hoffenheim vence o Augsburgo (0-4) · 1 certa",
     "legs": [
      {
       "h": "14:00",
@@ -72,14 +78,18 @@
       "j": "Arsenal–Manchester City",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,25",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-2"
      },
      {
       "h": "16:30",
       "j": "Hoffenheim vence o Augsburgo",
       "m": "Resultado final",
       "o": "1,66",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "no",
+      "x": "0-4"
      }
     ]
    },
@@ -233,7 +243,7 @@
     "c": "t4",
     "total": "2,37",
     "e": "nao verificado",
-    "d": "1 de 4 pernas certas até agora",
+    "d": "2 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
@@ -251,7 +261,9 @@
       "j": "Roma vence o Monza",
       "m": "Resultado final",
       "o": "1,16",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "4-0"
      },
      {
       "h": "20:15",
@@ -372,7 +384,7 @@
     "c": "t4",
     "total": "1,43",
     "e": "perdido",
-    "d": "Falhou: Real Madrid–Alavés (1-2) · 0 certas, 3 por jogar",
+    "d": "Falhou: Real Madrid–Alavés (1-2) · 2 certas, 1 por jogar",
     "legs": [
      {
       "h": "20:00",
@@ -390,7 +402,9 @@
       "j": "Roma–Monza",
       "m": "Dupla hipótese: Roma ou empate",
       "o": "1,04",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "4-0"
      },
      {
       "h": "16:30",
@@ -398,7 +412,9 @@
       "j": "Arsenal–Manchester City",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,24",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-2"
      },
      {
       "h": "20:15",
@@ -511,7 +527,7 @@
     "c": "t4",
     "total": "1,61",
     "e": "perdido",
-    "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0); Real Madrid–Alavés (1-2) · 1 certa, 1 por jogar",
+    "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0); Real Madrid–Alavés (1-2) · 2 certas",
     "legs": [
      {
       "h": "14:30",
@@ -549,7 +565,9 @@
       "j": "Roma–Monza",
       "m": "Dupla hipótese: Roma ou empate",
       "o": "1,03",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T16:54:47+00:00",
+ "atualizado": "2026-11-29T19:55:10+00:00",
  "dia": "2026-11-29",
  "rotulo": "Domingo · 29 de novembro de 2026",
  "titulo": "Apostas de hoje",
@@ -29,7 +29,7 @@
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "1 de 4 pernas certas até agora"
+   "d": "2 de 4 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -242,15 +242,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,17",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Roma vence o Monza (4-0)",
      "legs": [
       {
        "h": "17:00",
        "j": "Roma vence o Monza",
        "m": "Resultado final",
        "o": "1,17",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "4-0"
       }
      ]
     },
@@ -259,7 +261,7 @@
      "c": "t2",
      "total": "2,35",
      "e": "perdido",
-     "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
+     "d": "Falhou: Napoli vence o Sassuolo (0-0) · 2 certas",
      "legs": [
       {
        "h": "14:00",
@@ -275,14 +277,18 @@
        "j": "Arsenal–Manchester City",
        "m": "Dupla hipótese: Arsenal ou empate",
        "o": "1,25",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-2"
       },
       {
        "h": "17:00",
        "j": "Roma vence o Monza",
        "m": "Resultado final",
        "o": "1,17",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "4-0"
       }
      ]
     },
@@ -291,7 +297,7 @@
      "c": "t3",
      "total": "3,34",
      "e": "perdido",
-     "d": "Falhou: Napoli vence o Sassuolo (0-0) · 0 certas, 2 por jogar",
+     "d": "Falhou: Napoli vence o Sassuolo (0-0); Hoffenheim vence o Augsburgo (0-4) · 1 certa",
      "legs": [
       {
        "h": "14:00",
@@ -307,14 +313,18 @@
        "j": "Arsenal–Manchester City",
        "m": "Dupla hipótese: Arsenal ou empate",
        "o": "1,25",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-2"
       },
       {
        "h": "16:30",
        "j": "Hoffenheim vence o Augsburgo",
        "m": "Resultado final",
        "o": "1,66",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "no",
+       "x": "0-4"
       }
      ]
     },
@@ -468,7 +478,7 @@
      "c": "t4",
      "total": "2,37",
      "e": "nao verificado",
-     "d": "1 de 4 pernas certas até agora",
+     "d": "2 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "12:00",
@@ -486,7 +496,9 @@
        "j": "Roma vence o Monza",
        "m": "Resultado final",
        "o": "1,16",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "20:15",
@@ -607,7 +619,7 @@
      "c": "t4",
      "total": "1,43",
      "e": "perdido",
-     "d": "Falhou: Real Madrid–Alavés (1-2) · 0 certas, 3 por jogar",
+     "d": "Falhou: Real Madrid–Alavés (1-2) · 2 certas, 1 por jogar",
      "legs": [
       {
        "h": "20:00",
@@ -625,7 +637,9 @@
        "j": "Roma–Monza",
        "m": "Dupla hipótese: Roma ou empate",
        "o": "1,04",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "16:30",
@@ -633,7 +647,9 @@
        "j": "Arsenal–Manchester City",
        "m": "Dupla hipótese: Arsenal ou empate",
        "o": "1,24",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-2"
       },
       {
        "h": "20:15",
@@ -746,7 +762,7 @@
      "c": "t4",
      "total": "1,61",
      "e": "perdido",
-     "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0); Real Madrid–Alavés (1-2) · 1 certa, 1 por jogar",
+     "d": "Falhou: Bayern Munique vence o Hamburger SV (0-0); Real Madrid–Alavés (1-2) · 2 certas",
      "legs": [
       {
        "h": "14:30",
@@ -784,7 +800,9 @@
        "j": "Roma–Monza",
        "m": "Dupla hipótese: Roma ou empate",
        "o": "1,03",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "4-0"
       }
      ]
     }
@@ -9483,19 +9501,19 @@
   }
  ],
  "estatisticas": {
-  "decididos": 251,
-  "ganhos": 131,
-  "pernas": 470,
-  "pernas_ok": 334,
+  "decididos": 252,
+  "ganhos": 132,
+  "pernas": 474,
+  "pernas_ok": 337,
   "dias": 67,
   "odd_media": "1,38",
   "tipos": [
    {
-    "ok": 52,
-    "dec": 63,
+    "ok": 53,
+    "dec": 64,
     "pct": 83,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 34,
@@ -9521,8 +9539,8 @@
   ],
   "mercados": [
    {
-    "ok": 166,
-    "dec": 263,
+    "ok": 167,
+    "dec": 265,
     "pct": 63,
     "nome": "Resultado final"
    },
@@ -9548,6 +9566,12 @@
     "ok": 4,
     "dec": 4,
     "pct": 100,
+    "nome": "Dupla hipótese: Arsenal ou empate"
+   },
+   {
+    "ok": 4,
+    "dec": 4,
+    "pct": 100,
     "nome": "Dupla hipótese: Inter ou empate"
    },
    {
@@ -9560,6 +9584,12 @@
     "ok": 3,
     "dec": 3,
     "pct": 100,
+    "nome": "Dupla hipótese: Roma ou empate"
+   },
+   {
+    "ok": 3,
+    "dec": 3,
+    "pct": 100,
     "nome": "Dupla hipótese: Bournemouth ou empate"
    },
    {
@@ -9567,12 +9597,6 @@
     "dec": 3,
     "pct": 67,
     "nome": "Dupla hipótese: Sporting ou empate"
-   },
-   {
-    "ok": 3,
-    "dec": 3,
-    "pct": 100,
-    "nome": "Dupla hipótese: Arsenal ou empate"
    },
    {
     "ok": 3,
@@ -9693,12 +9717,6 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
-   },
-   {
-    "ok": 2,
-    "dec": 2,
-    "pct": 100,
-    "nome": "Dupla hipótese: Roma ou empate"
    },
    {
     "ok": 1,
@@ -10309,8 +10327,8 @@
   ],
   "faixas": [
    {
-    "ok": 175,
-    "dec": 212,
+    "ok": 178,
+    "dec": 215,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -10322,18 +10340,18 @@
    },
    {
     "ok": 70,
-    "dec": 139,
+    "dec": 140,
     "pct": 50,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
-    "ok": 0,
-    "dec": 2,
-    "pct": 0,
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
     "nome": "Domingo, 29 de novembro",
-    "pend": 2
+    "pend": 1
    },
    {
     "ok": 0,
