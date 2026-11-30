@@ -5,17 +5,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Benfica vence o Famalicão (4-0)"
+   "d": "Todas as pernas certas: Roma vence o Monza (4-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)"
+   "e": "perdido",
+   "d": "Falhou: Napoli vence o Sassuolo (0-0) · 2 certas"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)"
+   "e": "perdido",
+   "d": "Falhou: Napoli vence o Sassuolo (0-0); Hoffenheim vence o Augsburgo (0-4) · 1 certa"
   },
   {
    "t": "Múltipla dos próximos dias",

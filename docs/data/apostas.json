@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T23:26:55+00:00",
+ "atualizado": "2026-11-30T23:55:09+00:00",
  "dia": "2026-12-01",
  "rotulo": "Terça-feira · 1 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,17 +14,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Benfica vence o Famalicão (4-0)"
+   "d": "Todas as pernas certas: Roma vence o Monza (4-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)"
+   "e": "perdido",
+   "d": "Falhou: Napoli vence o Sassuolo (0-0) · 2 certas"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)"
+   "e": "perdido",
+   "d": "Falhou: Napoli vence o Sassuolo (0-0); Hoffenheim vence o Augsburgo (0-4) · 1 certa"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -332,7 +332,7 @@
      "c": "t1",
      "total": "1,17",
      "e": "ganho",
-     "d": "Todas as pernas certas: Benfica vence o Famalicão (4-0)",
+     "d": "Todas as pernas certas: Roma vence o Monza (4-0)",
      "legs": [
       {
        "h": "20:15",
@@ -695,8 +695,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,37",
-     "e": "nao verificado",
-     "d": "3 de 4 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Braga vence o Casa Pia (1-1) · 3 certas",
      "legs": [
       {
        "h": "12:00",
@@ -734,7 +734,9 @@
        "j": "Braga vence o Casa Pia",
        "m": "Resultado final",
        "o": "1,47",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "no",
+       "x": "1-1"
       }
      ]
     }
@@ -839,7 +841,7 @@
      "c": "t4",
      "total": "1,43",
      "e": "perdido",
-     "d": "Falhou: Real Madrid–Alavés (1-2) · 2 certas, 1 por jogar",
+     "d": "Falhou: Real Madrid–Alavés (1-2) · 3 certas",
      "legs": [
       {
        "h": "20:00",
@@ -877,7 +879,9 @@
        "j": "Casa Pia–Braga",
        "m": "Dupla hipótese: Braga ou empate",
        "o": "1,09",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "1-1"
       }
      ]
     }
@@ -9721,10 +9725,10 @@
   }
  ],
  "estatisticas": {
-  "decididos": 255,
+  "decididos": 256,
   "ganhos": 135,
-  "pernas": 479,
-  "pernas_ok": 342,
+  "pernas": 481,
+  "pernas_ok": 343,
   "dias": 69,
   "odd_media": "1,38",
   "tipos": [
@@ -9751,16 +9755,16 @@
    },
    {
     "ok": 21,
-    "dec": 63,
+    "dec": 64,
     "pct": 33,
     "nome": "Múltipla dos próximos dias",
-    "pend": 5
+    "pend": 4
    }
   ],
   "mercados": [
    {
     "ok": 170,
-    "dec": 268,
+    "dec": 269,
     "pct": 63,
     "nome": "Resultado final"
    },
@@ -9865,6 +9869,12 @@
     "dec": 2,
     "pct": 50,
     "nome": "Dupla hipótese: Real Madrid ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
+    "nome": "Dupla hipótese: Braga ou empate"
    },
    {
     "ok": 1,
@@ -10500,12 +10510,6 @@
     "ok": 0,
     "dec": 1,
     "pct": 0,
-    "nome": "Dupla hipótese: Braga ou empate"
-   },
-   {
-    "ok": 0,
-    "dec": 1,
-    "pct": 0,
     "nome": "Dupla hipótese: Brest ou empate"
    },
    {
@@ -10547,8 +10551,8 @@
   ],
   "faixas": [
    {
-    "ok": 181,
-    "dec": 218,
+    "ok": 182,
+    "dec": 219,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -10560,8 +10564,8 @@
    },
    {
     "ok": 72,
-    "dec": 142,
-    "pct": 51,
+    "dec": 143,
+    "pct": 50,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -10589,10 +10593,10 @@
    },
    {
     "ok": 0,
-    "dec": 3,
+    "dec": 4,
     "pct": 0,
     "nome": "Sábado, 28 de novembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 1,
