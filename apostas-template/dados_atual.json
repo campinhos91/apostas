@@ -1,21 +1,21 @@
 {
- "data": "Segunda-feira · 30 de novembro de 2026",
+ "data": "Terça-feira · 1 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "ontem": [
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Roma vence o Monza (4-0)"
+   "d": "Todas as pernas certas: Benfica vence o Famalicão (4-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: Napoli vence o Sassuolo (0-0) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Napoli vence o Sassuolo (0-0); Hoffenheim vence o Augsburgo (0-4) · 1 certa"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -29,7 +29,7 @@
    "t": "Aposta simples segura",
    "risco": "baixo",
    "legs": [
-    {"h": "20:15", "j": "Benfica vence o Famalicão", "m": "Resultado final", "o": "1,17", "comp": "Liga Portugal Betclic"}
+    {"h": "20:00", "j": "Coventry–Ipswich", "m": "Mais de 1,5 golos", "o": "1,18", "comp": "Premier League"}
    ]
   },
   {
@@ -37,9 +37,8 @@
    "t": "Múltipla segura",
    "risco": "médio",
    "legs": [
-    {"h": "17:30", "j": "Lecce–Atalanta", "m": "Dupla hipótese: Atalanta ou empate", "o": "1,21", "comp": "Superliga (Itália)"},
-    {"h": "19:45", "j": "Cagliari–Milan", "m": "Dupla hipótese: Milan ou empate", "o": "1,17", "comp": "Superliga (Itália)"},
-    {"h": "20:15", "j": "Benfica vence o Famalicão", "m": "Resultado final", "o": "1,17", "comp": "Liga Portugal Betclic"}
+    {"h": "20:00", "j": "Cartagena–Elche", "m": "Dupla hipótese: Elche ou empate", "o": "1,27", "comp": "Taça de Rei de Espanha"},
+    {"h": "20:00", "j": "Coventry–Ipswich", "m": "Mais de 1,5 golos", "o": "1,18", "comp": "Premier League"}
    ]
   },
   {
@@ -48,9 +47,9 @@
    "risco": "alto",
    "extra": "falhar uma perde tudo",
    "legs": [
-    {"h": "17:30", "j": "Atalanta vence o Lecce", "m": "Resultado final", "o": "1,75", "comp": "Superliga (Itália)"},
-    {"h": "19:45", "j": "Milan vence o Cagliari", "m": "Resultado final", "o": "1,67", "comp": "Superliga (Itália)"},
-    {"h": "20:15", "j": "Benfica vence o Famalicão", "m": "Resultado final", "o": "1,17", "comp": "Liga Portugal Betclic"}
+    {"h": "18:30", "j": "Huesca–Girona", "m": "Dupla hipótese: Girona ou empate", "o": "1,20", "comp": "Taça de Rei de Espanha"},
+    {"h": "20:00", "j": "Cartagena–Elche", "m": "Dupla hipótese: Elche ou empate", "o": "1,27", "comp": "Taça de Rei de Espanha"},
+    {"h": "20:00", "j": "Coventry–Ipswich", "m": "Mais de 1,5 golos", "o": "1,18", "comp": "Premier League"}
    ]
   }
  ],
@@ -61,20 +60,26 @@
    "risco": "médio",
    "legs": [
     {"h": "19:30", "d": "QUA", "j": "Manchester City vence o Leeds", "m": "Resultado final", "o": "1,61", "comp": "Premier League"},
-    {"h": "19:30", "d": "QUA", "j": "Chelsea vence o Crystal Palace", "m": "Resultado final", "o": "1,53", "comp": "Premier League"},
-    {"h": "19:30", "d": "SEX", "j": "Bayern Munique vence o Paderborn", "m": "Resultado final", "o": "1,15", "comp": "Bundesliga"}
+    {"h": "19:30", "d": "SEX", "j": "Bayern Munique vence o Paderborn", "m": "Resultado final", "o": "1,17", "comp": "Bundesliga"},
+    {"h": "20:15", "d": "SEX", "j": "Sporting vence o Marítimo", "m": "Resultado final", "o": "1,17", "comp": "Liga Portugal Betclic"}
    ]
   }
  ],
- "amanha": [],
+ "amanha": [
+  {"h": "20:15", "d": "QUA", "j": "Aston Villa vence o Everton", "m": "Resultado final", "o": "1,91", "comp": "Premier League", "n": "Modelo dá 47% à Aston Villa (fair 2,14), alinhado com a odd; Villa venceu 5 dos últimos 8 confrontos diretos e só perdeu 1."},
+  {"h": "20:15", "d": "QUA", "j": "Newcastle vence o Manchester United", "m": "Resultado final", "o": "2,22", "comp": "Premier League", "n": "Modelo dá 45% ao Newcastle (fair 2,22), exatamente igual à odd; Newcastle venceu 5 dos últimos 8 confrontos diretos com o United."},
+  {"h": "20:15", "d": "QUA", "j": "Arsenal vence o Brentford", "m": "Resultado final", "o": "1,88", "comp": "Premier League", "n": "Modelo dá 48% ao Arsenal fora (fair 2,07), perto dos 53% implícitos pela odd; só 1 derrota do Arsenal em 8 confrontos diretos."},
+  {"h": "20:30", "d": "QUA", "j": "Barcelona vence o Atlético Madrid", "m": "Resultado final", "o": "1,37", "comp": "La Liga", "n": "Barcelona 34V1E5D em casa nas últimas 2 épocas (+2,5 golos em 75% dos jogos); modelo dá 60% (fair 1,66) contra os 73% implícitos pela odd, por isso fica só na previsão."}
+ ],
  "fora": [
-  ["Casa Pia–Braga (1,48 Braga)", "Modelo dá 55% a Braga (fair 1,81) contra os 67% implícitos pela odd; diferença grande, tratado como duvidoso"],
-  ["Espanhol–Getafe (1,86)", "Modelo dá 47% ao Espanhol (fair 2,14) contra os 54% implícitos pela odd; diferença moderada, preferiram-se jogos mais alinhados para os boletins de hoje"],
-  ["Craiova–Dinamo Bucareste (1,61)", "Sem dados históricos para a Primeira Liga (Roménia) nesta execução"],
-  ["Real Sociedad–Real Madrid (1,37 Real Madrid)", "Modelo dá só 54% ao Real Madrid (fair 1,85) contra os 73% implícitos pela odd; diferença grande, tratado como duvidoso"],
-  ["Toulouse–PSG (1,42 PSG)", "PSG domina fora (24V6E5D, forma VVVVVV) mas o modelo só lhe dá 53% (fair 1,89) contra os 70% implícitos pela odd; diferença grande"],
-  ["Sheffield United–West Ham", "Sem favorito claro no modelo (41%/25%/33%); West Ham só tem 9 jogos fora nos dados"],
-  ["Coventry–Ipswich", "Coventry só tem 11 jogos recentes nos dados (AVISO de amostra pequena); modelo quase equilibrado (51%/24%/25%)"],
-  ["Cobertura da Betclic", "betclic.pt deu as listas de jogos em todas as competições consultadas (Liga Portugal Betclic, Premier League, La Liga, Superliga (Itália), Bundesliga, Ligue 1, Eredivisie, Championship, Escócia, Argélia, Sérvia, Equador, Argentina, Chile, Colômbia, Roménia, Arábia Saudita, México, Brasil); as páginas de jogo individuais deram 403 e foram lidas em betclic.com. Liga Europa (próxima jornada só a 10/12) e Liga dos Campeões (só a 08/12) ficaram fora da janela de hoje/próximos dias. Jogos da Argélia, Sérvia e Equador (Mushuc Runa) ficaram de fora por não terem dados históricos fiáveis; os jogos de hoje de Argentina (Boca-Gimnasia) e Colômbia/Chile já tinham começado ou estavam a começar no momento da recolha; a Liga MX (Chivas-Pachuca, Cruz Azul-León, madrugada de hoje) não é competição autorizada."]
+  ["Real Sociedad–Real Madrid (1,42 Real Madrid)", "Modelo dá só 54% ao Real Madrid (fair 1,85) contra os 73% implícitos pela odd; diferença grande, tratado como duvidoso"],
+  ["Albacete–Las Palmas (1,91 Albacete)", "Modelo dá só 36% ao Albacete em casa (fair 2,77) contra os 52% implícitos pela odd; diferença grande, tratado como duvidoso"],
+  ["Liverpool–Sunderland (1,27 Liverpool)", "Modelo dá só 61% ao Liverpool (fair 1,65) contra os 79% implícitos pela odd; diferença grande"],
+  ["Dundee–Celtic (1,29 Celtic)", "Modelo dá só 61% ao Celtic fora (fair 1,63) contra os 78% implícitos pela odd; diferença grande"],
+  ["Huesca–Girona, resultado direto (1,82 Girona)", "Modelo dá só 44% ao Girona (fair 2,26) contra os 55% implícitos pela odd; diferença moderada, preferida a dupla hipótese no boletim"],
+  ["Antequera–Levante, Reus–Racing Santander, Ponferradina–FC Andorra, CE Europa–Rayo Vallecano, Gimnástica Torrelavega–Alavés, CD Extremadura–Bétis, Numância–Athletic Bilbao (Taça de Rei de Espanha)", "Equipas da casa de divisões não cobertas pelos dados históricos (sem dados fiáveis)"],
+  ["Olympique Akbou–CR Témouchent, JS Saoura–JS Kabylie, ES Ben Aknoun–MC Oran (Primeira Liga Argélia)", "Sem dados de épocas passadas no modelo; a pesquisa só deu resultados antigos e contraditórios, sem confiança"],
+  ["Metalac GM–Vozdovac (Sérvia)", "Jogo da 2ª divisão (Prva Liga), fora da Primeira Liga (Sérvia) autorizada"],
+  ["Cobertura da Betclic", "betclic.pt deu as listas de jogos em cerca de 40 competições (Liga Portugal Betclic, Premier League, Championship, League One, La Liga, Taça de Rei de Espanha, Serie A, Bundesliga, 3.Liga, Ligue 1, Ligue 2, Eredivisie, Escócia, Áustria, Grécia, Dinamarca, Noruega, Suécia, Bulgária, Geórgia, Roménia, Sérvia, Argélia, Arábia Saudita, Brasil, Argentina, México, MLS, Chile, Peru, Japão J2, Coreia do Sul); as páginas de jogo individuais foram lidas em betclic.com quando betclic.pt bloqueou. Taça de Portugal, Liga dos Campeões (só 08/12), Liga Europa e Liga Conferência (só 10/12) ficaram fora da janela de hoje/próximos dias; Angola, Uzbequistão, Costa Rica e Finlândia não mostraram jogos nas páginas consultadas."]
  ]
 }

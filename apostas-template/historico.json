@@ -1,5 +1,113 @@
 [
  {
+  "dia": "2026-12-01",
+  "rotulo": "Terça-feira · 1 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,18",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Coventry–Ipswich",
+      "m": "Mais de 1,5 golos",
+      "o": "1,18",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,50",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Cartagena–Elche",
+      "m": "Dupla hipótese: Elche ou empate",
+      "o": "1,27",
+      "comp": "Taça de Rei de Espanha"
+     },
+     {
+      "h": "20:00",
+      "j": "Coventry–Ipswich",
+      "m": "Mais de 1,5 golos",
+      "o": "1,18",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "1,80",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:30",
+      "j": "Huesca–Girona",
+      "m": "Dupla hipótese: Girona ou empate",
+      "o": "1,20",
+      "comp": "Taça de Rei de Espanha"
+     },
+     {
+      "h": "20:00",
+      "j": "Cartagena–Elche",
+      "m": "Dupla hipótese: Elche ou empate",
+      "o": "1,27",
+      "comp": "Taça de Rei de Espanha"
+     },
+     {
+      "h": "20:00",
+      "j": "Coventry–Ipswich",
+      "m": "Mais de 1,5 golos",
+      "o": "1,18",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,20",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:30",
+      "d": "QUA",
+      "j": "Manchester City vence o Leeds",
+      "m": "Resultado final",
+      "o": "1,61",
+      "comp": "Premier League"
+     },
+     {
+      "h": "19:30",
+      "d": "SEX",
+      "j": "Bayern Munique vence o Paderborn",
+      "m": "Resultado final",
+      "o": "1,17",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "20:15",
+      "d": "SEX",
+      "j": "Sporting vence o Marítimo",
+      "m": "Resultado final",
+      "o": "1,17",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-11-30",
   "rotulo": "Segunda-feira · 30 de novembro de 2026",
   "boletins": [
@@ -7,15 +115,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,17",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Benfica vence o Famalicão (4-0)",
     "legs": [
      {
       "h": "20:15",
       "j": "Benfica vence o Famalicão",
       "m": "Resultado final",
       "o": "1,17",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    },
@@ -23,8 +133,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,66",
-    "e": "pendente",
-    "d": "1 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)",
     "legs": [
      {
       "h": "17:30",
@@ -40,14 +150,18 @@
       "j": "Cagliari–Milan",
       "m": "Dupla hipótese: Milan ou empate",
       "o": "1,17",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "0-1"
      },
      {
       "h": "20:15",
       "j": "Benfica vence o Famalicão",
       "m": "Resultado final",
       "o": "1,17",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    },
@@ -55,8 +169,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,42",
-    "e": "pendente",
-    "d": "1 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)",
     "legs": [
      {
       "h": "17:30",
@@ -72,14 +186,18 @@
       "j": "Milan vence o Cagliari",
       "m": "Resultado final",
       "o": "1,67",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "20:15",
       "j": "Benfica vence o Famalicão",
       "m": "Resultado final",
       "o": "1,17",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    },
@@ -87,8 +205,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,83",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "19:30",
@@ -362,7 +480,7 @@
     "c": "t4",
     "total": "2,37",
     "e": "nao verificado",
-    "d": "2 de 4 pernas certas até agora",
+    "d": "3 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
@@ -390,7 +508,9 @@
       "j": "Benfica vence o Famalicão",
       "m": "Resultado final",
       "o": "1,17",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      },
      {
       "h": "20:15",
