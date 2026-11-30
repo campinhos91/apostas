@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T23:25:10+00:00",
+ "atualizado": "2026-11-30T19:54:52+00:00",
  "dia": "2026-11-30",
  "rotulo": "Segunda-feira · 30 de novembro de 2026",
  "titulo": "Apostas de hoje",
@@ -206,14 +206,16 @@
      "c": "t2",
      "total": "1,66",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "17:30",
        "j": "Lecce–Atalanta",
        "m": "Dupla hipótese: Atalanta ou empate",
        "o": "1,21",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "1-2"
       },
       {
        "h": "19:45",
@@ -236,14 +238,16 @@
      "c": "t3",
      "total": "3,42",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "17:30",
        "j": "Atalanta vence o Lecce",
        "m": "Resultado final",
        "o": "1,75",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "1-2"
       },
       {
        "h": "19:45",
@@ -9565,8 +9569,8 @@
  "estatisticas": {
   "decididos": 252,
   "ganhos": 132,
-  "pernas": 474,
-  "pernas_ok": 337,
+  "pernas": 476,
+  "pernas_ok": 339,
   "dias": 68,
   "odd_media": "1,38",
   "tipos": [
@@ -9601,8 +9605,8 @@
   ],
   "mercados": [
    {
-    "ok": 167,
-    "dec": 265,
+    "ok": 168,
+    "dec": 266,
     "pct": 63,
     "nome": "Resultado final"
    },
@@ -9635,6 +9639,12 @@
     "dec": 4,
     "pct": 100,
     "nome": "Dupla hipótese: Inter ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
+    "nome": "Dupla hipótese: Atalanta ou empate"
    },
    {
     "ok": 2,
@@ -9743,12 +9753,6 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Mirassol ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 2,
-    "pct": 50,
-    "nome": "Dupla hipótese: Atalanta ou empate"
    },
    {
     "ok": 2,
@@ -10389,8 +10393,8 @@
   ],
   "faixas": [
    {
-    "ok": 178,
-    "dec": 215,
+    "ok": 179,
+    "dec": 216,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -10401,8 +10405,8 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 70,
-    "dec": 140,
+    "ok": 71,
+    "dec": 141,
     "pct": 50,
     "nome": "Odd acima de 1,45"
    }
