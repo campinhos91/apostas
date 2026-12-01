@@ -1,5 +1,128 @@
 [
  {
+  "dia": "2026-12-02",
+  "rotulo": "Quarta-feira · 2 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,12",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "Hearts–Aberdeen",
+      "m": "Dupla hipótese: Hearts ou empate",
+      "o": "1,12",
+      "comp": "Primeira Liga (Escócia)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,38",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "St Johnstone–St Mirren",
+      "m": "Dupla hipótese: St Johnstone ou empate",
+      "o": "1,25",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "19:45",
+      "j": "Falkirk–Motherwell",
+      "m": "Dupla hipótese: Falkirk ou empate",
+      "o": "1,36",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "20:15",
+      "j": "Newcastle–Manchester United",
+      "m": "Dupla hipótese: Newcastle ou empate",
+      "o": "1,40",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,14",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:00",
+      "j": "Castellón vence o Cultural Leonesa",
+      "m": "Resultado final",
+      "o": "1,90",
+      "comp": "Taça de Rei de Espanha"
+     },
+     {
+      "h": "19:45",
+      "j": "Kilmarnock–Hibernian",
+      "m": "Dupla hipótese: Empate ou Hibernian",
+      "o": "1,32",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "20:15",
+      "j": "Brentford–Arsenal",
+      "m": "Dupla hipótese: Empate ou Arsenal",
+      "o": "1,25",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "1,75",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:15",
+      "d": "SEX",
+      "j": "Sporting vence o Marítimo",
+      "m": "Resultado final",
+      "o": "1,16",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "19:45",
+      "d": "SÁB",
+      "j": "Lens–Le Havre",
+      "m": "Dupla hipótese: Lens ou empate",
+      "o": "1,11",
+      "comp": "Ligue 1"
+     },
+     {
+      "h": "20:30",
+      "d": "SÁB",
+      "j": "Sporting Braga–Arouca",
+      "m": "Dupla hipótese: Sporting Braga ou empate",
+      "o": "1,18",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "17:00",
+      "d": "DOM",
+      "j": "Juventus–Udinese",
+      "m": "Dupla hipótese: Juventus ou empate",
+      "o": "1,15",
+      "comp": "Superliga (Itália)"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-01",
   "rotulo": "Terça-feira · 1 de dezembro de 2026",
   "boletins": [
@@ -7,8 +130,8 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,18",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Roma vence o Monza (4-0)",
     "legs": [
      {
       "h": "20:00",
@@ -23,8 +146,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,50",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)",
     "legs": [
      {
       "h": "20:00",
@@ -46,8 +169,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "1,80",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)",
     "legs": [
      {
       "h": "18:30",
@@ -76,8 +199,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,20",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "19:30",
