@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T23:30:31+00:00",
+ "atualizado": "2026-12-01T23:55:56+00:00",
  "dia": "2026-12-02",
  "rotulo": "Quarta-feira · 2 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -351,7 +351,9 @@
        "j": "Coventry–Ipswich",
        "m": "Mais de 1,5 golos",
        "o": "1,18",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-0"
       }
      ]
     },
@@ -367,14 +369,18 @@
        "j": "Cartagena–Elche",
        "m": "Dupla hipótese: Elche ou empate",
        "o": "1,27",
-       "comp": "Taça de Rei de Espanha"
+       "comp": "Taça de Rei de Espanha",
+       "r": "ok",
+       "x": "3-3"
       },
       {
        "h": "20:00",
        "j": "Coventry–Ipswich",
        "m": "Mais de 1,5 golos",
        "o": "1,18",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-0"
       }
      ]
     },
@@ -390,21 +396,27 @@
        "j": "Huesca–Girona",
        "m": "Dupla hipótese: Girona ou empate",
        "o": "1,20",
-       "comp": "Taça de Rei de Espanha"
+       "comp": "Taça de Rei de Espanha",
+       "r": "ok",
+       "x": "2-3"
       },
       {
        "h": "20:00",
        "j": "Cartagena–Elche",
        "m": "Dupla hipótese: Elche ou empate",
        "o": "1,27",
-       "comp": "Taça de Rei de Espanha"
+       "comp": "Taça de Rei de Espanha",
+       "r": "ok",
+       "x": "3-3"
       },
       {
        "h": "20:00",
        "j": "Coventry–Ipswich",
        "m": "Mais de 1,5 golos",
        "o": "1,18",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-0"
       }
      ]
     },
@@ -9847,8 +9859,8 @@
  "estatisticas": {
   "decididos": 259,
   "ganhos": 138,
-  "pernas": 481,
-  "pernas_ok": 343,
+  "pernas": 484,
+  "pernas_ok": 346,
   "dias": 70,
   "odd_media": "1,38",
   "tipos": [
@@ -9889,8 +9901,8 @@
     "nome": "Resultado final"
    },
    {
-    "ok": 25,
-    "dec": 33,
+    "ok": 26,
+    "dec": 34,
     "pct": 76,
     "nome": "Mais de 1,5 golos"
    },
@@ -10073,6 +10085,18 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Elche ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Girona ou empate"
    },
    {
     "ok": 1,
@@ -10671,14 +10695,14 @@
   ],
   "faixas": [
    {
-    "ok": 182,
-    "dec": 219,
+    "ok": 184,
+    "dec": 221,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 89,
-    "dec": 119,
+    "ok": 90,
+    "dec": 120,
     "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },

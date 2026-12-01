@@ -138,7 +138,9 @@
       "j": "Coventry–Ipswich",
       "m": "Mais de 1,5 golos",
       "o": "1,18",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      }
     ]
    },
@@ -154,14 +156,18 @@
       "j": "Cartagena–Elche",
       "m": "Dupla hipótese: Elche ou empate",
       "o": "1,27",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "ok",
+      "x": "3-3"
      },
      {
       "h": "20:00",
       "j": "Coventry–Ipswich",
       "m": "Mais de 1,5 golos",
       "o": "1,18",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      }
     ]
    },
@@ -177,21 +183,27 @@
       "j": "Huesca–Girona",
       "m": "Dupla hipótese: Girona ou empate",
       "o": "1,20",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "ok",
+      "x": "2-3"
      },
      {
       "h": "20:00",
       "j": "Cartagena–Elche",
       "m": "Dupla hipótese: Elche ou empate",
       "o": "1,27",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "ok",
+      "x": "3-3"
      },
      {
       "h": "20:00",
       "j": "Coventry–Ipswich",
       "m": "Mais de 1,5 golos",
       "o": "1,18",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      }
     ]
    },
