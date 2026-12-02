@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T23:29:45+00:00",
+ "atualizado": "2026-12-02T23:55:24+00:00",
  "dia": "2026-12-03",
  "rotulo": "Quinta-feira · 3 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Hearts–Aberdeen (4-1)"
+   "d": "Todas as pernas certas: Roma vence o Monza (4-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: St Johnstone–St Mirren (1-4) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)"
   },
   {
    "t": "Múltipla arriscada",
    "e": "ganho",
-   "d": "Todas as pernas certas: Castellón vence o Cultural Leonesa (Castellón venceu 4-0); Kilmarnock–Hibernian (1-2); Brentford–Arsenal (1-1)"
+   "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 3 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -307,7 +307,7 @@
      "c": "t1",
      "total": "1,12",
      "e": "ganho",
-     "d": "Todas as pernas certas: Hearts–Aberdeen (4-1)",
+     "d": "Todas as pernas certas: Roma vence o Monza (4-0)",
      "legs": [
       {
        "h": "19:45",
@@ -324,8 +324,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,38",
-     "e": "perdido",
-     "d": "Falhou: St Johnstone–St Mirren (1-4) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)",
      "legs": [
       {
        "h": "19:45",
@@ -361,7 +361,7 @@
      "c": "t3",
      "total": "3,14",
      "e": "ganho",
-     "d": "Todas as pernas certas: Castellón vence o Cultural Leonesa (Castellón venceu 4-0); Kilmarnock–Hibernian (1-2); Brentford–Arsenal (1-1)",
+     "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)",
      "legs": [
       {
        "h": "19:00",
@@ -397,7 +397,7 @@
      "c": "t4",
      "total": "1,75",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "20:15",
@@ -525,7 +525,7 @@
      "c": "t4",
      "total": "2,20",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "19:30",
@@ -533,7 +533,9 @@
        "j": "Manchester City vence o Leeds",
        "m": "Resultado final",
        "o": "1,61",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-0"
       },
       {
        "h": "19:30",
@@ -654,7 +656,7 @@
      "c": "t4",
      "total": "2,83",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "19:30",
@@ -662,7 +664,9 @@
        "j": "Manchester City vence o Leeds",
        "m": "Resultado final",
        "o": "1,61",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-0"
       },
       {
        "h": "19:30",
@@ -670,7 +674,9 @@
        "j": "Chelsea vence o Crystal Palace",
        "m": "Resultado final",
        "o": "1,53",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "19:30",
@@ -783,7 +789,7 @@
      "c": "t4",
      "total": "2,82",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "2 de 5 pernas certas até agora",
      "legs": [
       {
        "h": "19:30",
@@ -791,7 +797,9 @@
        "j": "Chelsea vence o Crystal Palace",
        "m": "Resultado final",
        "o": "1,55",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "20:30",
@@ -799,7 +807,9 @@
        "j": "Barcelona–Atlético de Madrid",
        "m": "Dupla hipótese: Barcelona ou empate",
        "o": "1,09",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "19:30",
@@ -9958,9 +9968,9 @@
  ],
  "estatisticas": {
   "decididos": 262,
-  "ganhos": 140,
-  "pernas": 491,
-  "pernas_ok": 352,
+  "ganhos": 141,
+  "pernas": 494,
+  "pernas_ok": 355,
   "dias": 71,
   "odd_media": "1,38",
   "tipos": [
@@ -9972,9 +9982,9 @@
     "pend": 1
    },
    {
-    "ok": 36,
+    "ok": 37,
     "dec": 66,
-    "pct": 55,
+    "pct": 56,
     "nome": "Múltipla segura",
     "pend": 1
    },
@@ -9995,9 +10005,9 @@
   ],
   "mercados": [
    {
-    "ok": 171,
-    "dec": 270,
-    "pct": 63,
+    "ok": 173,
+    "dec": 272,
+    "pct": 64,
     "nome": "Resultado final"
    },
    {
@@ -10233,6 +10243,12 @@
     "dec": 1,
     "pct": 100,
     "nome": "Dupla hipótese: Girona ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Barcelona ou empate"
    },
    {
     "ok": 1,
@@ -10825,8 +10841,8 @@
   ],
   "faixas": [
    {
-    "ok": 186,
-    "dec": 224,
+    "ok": 187,
+    "dec": 225,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -10837,8 +10853,8 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 73,
-    "dec": 144,
+    "ok": 75,
+    "dec": 146,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
@@ -10852,9 +10868,9 @@
     "pend": 4
    },
    {
-    "ok": 2,
+    "ok": 3,
     "dec": 3,
-    "pct": 67,
+    "pct": 100,
     "nome": "Quarta-feira, 2 de dezembro",
     "pend": 1
    },

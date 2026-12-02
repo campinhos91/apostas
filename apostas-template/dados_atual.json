@@ -5,22 +5,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Hearts–Aberdeen (4-1)"
+   "d": "Todas as pernas certas: Roma vence o Monza (4-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: St Johnstone–St Mirren (1-4) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)"
   },
   {
    "t": "Múltipla arriscada",
    "e": "ganho",
-   "d": "Todas as pernas certas: Castellón vence o Cultural Leonesa (Castellón venceu 4-0); Kilmarnock–Hibernian (1-2); Brentford–Arsenal (1-1)"
+   "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 3 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -29,7 +29,13 @@
    "t": "Aposta simples segura",
    "risco": "baixo",
    "legs": [
-    {"h": "00:00", "j": "New England Revolution–Philadelphia Union", "m": "Dupla hipótese: New England Revolution ou empate", "o": "1,49", "comp": "MLS"}
+    {
+     "h": "00:00",
+     "j": "New England Revolution–Philadelphia Union",
+     "m": "Dupla hipótese: New England Revolution ou empate",
+     "o": "1,49",
+     "comp": "MLS"
+    }
    ]
   },
   {
@@ -37,8 +43,20 @@
    "t": "Múltipla segura",
    "risco": "médio",
    "legs": [
-    {"h": "01:30", "j": "St. Louis City–Los Angeles FC", "m": "Dupla hipótese: St. Louis City ou empate", "o": "1,49", "comp": "MLS"},
-    {"h": "03:00", "j": "San Jose Earthquakes–Houston Dynamo", "m": "Dupla hipótese: Empate ou Houston Dynamo", "o": "1,66", "comp": "MLS"}
+    {
+     "h": "01:30",
+     "j": "St. Louis City–Los Angeles FC",
+     "m": "Dupla hipótese: St. Louis City ou empate",
+     "o": "1,49",
+     "comp": "MLS"
+    },
+    {
+     "h": "03:00",
+     "j": "San Jose Earthquakes–Houston Dynamo",
+     "m": "Dupla hipótese: Empate ou Houston Dynamo",
+     "o": "1,66",
+     "comp": "MLS"
+    }
    ]
   },
   {
@@ -47,9 +65,27 @@
    "risco": "alto",
    "extra": "falhar uma perde tudo",
    "legs": [
-    {"h": "00:00", "j": "New England Revolution–Philadelphia Union", "m": "Dupla hipótese: New England Revolution ou empate", "o": "1,49", "comp": "MLS"},
-    {"h": "01:30", "j": "St. Louis City–Los Angeles FC", "m": "Dupla hipótese: St. Louis City ou empate", "o": "1,49", "comp": "MLS"},
-    {"h": "03:00", "j": "San Jose Earthquakes–Houston Dynamo", "m": "Dupla hipótese: Empate ou Houston Dynamo", "o": "1,66", "comp": "MLS"}
+    {
+     "h": "00:00",
+     "j": "New England Revolution–Philadelphia Union",
+     "m": "Dupla hipótese: New England Revolution ou empate",
+     "o": "1,49",
+     "comp": "MLS"
+    },
+    {
+     "h": "01:30",
+     "j": "St. Louis City–Los Angeles FC",
+     "m": "Dupla hipótese: St. Louis City ou empate",
+     "o": "1,49",
+     "comp": "MLS"
+    },
+    {
+     "h": "03:00",
+     "j": "San Jose Earthquakes–Houston Dynamo",
+     "m": "Dupla hipótese: Empate ou Houston Dynamo",
+     "o": "1,66",
+     "comp": "MLS"
+    }
    ]
   }
  ],
@@ -59,25 +95,90 @@
    "t": "Múltipla dos próximos dias",
    "risco": "médio",
    "legs": [
-    {"h": "20:15", "d": "SEX", "j": "Sporting CP vence o Marítimo", "m": "Resultado final", "o": "1,17", "comp": "Liga Portugal Betclic"},
-    {"h": "19:45", "d": "SÁB", "j": "Estrasburgo vence o Lorient", "m": "Resultado final", "o": "1,96", "comp": "Ligue 1"}
+    {
+     "h": "20:15",
+     "d": "SEX",
+     "j": "Sporting CP vence o Marítimo",
+     "m": "Resultado final",
+     "o": "1,17",
+     "comp": "Liga Portugal Betclic"
+    },
+    {
+     "h": "19:45",
+     "d": "SÁB",
+     "j": "Estrasburgo vence o Lorient",
+     "m": "Resultado final",
+     "o": "1,96",
+     "comp": "Ligue 1"
+    }
    ]
   }
  ],
  "amanha": [
-  {"h": "20:00", "d": "SEX", "j": "Alavés vence o Espanhol", "m": "Resultado final", "o": "1,87", "comp": "La Liga", "n": "Modelo dá 45% ao Alavés em casa (fair 2,24), perto dos 53% implícitos pela odd; forma mista (DEDEVV) em 38 jogos em casa (14V11E13D) e confronto direto equilibrado (2V0E2D nos últimos 4)."},
-  {"h": "19:45", "d": "SEX", "j": "Bolonha vence o Roma", "m": "Resultado final", "o": "1,62", "comp": "Superliga (Itália)", "n": "Modelo dá 49% ao Roma fora (fair 2,03) contra os 62% implícitos pela odd; diferença grande, mas a Roma tem a melhor forma das duas (EVVVVV) e venceu fora 21 dos últimos 37 jogos."},
-  {"h": "19:30", "d": "SEX", "j": "Bayern Munique vence o Paderborn", "m": "Resultado final", "o": "1,14", "comp": "Bundesliga", "n": "Modelo dá 77% ao Bayern em casa (fair 1,31), perto dos 88% implícitos pela odd; o Paderborn só tem 11 jogos recentes nos dados (recém-promovido, dados fracos), mas o Bayern marca em média 3,8 golos por jogo em casa."}
+  {
+   "h": "20:00",
+   "d": "SEX",
+   "j": "Alavés vence o Espanhol",
+   "m": "Resultado final",
+   "o": "1,87",
+   "comp": "La Liga",
+   "n": "Modelo dá 45% ao Alavés em casa (fair 2,24), perto dos 53% implícitos pela odd; forma mista (DEDEVV) em 38 jogos em casa (14V11E13D) e confronto direto equilibrado (2V0E2D nos últimos 4)."
+  },
+  {
+   "h": "19:45",
+   "d": "SEX",
+   "j": "Bolonha vence o Roma",
+   "m": "Resultado final",
+   "o": "1,62",
+   "comp": "Superliga (Itália)",
+   "n": "Modelo dá 49% ao Roma fora (fair 2,03) contra os 62% implícitos pela odd; diferença grande, mas a Roma tem a melhor forma das duas (EVVVVV) e venceu fora 21 dos últimos 37 jogos."
+  },
+  {
+   "h": "19:30",
+   "d": "SEX",
+   "j": "Bayern Munique vence o Paderborn",
+   "m": "Resultado final",
+   "o": "1,14",
+   "comp": "Bundesliga",
+   "n": "Modelo dá 77% ao Bayern em casa (fair 1,31), perto dos 88% implícitos pela odd; o Paderborn só tem 11 jogos recentes nos dados (recém-promovido, dados fracos), mas o Bayern marca em média 3,8 golos por jogo em casa."
+  }
  ],
  "fora": [
-  ["Milan–Parma (1,17 Milan)", "Modelo dá só 63% ao Milan em casa (fair 1,57) contra os 85% implícitos pela odd; diferença grande"],
-  ["Nápoles–Lecce (1,29 Nápoles)", "Modelo dá só 65% ao Nápoles em casa (fair 1,54) contra os 78% implícitos pela odd; diferença grande"],
-  ["Sevilha–Málaga (1,38 Sevilha)", "Modelo dá só 58% ao Sevilha em casa (fair 1,72) contra os 73% implícitos pela odd; diferença grande; Málaga só tem 7 jogos fora nos dados, dados fracos"],
-  ["Toulouse–PSG (1,42 PSG)", "Modelo dá só 53% ao PSG fora (fair 1,88) contra os 70% implícitos pela odd; diferença grande"],
-  ["Hibernian–Rangers (1,54 Rangers)", "Modelo dá só 47% ao Rangers fora (fair 2,13) contra os 65% implícitos pela odd; diferença grande"],
-  ["Fiorentina–Cagliari (1,57 Fiorentina)", "Modelo dá só 45% à Fiorentina em casa (fair 2,20) contra os 64% implícitos pela odd; diferença grande"],
-  ["Al-Hilal–Diriyah Club (1,17 Al-Hilal)", "Arábia Saudita sem dados fiáveis do modelo (liga não cobre a competição)"],
-  ["Tottenham–Fulham (1,70 Tottenham)", "Jogo de hoje (não de amanhã; a Betclic mostrava-o como 'amanhã', mas o Flashscore confirma 3 de dezembro às 20:00); modelo dá só 42% ao Tottenham em casa (fair 2,39) contra os 59% implícitos pela odd, diferença grande — só 8 vitórias em 37 jogos em casa (20 derrotas)"],
-  ["Cobertura da Betclic", "betclic.pt respondeu normalmente (sem 403). Hoje (3 de dezembro) só havia 4 jogos fiáveis em cerca de 35 competições autorizadas consultadas: os 3 da MLS - Play Offs (00:00-03:00) usados nos boletins, e Tottenham-Fulham (20:00, Premier League), que ficou de fora por o modelo divergir muito da odd. Bundesliga, La Liga, Serie A, Ligue 1, Championship, Eredivisie, Liga Portugal Betclic, Taça de Rei de Espanha, FA Cup e as taças europeias só têm jogos a partir de sexta-feira (4 de dezembro) ou mais tarde. Taça da Alemanha, Taça de Itália, Taça da EFL, Taça dos Libertadores e Taça Sul-Americana não mostraram jogos na Betclic. Guatemala, Honduras, Chile, Peru, Uzbequistão e Angola (com jogos hoje/amanhã) não constam da lista de competições autorizadas e ficaram de fora."]
+  [
+   "Milan–Parma (1,17 Milan)",
+   "Modelo dá só 63% ao Milan em casa (fair 1,57) contra os 85% implícitos pela odd; diferença grande"
+  ],
+  [
+   "Nápoles–Lecce (1,29 Nápoles)",
+   "Modelo dá só 65% ao Nápoles em casa (fair 1,54) contra os 78% implícitos pela odd; diferença grande"
+  ],
+  [
+   "Sevilha–Málaga (1,38 Sevilha)",
+   "Modelo dá só 58% ao Sevilha em casa (fair 1,72) contra os 73% implícitos pela odd; diferença grande; Málaga só tem 7 jogos fora nos dados, dados fracos"
+  ],
+  [
+   "Toulouse–PSG (1,42 PSG)",
+   "Modelo dá só 53% ao PSG fora (fair 1,88) contra os 70% implícitos pela odd; diferença grande"
+  ],
+  [
+   "Hibernian–Rangers (1,54 Rangers)",
+   "Modelo dá só 47% ao Rangers fora (fair 2,13) contra os 65% implícitos pela odd; diferença grande"
+  ],
+  [
+   "Fiorentina–Cagliari (1,57 Fiorentina)",
+   "Modelo dá só 45% à Fiorentina em casa (fair 2,20) contra os 64% implícitos pela odd; diferença grande"
+  ],
+  [
+   "Al-Hilal–Diriyah Club (1,17 Al-Hilal)",
+   "Arábia Saudita sem dados fiáveis do modelo (liga não cobre a competição)"
+  ],
+  [
+   "Tottenham–Fulham (1,70 Tottenham)",
+   "Jogo de hoje (não de amanhã; a Betclic mostrava-o como 'amanhã', mas o Flashscore confirma 3 de dezembro às 20:00); modelo dá só 42% ao Tottenham em casa (fair 2,39) contra os 59% implícitos pela odd, diferença grande — só 8 vitórias em 37 jogos em casa (20 derrotas)"
+  ],
+  [
+   "Cobertura da Betclic",
+   "betclic.pt respondeu normalmente (sem 403). Hoje (3 de dezembro) só havia 4 jogos fiáveis em cerca de 35 competições autorizadas consultadas: os 3 da MLS - Play Offs (00:00-03:00) usados nos boletins, e Tottenham-Fulham (20:00, Premier League), que ficou de fora por o modelo divergir muito da odd. Bundesliga, La Liga, Serie A, Ligue 1, Championship, Eredivisie, Liga Portugal Betclic, Taça de Rei de Espanha, FA Cup e as taças europeias só têm jogos a partir de sexta-feira (4 de dezembro) ou mais tarde. Taça da Alemanha, Taça de Itália, Taça da EFL, Taça dos Libertadores e Taça Sul-Americana não mostraram jogos na Betclic. Guatemala, Honduras, Chile, Peru, Uzbequistão e Angola (com jogos hoje/amanhã) não constam da lista de competições autorizadas e ficaram de fora."
+  ]
  ]
 }
