@@ -1,5 +1,105 @@
 [
  {
+  "dia": "2026-12-03",
+  "rotulo": "Quinta-feira · 3 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,49",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "00:00",
+      "j": "New England Revolution–Philadelphia Union",
+      "m": "Dupla hipótese: New England Revolution ou empate",
+      "o": "1,49",
+      "comp": "MLS"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,47",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "01:30",
+      "j": "St. Louis City–Los Angeles FC",
+      "m": "Dupla hipótese: St. Louis City ou empate",
+      "o": "1,49",
+      "comp": "MLS"
+     },
+     {
+      "h": "03:00",
+      "j": "San Jose Earthquakes–Houston Dynamo",
+      "m": "Dupla hipótese: Empate ou Houston Dynamo",
+      "o": "1,66",
+      "comp": "MLS"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,69",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "00:00",
+      "j": "New England Revolution–Philadelphia Union",
+      "m": "Dupla hipótese: New England Revolution ou empate",
+      "o": "1,49",
+      "comp": "MLS"
+     },
+     {
+      "h": "01:30",
+      "j": "St. Louis City–Los Angeles FC",
+      "m": "Dupla hipótese: St. Louis City ou empate",
+      "o": "1,49",
+      "comp": "MLS"
+     },
+     {
+      "h": "03:00",
+      "j": "San Jose Earthquakes–Houston Dynamo",
+      "m": "Dupla hipótese: Empate ou Houston Dynamo",
+      "o": "1,66",
+      "comp": "MLS"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,29",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:15",
+      "d": "SEX",
+      "j": "Sporting CP vence o Marítimo",
+      "m": "Resultado final",
+      "o": "1,17",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "19:45",
+      "d": "SÁB",
+      "j": "Estrasburgo vence o Lorient",
+      "m": "Resultado final",
+      "o": "1,96",
+      "comp": "Ligue 1"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-02",
   "rotulo": "Quarta-feira · 2 de dezembro de 2026",
   "boletins": [
@@ -7,15 +107,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,12",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Hearts–Aberdeen (4-1)",
     "legs": [
      {
       "h": "19:45",
       "j": "Hearts–Aberdeen",
       "m": "Dupla hipótese: Hearts ou empate",
       "o": "1,12",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "4-1"
      }
     ]
    },
@@ -23,29 +125,35 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,38",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: St Johnstone–St Mirren (1-4) · 2 certas",
     "legs": [
      {
       "h": "19:45",
       "j": "St Johnstone–St Mirren",
       "m": "Dupla hipótese: St Johnstone ou empate",
       "o": "1,25",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "no",
+      "x": "1-4"
      },
      {
       "h": "19:45",
       "j": "Falkirk–Motherwell",
       "m": "Dupla hipótese: Falkirk ou empate",
       "o": "1,36",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "20:15",
       "j": "Newcastle–Manchester United",
       "m": "Dupla hipótese: Newcastle ou empate",
       "o": "1,40",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-1"
      }
     ]
    },
@@ -53,29 +161,35 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,14",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Castellón vence o Cultural Leonesa (Castellón venceu 4-0); Kilmarnock–Hibernian (1-2); Brentford–Arsenal (1-1)",
     "legs": [
      {
       "h": "19:00",
       "j": "Castellón vence o Cultural Leonesa",
       "m": "Resultado final",
       "o": "1,90",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "ok",
+      "x": "Castellón venceu 4-0"
      },
      {
       "h": "19:45",
       "j": "Kilmarnock–Hibernian",
       "m": "Dupla hipótese: Empate ou Hibernian",
       "o": "1,32",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "20:15",
       "j": "Brentford–Arsenal",
       "m": "Dupla hipótese: Empate ou Arsenal",
       "o": "1,25",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-1"
      }
     ]
    },
@@ -83,8 +197,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,75",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "20:15",

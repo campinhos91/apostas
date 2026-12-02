@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-01T23:55:56+00:00",
- "dia": "2026-12-02",
- "rotulo": "Quarta-feira · 2 de dezembro de 2026",
+ "atualizado": "2026-12-02T23:29:45+00:00",
+ "dia": "2026-12-03",
+ "rotulo": "Quinta-feira · 3 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,17 +14,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Roma vence o Monza (4-0)"
+   "d": "Todas as pernas certas: Hearts–Aberdeen (4-1)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Lecce–Atalanta (1-2); Cagliari–Milan (0-1); Benfica vence o Famalicão (4-0)"
+   "e": "perdido",
+   "d": "Falhou: St Johnstone–St Mirren (1-4) · 2 certas"
   },
   {
    "t": "Múltipla arriscada",
    "e": "ganho",
-   "d": "Todas as pernas certas: Atalanta vence o Lecce (1-2); Milan vence o Cagliari (1-0); Benfica vence o Famalicão (4-0)"
+   "d": "Todas as pernas certas: Castellón vence o Cultural Leonesa (Castellón venceu 4-0); Kilmarnock–Hibernian (1-2); Brentford–Arsenal (1-1)"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -39,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "19:45",
-     "j": "Hearts–Aberdeen",
-     "m": "Dupla hipótese: Hearts ou empate",
-     "o": "1,12",
-     "comp": "Primeira Liga (Escócia)"
+     "h": "00:00",
+     "j": "New England Revolution–Philadelphia Union",
+     "m": "Dupla hipótese: New England Revolution ou empate",
+     "o": "1,49",
+     "comp": "MLS"
     }
    ],
-   "total": "1,12",
+   "total": "1,49",
    "rodape": "Uma seleção"
   },
   {
@@ -55,29 +55,22 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "19:45",
-     "j": "St Johnstone–St Mirren",
-     "m": "Dupla hipótese: St Johnstone ou empate",
-     "o": "1,25",
-     "comp": "Primeira Liga (Escócia)"
+     "h": "01:30",
+     "j": "St. Louis City–Los Angeles FC",
+     "m": "Dupla hipótese: St. Louis City ou empate",
+     "o": "1,49",
+     "comp": "MLS"
     },
     {
-     "h": "19:45",
-     "j": "Falkirk–Motherwell",
-     "m": "Dupla hipótese: Falkirk ou empate",
-     "o": "1,36",
-     "comp": "Primeira Liga (Escócia)"
-    },
-    {
-     "h": "20:15",
-     "j": "Newcastle–Manchester United",
-     "m": "Dupla hipótese: Newcastle ou empate",
-     "o": "1,40",
-     "comp": "Premier League"
+     "h": "03:00",
+     "j": "San Jose Earthquakes–Houston Dynamo",
+     "m": "Dupla hipótese: Empate ou Houston Dynamo",
+     "o": "1,66",
+     "comp": "MLS"
     }
    ],
-   "total": "2,38",
-   "rodape": "3 seleções"
+   "total": "2,47",
+   "rodape": "2 seleções"
   },
   {
    "c": "t3",
@@ -85,28 +78,28 @@
    "risco": "alto",
    "legs": [
     {
-     "h": "19:00",
-     "j": "Castellón vence o Cultural Leonesa",
-     "m": "Resultado final",
-     "o": "1,90",
-     "comp": "Taça de Rei de Espanha"
+     "h": "00:00",
+     "j": "New England Revolution–Philadelphia Union",
+     "m": "Dupla hipótese: New England Revolution ou empate",
+     "o": "1,49",
+     "comp": "MLS"
     },
     {
-     "h": "19:45",
-     "j": "Kilmarnock–Hibernian",
-     "m": "Dupla hipótese: Empate ou Hibernian",
-     "o": "1,32",
-     "comp": "Primeira Liga (Escócia)"
+     "h": "01:30",
+     "j": "St. Louis City–Los Angeles FC",
+     "m": "Dupla hipótese: St. Louis City ou empate",
+     "o": "1,49",
+     "comp": "MLS"
     },
     {
-     "h": "20:15",
-     "j": "Brentford–Arsenal",
-     "m": "Dupla hipótese: Empate ou Arsenal",
-     "o": "1,25",
-     "comp": "Premier League"
+     "h": "03:00",
+     "j": "San Jose Earthquakes–Houston Dynamo",
+     "m": "Dupla hipótese: Empate ou Houston Dynamo",
+     "o": "1,66",
+     "comp": "MLS"
     }
    ],
-   "total": "3,14",
+   "total": "3,69",
    "rodape": "3 seleções · falhar uma perde tudo"
   }
  ],
@@ -119,99 +112,192 @@
     {
      "h": "20:15",
      "d": "SEX",
-     "j": "Sporting vence o Marítimo",
+     "j": "Sporting CP vence o Marítimo",
      "m": "Resultado final",
-     "o": "1,16",
+     "o": "1,17",
      "comp": "Liga Portugal Betclic"
     },
     {
      "h": "19:45",
      "d": "SÁB",
-     "j": "Lens–Le Havre",
-     "m": "Dupla hipótese: Lens ou empate",
-     "o": "1,11",
+     "j": "Estrasburgo vence o Lorient",
+     "m": "Resultado final",
+     "o": "1,96",
      "comp": "Ligue 1"
-    },
-    {
-     "h": "20:30",
-     "d": "SÁB",
-     "j": "Sporting Braga–Arouca",
-     "m": "Dupla hipótese: Sporting Braga ou empate",
-     "o": "1,18",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "17:00",
-     "d": "DOM",
-     "j": "Juventus–Udinese",
-     "m": "Dupla hipótese: Juventus ou empate",
-     "o": "1,15",
-     "comp": "Superliga (Itália)"
     }
    ],
-   "total": "1,75",
-   "rodape": "4 seleções · sexta, sábado e domingo"
+   "total": "2,29",
+   "rodape": "2 seleções · sexta e sábado"
   }
  ],
  "amanha": [
   {
-   "h": "00:30",
-   "d": "QUI",
-   "j": "Flamengo vence o Chapecoense",
+   "h": "20:00",
+   "d": "SEX",
+   "j": "Alavés vence o Espanhol",
    "m": "Resultado final",
-   "o": "1,07",
-   "comp": "Primeira Liga (Brasil)",
-   "n": "Modelo dá 83% ao Flamengo em casa (fair 1,20), perto dos 93% implícitos pela odd; Flamengo venceu 29 dos últimos 39 jogos em casa (forma VVVVEE) e o Chapecoense só ganhou 1 dos últimos 18 jogos fora (13 derrotas)."
+   "o": "1,87",
+   "comp": "La Liga",
+   "n": "Modelo dá 45% ao Alavés em casa (fair 2,24), perto dos 53% implícitos pela odd; forma mista (DEDEVV) em 38 jogos em casa (14V11E13D) e confronto direto equilibrado (2V0E2D nos últimos 4)."
   },
   {
-   "h": "00:30",
-   "d": "QUI",
-   "j": "Santos–Botafogo",
+   "h": "19:45",
+   "d": "SEX",
+   "j": "Bolonha vence o Roma",
    "m": "Resultado final",
-   "o": "1,71",
-   "comp": "Primeira Liga (Brasil)",
-   "n": "Modelo dá 47% ao Santos em casa (fair 2,14) contra os 58% implícitos pela odd; diferença moderada — forma mista (EEDVDV) e confronto direto equilibrado (0V3E3D nos últimos 6)."
+   "o": "1,62",
+   "comp": "Superliga (Itália)",
+   "n": "Modelo dá 49% ao Roma fora (fair 2,03) contra os 62% implícitos pela odd; diferença grande, mas a Roma tem a melhor forma das duas (EVVVVV) e venceu fora 21 dos últimos 37 jogos."
+  },
+  {
+   "h": "19:30",
+   "d": "SEX",
+   "j": "Bayern Munique vence o Paderborn",
+   "m": "Resultado final",
+   "o": "1,14",
+   "comp": "Bundesliga",
+   "n": "Modelo dá 77% ao Bayern em casa (fair 1,31), perto dos 88% implícitos pela odd; o Paderborn só tem 11 jogos recentes nos dados (recém-promovido, dados fracos), mas o Bayern marca em média 3,8 golos por jogo em casa."
   }
  ],
  "fora": [
   [
-   "Rangers–Dundee United (1,22 Rangers)",
-   "Modelo dá só 66% ao Rangers (fair 1,51) contra os 82% implícitos pela odd; diferença grande, tratado como duvidoso"
+   "Milan–Parma (1,17 Milan)",
+   "Modelo dá só 63% ao Milan em casa (fair 1,57) contra os 85% implícitos pela odd; diferença grande"
   ],
   [
-   "Dundee–Celtic (1,31 Celtic)",
-   "Modelo dá só 64% ao Celtic fora (fair 1,55) contra os 76% implícitos pela odd; diferença grande"
+   "Nápoles–Lecce (1,29 Nápoles)",
+   "Modelo dá só 65% ao Nápoles em casa (fair 1,54) contra os 78% implícitos pela odd; diferença grande"
   ],
   [
-   "Real Sociedad–Real Madrid (1,37 Real Madrid)",
-   "Modelo dá só 55% ao Real Madrid (fair 1,82) contra os 73% implícitos pela odd; diferença grande, tratado como duvidoso"
+   "Sevilha–Málaga (1,38 Sevilha)",
+   "Modelo dá só 58% ao Sevilha em casa (fair 1,72) contra os 73% implícitos pela odd; diferença grande; Málaga só tem 7 jogos fora nos dados, dados fracos"
   ],
   [
-   "Barcelona–Atlético Madrid (1,36 Barcelona)",
-   "Modelo dá 60% ao Barcelona (fair 1,66) contra os 74% implícitos pela odd; diferença grande"
+   "Toulouse–PSG (1,42 PSG)",
+   "Modelo dá só 53% ao PSG fora (fair 1,88) contra os 70% implícitos pela odd; diferença grande"
   ],
   [
-   "Nacional Madeira–Benfica (1,14 Benfica)",
-   "Modelo dá só 67% ao Benfica fora (fair 1,49) contra os 88% implícitos pela odd; diferença grande"
+   "Hibernian–Rangers (1,54 Rangers)",
+   "Modelo dá só 47% ao Rangers fora (fair 2,13) contra os 65% implícitos pela odd; diferença grande"
   ],
   [
-   "CD Santa Clara–Porto (1,41 Porto)",
-   "Modelo dá só 54% ao Porto fora (fair 1,85) contra os 71% implícitos pela odd; diferença grande"
+   "Fiorentina–Cagliari (1,57 Fiorentina)",
+   "Modelo dá só 45% à Fiorentina em casa (fair 2,20) contra os 64% implícitos pela odd; diferença grande"
   ],
   [
-   "Hull–Nottingham Forest (1,88 Nottingham Forest)",
-   "Hull só tem 6 jogos em casa nos dados (recém-promovido), dados fracos; modelo dá só 27% ao Forest (fair 3,68) contra os 53% implícitos pela odd"
+   "Al-Hilal–Diriyah Club (1,17 Al-Hilal)",
+   "Arábia Saudita sem dados fiáveis do modelo (liga não cobre a competição)"
   ],
   [
-   "Liverpool–Sunderland (1,27 Liverpool)",
-   "Modelo dá só 62% ao Liverpool (fair 1,62) contra os 79% implícitos pela odd; diferença grande"
+   "Tottenham–Fulham (1,70 Tottenham)",
+   "Jogo de hoje (não de amanhã; a Betclic mostrava-o como 'amanhã', mas o Flashscore confirma 3 de dezembro às 20:00); modelo dá só 42% ao Tottenham em casa (fair 2,39) contra os 59% implícitos pela odd, diferença grande — só 8 vitórias em 37 jogos em casa (20 derrotas)"
   ],
   [
    "Cobertura da Betclic",
-   "betclic.pt deu 403 (habitual na nuvem); as listas de jogos e as páginas de cada jogo (Dupla hipótese, Over/Under, Ambas marcam) foram lidas em betclic.com em cerca de 25 competições (Liga Portugal Betclic, Premier League, Championship, La Liga, Taça de Rei de Espanha, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões, Liga Europa, Liga Conferência, Primeira Liga (Escócia), Liga das Nações, Primeira Liga (Brasil), Primeira Liga (Argentina), MLS, Primeira Liga (Arábia Saudita), Primeira Liga (Roménia)). Hoje (2 de dezembro) só teve jogos na Premier League, La Liga, Primeira Liga (Escócia) e Taça de Rei de Espanha; Bundesliga, Serie A, Ligue 1, Liga Portugal Betclic, Championship, Eredivisie e Taça de Portugal só regressam a partir de sexta-feira. Liga MX, J-League 2 e K-League não estão na lista de competições autorizadas e a 2ª divisão da Sérvia também ficou de fora; Al-Hilal–Al Diriyah (Arábia Saudita) e vários jogos da MLS e do Brasileirão ficaram sem dados fiáveis do modelo para a previsão de amanhã."
+   "betclic.pt respondeu normalmente (sem 403). Hoje (3 de dezembro) só havia 4 jogos fiáveis em cerca de 35 competições autorizadas consultadas: os 3 da MLS - Play Offs (00:00-03:00) usados nos boletins, e Tottenham-Fulham (20:00, Premier League), que ficou de fora por o modelo divergir muito da odd. Bundesliga, La Liga, Serie A, Ligue 1, Championship, Eredivisie, Liga Portugal Betclic, Taça de Rei de Espanha, FA Cup e as taças europeias só têm jogos a partir de sexta-feira (4 de dezembro) ou mais tarde. Taça da Alemanha, Taça de Itália, Taça da EFL, Taça dos Libertadores e Taça Sul-Americana não mostraram jogos na Betclic. Guatemala, Honduras, Chile, Peru, Uzbequistão e Angola (com jogos hoje/amanhã) não constam da lista de competições autorizadas e ficaram de fora."
   ]
  ],
  "historico": [
+  {
+   "dia": "2026-12-03",
+   "rotulo": "Quinta-feira · 3 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,49",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "00:00",
+       "j": "New England Revolution–Philadelphia Union",
+       "m": "Dupla hipótese: New England Revolution ou empate",
+       "o": "1,49",
+       "comp": "MLS"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "2,47",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "01:30",
+       "j": "St. Louis City–Los Angeles FC",
+       "m": "Dupla hipótese: St. Louis City ou empate",
+       "o": "1,49",
+       "comp": "MLS"
+      },
+      {
+       "h": "03:00",
+       "j": "San Jose Earthquakes–Houston Dynamo",
+       "m": "Dupla hipótese: Empate ou Houston Dynamo",
+       "o": "1,66",
+       "comp": "MLS"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla arriscada",
+     "c": "t3",
+     "total": "3,69",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "00:00",
+       "j": "New England Revolution–Philadelphia Union",
+       "m": "Dupla hipótese: New England Revolution ou empate",
+       "o": "1,49",
+       "comp": "MLS"
+      },
+      {
+       "h": "01:30",
+       "j": "St. Louis City–Los Angeles FC",
+       "m": "Dupla hipótese: St. Louis City ou empate",
+       "o": "1,49",
+       "comp": "MLS"
+      },
+      {
+       "h": "03:00",
+       "j": "San Jose Earthquakes–Houston Dynamo",
+       "m": "Dupla hipótese: Empate ou Houston Dynamo",
+       "o": "1,66",
+       "comp": "MLS"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "2,29",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "20:15",
+       "d": "SEX",
+       "j": "Sporting CP vence o Marítimo",
+       "m": "Resultado final",
+       "o": "1,17",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "19:45",
+       "d": "SÁB",
+       "j": "Estrasburgo vence o Lorient",
+       "m": "Resultado final",
+       "o": "1,96",
+       "comp": "Ligue 1"
+      }
+     ]
+    }
+   ]
+  },
   {
    "dia": "2026-12-02",
    "rotulo": "Quarta-feira · 2 de dezembro de 2026",
@@ -220,15 +306,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,12",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Hearts–Aberdeen (4-1)",
      "legs": [
       {
        "h": "19:45",
        "j": "Hearts–Aberdeen",
        "m": "Dupla hipótese: Hearts ou empate",
        "o": "1,12",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "ok",
+       "x": "4-1"
       }
      ]
     },
@@ -236,29 +324,35 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,38",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: St Johnstone–St Mirren (1-4) · 2 certas",
      "legs": [
       {
        "h": "19:45",
        "j": "St Johnstone–St Mirren",
        "m": "Dupla hipótese: St Johnstone ou empate",
        "o": "1,25",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-4"
       },
       {
        "h": "19:45",
        "j": "Falkirk–Motherwell",
        "m": "Dupla hipótese: Falkirk ou empate",
        "o": "1,36",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "20:15",
        "j": "Newcastle–Manchester United",
        "m": "Dupla hipótese: Newcastle ou empate",
        "o": "1,40",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-1"
       }
      ]
     },
@@ -266,29 +360,35 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,14",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Castellón vence o Cultural Leonesa (Castellón venceu 4-0); Kilmarnock–Hibernian (1-2); Brentford–Arsenal (1-1)",
      "legs": [
       {
        "h": "19:00",
        "j": "Castellón vence o Cultural Leonesa",
        "m": "Resultado final",
        "o": "1,90",
-       "comp": "Taça de Rei de Espanha"
+       "comp": "Taça de Rei de Espanha",
+       "r": "ok",
+       "x": "Castellón venceu 4-0"
       },
       {
        "h": "19:45",
        "j": "Kilmarnock–Hibernian",
        "m": "Dupla hipótese: Empate ou Hibernian",
        "o": "1,32",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "ok",
+       "x": "1-2"
       },
       {
        "h": "20:15",
        "j": "Brentford–Arsenal",
        "m": "Dupla hipótese: Empate ou Arsenal",
        "o": "1,25",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "1-1"
       }
      ]
     },
@@ -296,8 +396,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "1,75",
-     "e": "pendente",
-     "d": "",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "20:15",
@@ -9857,31 +9957,31 @@
   }
  ],
  "estatisticas": {
-  "decididos": 259,
-  "ganhos": 138,
-  "pernas": 484,
-  "pernas_ok": 346,
-  "dias": 70,
+  "decididos": 262,
+  "ganhos": 140,
+  "pernas": 491,
+  "pernas_ok": 352,
+  "dias": 71,
   "odd_media": "1,38",
   "tipos": [
    {
-    "ok": 55,
-    "dec": 66,
-    "pct": 83,
+    "ok": 56,
+    "dec": 67,
+    "pct": 84,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
     "ok": 36,
-    "dec": 65,
+    "dec": 66,
     "pct": 55,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
-    "ok": 26,
-    "dec": 64,
-    "pct": 41,
+    "ok": 27,
+    "dec": 65,
+    "pct": 42,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
@@ -9890,13 +9990,13 @@
     "dec": 64,
     "pct": 33,
     "nome": "Múltipla dos próximos dias",
-    "pend": 5
+    "pend": 6
    }
   ],
   "mercados": [
    {
-    "ok": 170,
-    "dec": 269,
+    "ok": 171,
+    "dec": 270,
     "pct": 63,
     "nome": "Resultado final"
    },
@@ -9977,6 +10077,12 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Benfica ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
+    "nome": "Dupla hipótese: Newcastle ou empate"
    },
    {
     "ok": 2,
@@ -10085,6 +10191,36 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Hearts ou empate"
+   },
+   {
+    "ok": 0,
+    "dec": 1,
+    "pct": 0,
+    "nome": "Dupla hipótese: St Johnstone ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Falkirk ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Empate ou Hibernian"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Empate ou Arsenal"
    },
    {
     "ok": 1,
@@ -10501,12 +10637,6 @@
     "nome": "Dupla hipótese: Manchester Utd ou empate"
    },
    {
-    "ok": 0,
-    "dec": 1,
-    "pct": 0,
-    "nome": "Dupla hipótese: Newcastle ou empate"
-   },
-   {
     "ok": 1,
     "dec": 1,
     "pct": 100,
@@ -10695,21 +10825,21 @@
   ],
   "faixas": [
    {
-    "ok": 184,
-    "dec": 221,
+    "ok": 186,
+    "dec": 224,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 90,
-    "dec": 120,
-    "pct": 75,
+    "ok": 93,
+    "dec": 123,
+    "pct": 76,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 72,
-    "dec": 143,
-    "pct": 50,
+    "ok": 73,
+    "dec": 144,
+    "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -10718,8 +10848,15 @@
     "ok": 0,
     "dec": 0,
     "pct": null,
-    "nome": "Quarta-feira, 2 de dezembro",
+    "nome": "Quinta-feira, 3 de dezembro",
     "pend": 4
+   },
+   {
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
+    "nome": "Quarta-feira, 2 de dezembro",
+    "pend": 1
    },
    {
     "ok": 3,
