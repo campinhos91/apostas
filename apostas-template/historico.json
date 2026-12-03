@@ -1,5 +1,135 @@
 [
  {
+  "dia": "2026-12-04",
+  "rotulo": "Sexta-feira · 4 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,14",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:15",
+      "j": "Sporting CP vence o Marítimo",
+      "m": "Resultado final",
+      "o": "1,14",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,46",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "Bolonha–Roma",
+      "m": "Dupla hipótese: Empate ou Roma",
+      "o": "1,16",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:00",
+      "j": "Alavés vence o Espanhol",
+      "m": "Resultado final",
+      "o": "1,86",
+      "comp": "La Liga"
+     },
+     {
+      "h": "20:15",
+      "j": "Sporting CP vence o Marítimo",
+      "m": "Resultado final",
+      "o": "1,14",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,75",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:30",
+      "j": "Bayern Munique vence o Paderborn",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "19:45",
+      "j": "Bolonha–Roma",
+      "m": "Dupla hipótese: Empate ou Roma",
+      "o": "1,16",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:00",
+      "j": "Alavés vence o Espanhol",
+      "m": "Resultado final",
+      "o": "1,86",
+      "comp": "La Liga"
+     },
+     {
+      "h": "20:15",
+      "j": "Sporting CP vence o Marítimo",
+      "m": "Resultado final",
+      "o": "1,14",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,51",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "14:30",
+      "d": "SÁB",
+      "j": "Bayer Leverkusen vence o Mönchengladbach",
+      "m": "Resultado final",
+      "o": "1,24",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Celtic vence o St Johnstone",
+      "m": "Resultado final",
+      "o": "1,16",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "20:30",
+      "d": "SÁB",
+      "j": "Sporting Braga vence o Arouca",
+      "m": "Resultado final",
+      "o": "1,56",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "20:00",
+      "d": "TER",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga dos Campeões"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-03",
   "rotulo": "Quinta-feira · 3 de dezembro de 2026",
   "boletins": [
@@ -88,8 +218,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,29",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "20:15",
