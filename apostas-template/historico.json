@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,49",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)",
     "legs": [
      {
       "h": "00:00",
       "j": "New England Revolution–Philadelphia Union",
       "m": "Dupla hipótese: New England Revolution ou empate",
       "o": "1,49",
-      "comp": "MLS"
+      "comp": "MLS",
+      "r": "ok",
+      "x": "2-1"
      }
     ]
    },
@@ -23,22 +25,26 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,47",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: San Jose Earthquakes–Houston Dynamo (3-1) · 1 certa",
     "legs": [
      {
       "h": "01:30",
       "j": "St. Louis City–Los Angeles FC",
       "m": "Dupla hipótese: St. Louis City ou empate",
       "o": "1,49",
-      "comp": "MLS"
+      "comp": "MLS",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "03:00",
       "j": "San Jose Earthquakes–Houston Dynamo",
       "m": "Dupla hipótese: Empate ou Houston Dynamo",
       "o": "1,66",
-      "comp": "MLS"
+      "comp": "MLS",
+      "r": "no",
+      "x": "3-1"
      }
     ]
    },
@@ -46,29 +52,35 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,69",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: San Jose Earthquakes–Houston Dynamo (3-1) · 2 certas",
     "legs": [
      {
       "h": "00:00",
       "j": "New England Revolution–Philadelphia Union",
       "m": "Dupla hipótese: New England Revolution ou empate",
       "o": "1,49",
-      "comp": "MLS"
+      "comp": "MLS",
+      "r": "ok",
+      "x": "2-1"
      },
      {
       "h": "01:30",
       "j": "St. Louis City–Los Angeles FC",
       "m": "Dupla hipótese: St. Louis City ou empate",
       "o": "1,49",
-      "comp": "MLS"
+      "comp": "MLS",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "03:00",
       "j": "San Jose Earthquakes–Houston Dynamo",
       "m": "Dupla hipótese: Empate ou Houston Dynamo",
       "o": "1,66",
-      "comp": "MLS"
+      "comp": "MLS",
+      "r": "no",
+      "x": "3-1"
      }
     ]
    },

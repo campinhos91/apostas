@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T23:55:24+00:00",
+ "atualizado": "2026-12-03T10:55:42+00:00",
  "dia": "2026-12-03",
  "rotulo": "Quinta-feira · 3 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -206,15 +206,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,49",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)",
      "legs": [
       {
        "h": "00:00",
        "j": "New England Revolution–Philadelphia Union",
        "m": "Dupla hipótese: New England Revolution ou empate",
        "o": "1,49",
-       "comp": "MLS"
+       "comp": "MLS",
+       "r": "ok",
+       "x": "2-1"
       }
      ]
     },
@@ -222,22 +224,26 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,47",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: San Jose Earthquakes–Houston Dynamo (3-1) · 1 certa",
      "legs": [
       {
        "h": "01:30",
        "j": "St. Louis City–Los Angeles FC",
        "m": "Dupla hipótese: St. Louis City ou empate",
        "o": "1,49",
-       "comp": "MLS"
+       "comp": "MLS",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "03:00",
        "j": "San Jose Earthquakes–Houston Dynamo",
        "m": "Dupla hipótese: Empate ou Houston Dynamo",
        "o": "1,66",
-       "comp": "MLS"
+       "comp": "MLS",
+       "r": "no",
+       "x": "3-1"
       }
      ]
     },
@@ -245,29 +251,35 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,69",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: San Jose Earthquakes–Houston Dynamo (3-1) · 2 certas",
      "legs": [
       {
        "h": "00:00",
        "j": "New England Revolution–Philadelphia Union",
        "m": "Dupla hipótese: New England Revolution ou empate",
        "o": "1,49",
-       "comp": "MLS"
+       "comp": "MLS",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "01:30",
        "j": "St. Louis City–Los Angeles FC",
        "m": "Dupla hipótese: St. Louis City ou empate",
        "o": "1,49",
-       "comp": "MLS"
+       "comp": "MLS",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "03:00",
        "j": "San Jose Earthquakes–Houston Dynamo",
        "m": "Dupla hipótese: Empate ou Houston Dynamo",
        "o": "1,66",
-       "comp": "MLS"
+       "comp": "MLS",
+       "r": "no",
+       "x": "3-1"
       }
      ]
     },
@@ -9967,33 +9979,33 @@
   }
  ],
  "estatisticas": {
-  "decididos": 262,
-  "ganhos": 141,
-  "pernas": 494,
-  "pernas_ok": 355,
+  "decididos": 265,
+  "ganhos": 142,
+  "pernas": 497,
+  "pernas_ok": 357,
   "dias": 71,
   "odd_media": "1,38",
   "tipos": [
    {
-    "ok": 56,
-    "dec": 67,
+    "ok": 57,
+    "dec": 68,
     "pct": 84,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 37,
-    "dec": 66,
-    "pct": 56,
+    "dec": 67,
+    "pct": 55,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 27,
-    "dec": 65,
-    "pct": 42,
+    "dec": 66,
+    "pct": 41,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 21,
@@ -10201,6 +10213,24 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: New England Revolution ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: St. Louis City ou empate"
+   },
+   {
+    "ok": 0,
+    "dec": 1,
+    "pct": 0,
+    "nome": "Dupla hipótese: Empate ou Houston Dynamo"
    },
    {
     "ok": 1,
@@ -10853,19 +10883,19 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 75,
-    "dec": 146,
-    "pct": 51,
+    "ok": 77,
+    "dec": 149,
+    "pct": 52,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
-    "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
     "nome": "Quinta-feira, 3 de dezembro",
-    "pend": 4
+    "pend": 1
    },
    {
     "ok": 3,
