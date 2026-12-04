@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-03T23:24:36+00:00",
- "dia": "2026-12-04",
- "rotulo": "Sexta-feira · 4 de dezembro de 2026",
+ "atualizado": "2026-12-04T23:23:07+00:00",
+ "dia": "2026-12-05",
+ "rotulo": "Sábado · 5 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,17 +14,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)"
+   "d": "Todas as pernas certas: Sporting CP vence o Marítimo (3-2)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: San Jose Earthquakes–Houston Dynamo (3-1) · 1 certa"
+   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: San Jose Earthquakes–Houston Dynamo (3-1) · 2 certas"
+   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -39,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "20:15",
-     "j": "Sporting CP vence o Marítimo",
+     "h": "14:30",
+     "j": "Bayer Leverkusen vence o Mönchengladbach",
      "m": "Resultado final",
-     "o": "1,14",
-     "comp": "Liga Portugal Betclic"
+     "o": "1,26",
+     "comp": "Bundesliga"
     }
    ],
-   "total": "1,14",
+   "total": "1,26",
    "rodape": "Uma seleção"
   },
   {
@@ -55,28 +55,28 @@
    "risco": "médio",
    "legs": [
     {
+     "h": "14:30",
+     "j": "Bayer Leverkusen vence o Mönchengladbach",
+     "m": "Resultado final",
+     "o": "1,26",
+     "comp": "Bundesliga"
+    },
+    {
+     "h": "15:30",
+     "j": "Feyenoord vence o Willem II",
+     "m": "Resultado final",
+     "o": "1,19",
+     "comp": "Eredivisie"
+    },
+    {
      "h": "19:45",
-     "j": "Bolonha–Roma",
-     "m": "Dupla hipótese: Empate ou Roma",
-     "o": "1,16",
+     "j": "Nápoles vence o Lecce",
+     "m": "Resultado final",
+     "o": "1,30",
      "comp": "Superliga (Itália)"
-    },
-    {
-     "h": "20:00",
-     "j": "Alavés vence o Espanhol",
-     "m": "Resultado final",
-     "o": "1,86",
-     "comp": "La Liga"
-    },
-    {
-     "h": "20:15",
-     "j": "Sporting CP vence o Marítimo",
-     "m": "Resultado final",
-     "o": "1,14",
-     "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "2,46",
+   "total": "1,95",
    "rodape": "3 seleções"
   },
   {
@@ -85,36 +85,50 @@
    "risco": "alto",
    "legs": [
     {
-     "h": "19:30",
-     "j": "Bayern Munique vence o Paderborn",
+     "h": "14:30",
+     "j": "Bayer Leverkusen vence o Mönchengladbach",
      "m": "Resultado final",
-     "o": "1,12",
+     "o": "1,26",
      "comp": "Bundesliga"
     },
     {
+     "h": "15:00",
+     "j": "Celtic vence o St Johnstone",
+     "m": "Resultado final",
+     "o": "1,15",
+     "comp": "Primeira Liga (Escócia)"
+    },
+    {
+     "h": "15:30",
+     "j": "Benfica vence o Nacional",
+     "m": "Resultado final",
+     "o": "1,14",
+     "comp": "Liga Portugal Betclic"
+    },
+    {
+     "h": "15:30",
+     "j": "Feyenoord vence o Willem II",
+     "m": "Resultado final",
+     "o": "1,19",
+     "comp": "Eredivisie"
+    },
+    {
      "h": "19:45",
-     "j": "Bolonha–Roma",
-     "m": "Dupla hipótese: Empate ou Roma",
-     "o": "1,16",
+     "j": "Nápoles vence o Lecce",
+     "m": "Resultado final",
+     "o": "1,30",
      "comp": "Superliga (Itália)"
     },
     {
      "h": "20:00",
-     "j": "Alavés vence o Espanhol",
-     "m": "Resultado final",
-     "o": "1,86",
-     "comp": "La Liga"
-    },
-    {
-     "h": "20:15",
-     "j": "Sporting CP vence o Marítimo",
+     "j": "Barcelona vence o Celta Vigo",
      "m": "Resultado final",
      "o": "1,14",
-     "comp": "Liga Portugal Betclic"
+     "comp": "La Liga"
     }
    ],
-   "total": "2,75",
-   "rodape": "4 seleções · falhar uma perde tudo"
+   "total": "2,91",
+   "rodape": "6 seleções · falhar uma perde tudo"
   }
  ],
  "proximos": [
@@ -124,112 +138,268 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "14:30",
-     "d": "SÁB",
-     "j": "Bayer Leverkusen vence o Mönchengladbach",
+     "h": "17:00",
+     "d": "DOM",
+     "j": "Juventus vence o Udinese",
      "m": "Resultado final",
-     "o": "1,24",
-     "comp": "Bundesliga"
+     "o": "1,40",
+     "comp": "Superliga (Itália)"
     },
     {
-     "h": "15:00",
-     "d": "SÁB",
-     "j": "Celtic vence o St Johnstone",
+     "h": "19:45",
+     "d": "DOM",
+     "j": "Milan vence o Parma",
      "m": "Resultado final",
-     "o": "1,16",
-     "comp": "Primeira Liga (Escócia)"
+     "o": "1,18",
+     "comp": "Superliga (Itália)"
     },
     {
-     "h": "20:30",
-     "d": "SÁB",
-     "j": "Sporting Braga vence o Arouca",
+     "h": "20:00",
+     "d": "SEG",
+     "j": "Sevilha vence o Málaga",
      "m": "Resultado final",
-     "o": "1,56",
-     "comp": "Liga Portugal Betclic"
+     "o": "1,38",
+     "comp": "La Liga"
     },
     {
      "h": "20:00",
      "d": "TER",
      "j": "Bayern Munique vence o Slavia Praga",
      "m": "Resultado final",
-     "o": "1,12",
+     "o": "1,13",
      "comp": "Liga dos Campeões"
     }
    ],
-   "total": "2,51",
-   "rodape": "4 seleções · sábado e terça"
+   "total": "2,58",
+   "rodape": "4 seleções · domingo, segunda e terça"
   }
  ],
  "amanha": [
   {
-   "h": "14:30",
-   "d": "SÁB",
-   "j": "Bayer Leverkusen vence o Mönchengladbach",
+   "h": "14:00",
+   "d": "DOM",
+   "j": "Newcastle vence o Sunderland",
    "m": "Resultado final",
-   "o": "1,24",
-   "comp": "Bundesliga",
-   "n": "Modelo dá 68% ao Leverkusen em casa (fair 1,48) contra os 81% implícitos pela odd; forma VDDVVV e confronto direto muito favorável (4V4E0D nos últimos 8)."
+   "o": "1,75",
+   "comp": "Premier League",
+   "n": "Modelo dá 53% ao Newcastle em casa (fair 1,90), perto dos 57% implícitos pela odd; boa forma recente (VDEEVV) e Sunderland fraco fora (5V8E13D em 26 jogos)."
   },
   {
-   "h": "15:00",
-   "d": "SÁB",
-   "j": "Celtic vence o St Johnstone",
+   "h": "15:15",
+   "d": "DOM",
+   "j": "Real Madrid vence o Athletic Bilbao",
    "m": "Resultado final",
-   "o": "1,16",
-   "comp": "Primeira Liga (Escócia)",
-   "n": "Modelo dá 74% ao Celtic em casa (fair 1,35) contra os 86% implícitos pela odd; diferença grande, mas domínio total em casa (32V3E5D em 40 jogos, 2,7 golos por jogo) e 6V1E1D no confronto direto."
-  },
-  {
-   "h": "15:30",
-   "d": "SÁB",
-   "j": "Benfica vence o Nacional",
-   "m": "Resultado final",
-   "o": "1,16",
-   "comp": "Liga Portugal Betclic",
-   "n": "Modelo dá 67% ao Benfica fora (fair 1,49) contra os 86% implícitos pela odd; diferença grande, mas venceu os 4 últimos confrontos diretos e tem o melhor ataque fora (2,2 golos por jogo)."
-  },
-  {
-   "h": "20:00",
-   "d": "SÁB",
-   "j": "Barcelona vence o Celta Vigo",
-   "m": "Resultado final",
-   "o": "1,15",
+   "o": "1,50",
    "comp": "La Liga",
-   "n": "Modelo dá 74% ao Barcelona em casa (fair 1,35) contra os 87% implícitos pela odd; diferença grande, mas 35V1E4D em 40 jogos em casa (3,0 golos por jogo) e 6V1E1D no confronto direto."
+   "n": "Modelo dá 51% ao Real Madrid fora (fair 1,97) contra os 67% implícitos pela odd; diferença grande, mas confronto direto muito favorável (só 1 derrota em 8) e boa forma (VVVVDV)."
   },
   {
-   "h": "20:30",
-   "d": "SÁB",
-   "j": "Sporting Braga vence o Arouca",
+   "h": "16:30",
+   "d": "DOM",
+   "j": "Arsenal vence o Tottenham",
    "m": "Resultado final",
-   "o": "1,56",
-   "comp": "Liga Portugal Betclic",
-   "n": "Modelo dá 55% ao Sporting Braga em casa (fair 1,82), perto dos 64% implícitos pela odd; confronto direto muito favorável (7V0E1D nos últimos 8) e forma recente a melhorar (DDDVVE)."
+   "o": "1,89",
+   "comp": "Premier League",
+   "n": "Modelo dá 55% ao Arsenal fora (fair 1,83), acima dos 53% implícitos pela odd; confronto direto muito desfavorável ao Tottenham (0V1E7D nos últimos 8)."
+  },
+  {
+   "h": "17:00",
+   "d": "DOM",
+   "j": "Juventus vence o Udinese",
+   "m": "Resultado final",
+   "o": "1,40",
+   "comp": "Superliga (Itália)",
+   "n": "Modelo dá 58% à Juventus em casa (fair 1,73) contra os 71% implícitos pela odd; confronto direto muito favorável (7V0E1D nos últimos 8) e boa forma em casa."
+  },
+  {
+   "h": "19:45",
+   "d": "DOM",
+   "j": "Milan vence o Parma",
+   "m": "Resultado final",
+   "o": "1,18",
+   "comp": "Superliga (Itália)",
+   "n": "Modelo dá 63% ao Milan em casa (fair 1,58) contra os 85% implícitos pela odd; diferença grande, mas boa forma (VDVVVV) e Parma fraco fora (8V11E19D em 38 jogos)."
   }
  ],
  "fora": [
   [
-   "Toulouse–PSG (1,38 PSG)",
-   "Modelo dá só 53% ao PSG fora (fair 1,88) contra os 73% implícitos pela odd; diferença grande"
-  ],
-  [
-   "Ajax–Utrecht (1,27 Ajax)",
-   "Modelo dá só 58% ao Ajax em casa (fair 1,71) contra os 79% implícitos pela odd; diferença grande"
-  ],
-  [
    "Villarreal–Sabah FK (1,14 Villarreal)",
-   "Modelo dá só 55% ao Villarreal em casa (fair 1,81) contra os 88% implícitos pela odd; diferença muito grande, apesar do adversário ser do Azerbaijão"
+   "Modelo dá só 55% ao Villarreal em casa (fair 1,81) contra os 88% implícitos pela odd; diferença muito grande, mesmo com o adversário do Azerbaijão"
   ],
   [
-   "Telstar–Groningen",
-   "Sem favorito claro (modelo: 38% Telstar, 25% empate, 37% Groningen); sem valor para boletim"
+   "Ajax–Utrecht (1,29 Ajax)",
+   "Modelo dá só 58% ao Ajax em casa (fair 1,71) contra os 78% implícitos pela odd; confronto direto desfavorável (Utrecht venceu 3 dos últimos 4)"
+  ],
+  [
+   "Roma–Sporting CP (1,50 Roma, Liga dos Campeões)",
+   "Modelo dá apenas 49% à Roma em casa (fair 2,04) contra os 67% implícitos pela odd; sem favorito claro"
+  ],
+  [
+   "Santa Clara–FC Porto (1,42 Porto)",
+   "Modelo dá 54% ao FC Porto fora (fair 1,86) contra os 70% implícitos pela odd; diferença grande apesar da forma 6V em 6"
+  ],
+  [
+   "Rayo Vallecano–Levante",
+   "Sem favorito claro (modelo: 47% casa, 28% empate, 26% fora); sem valor para boletim"
+  ],
+  [
+   "Lazio–Atalanta",
+   "Odds equilibradas (1,91/3,70/3,25), sem favorito claro"
+  ],
+  [
+   "Rio Ave–Casa Pia AC",
+   "Odds equilibradas (2,23/3,32/3,22), sem favorito claro"
   ],
   [
    "Cobertura da Betclic",
-   "betclic.pt respondeu normalmente (sem 403). Consultadas cerca de 20 das competições autorizadas: Liga Portugal Betclic, Taça de Portugal (sem jogos mostrados), Premier League, Championship, FA Cup, Escócia Premiership, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões, Liga Europa, Liga Conferência, Liga das Nações (só mostrou jogos de março), MLS, Liga MX, Argentina Primera e Brasil Série A (sem jogos mostrados, possível fim de época). Não verificadas as ligas menores (Dinamarca, Finlândia, Grécia, Noruega, Roménia, Sérvia, Suécia, Áustria, Bulgária, Brasil Copa, Chile, Colômbia, Peru, Uruguai, México Liga de Expansión, USL, NWSL, Costa Rica, Guatemala, Honduras, Japão, Coreia do Sul, Arábia Saudita, Uzbequistão, Angola, Argélia, Taça dos Libertadores, Taça Sul-Americana) nem as taças nacionais fora da Inglaterra/Portugal."
+   "betclic.pt respondeu normalmente (sem 403). Consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Liga dos Campeões, Eredivisie, Escócia Premiership e Liga Europa. A Liga Conferência deu 403 e não foi consultada. A Liga das Nações só tem jogos marcados para março (pausa). Não verificadas as ligas menores (Dinamarca, Finlândia, Grécia, Noruega, Roménia, Sérvia, Suécia, Áustria, Bulgária, Brasil, Argentina, MLS, Liga MX, Japão, Coreia do Sul, Arábia Saudita, taças europeias de qualificação) nem as taças nacionais fora de Portugal."
   ]
  ],
  "historico": [
+  {
+   "dia": "2026-12-05",
+   "rotulo": "Sábado · 5 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,26",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "14:30",
+       "j": "Bayer Leverkusen vence o Mönchengladbach",
+       "m": "Resultado final",
+       "o": "1,26",
+       "comp": "Bundesliga"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "1,95",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "14:30",
+       "j": "Bayer Leverkusen vence o Mönchengladbach",
+       "m": "Resultado final",
+       "o": "1,26",
+       "comp": "Bundesliga"
+      },
+      {
+       "h": "15:30",
+       "j": "Feyenoord vence o Willem II",
+       "m": "Resultado final",
+       "o": "1,19",
+       "comp": "Eredivisie"
+      },
+      {
+       "h": "19:45",
+       "j": "Nápoles vence o Lecce",
+       "m": "Resultado final",
+       "o": "1,30",
+       "comp": "Superliga (Itália)"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla arriscada",
+     "c": "t3",
+     "total": "2,91",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "14:30",
+       "j": "Bayer Leverkusen vence o Mönchengladbach",
+       "m": "Resultado final",
+       "o": "1,26",
+       "comp": "Bundesliga"
+      },
+      {
+       "h": "15:00",
+       "j": "Celtic vence o St Johnstone",
+       "m": "Resultado final",
+       "o": "1,15",
+       "comp": "Primeira Liga (Escócia)"
+      },
+      {
+       "h": "15:30",
+       "j": "Benfica vence o Nacional",
+       "m": "Resultado final",
+       "o": "1,14",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "15:30",
+       "j": "Feyenoord vence o Willem II",
+       "m": "Resultado final",
+       "o": "1,19",
+       "comp": "Eredivisie"
+      },
+      {
+       "h": "19:45",
+       "j": "Nápoles vence o Lecce",
+       "m": "Resultado final",
+       "o": "1,30",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "20:00",
+       "j": "Barcelona vence o Celta Vigo",
+       "m": "Resultado final",
+       "o": "1,14",
+       "comp": "La Liga"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "2,58",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "17:00",
+       "d": "DOM",
+       "j": "Juventus vence o Udinese",
+       "m": "Resultado final",
+       "o": "1,40",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "19:45",
+       "d": "DOM",
+       "j": "Milan vence o Parma",
+       "m": "Resultado final",
+       "o": "1,18",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "20:00",
+       "d": "SEG",
+       "j": "Sevilha vence o Málaga",
+       "m": "Resultado final",
+       "o": "1,38",
+       "comp": "La Liga"
+      },
+      {
+       "h": "20:00",
+       "d": "TER",
+       "j": "Bayern Munique vence o Slavia Praga",
+       "m": "Resultado final",
+       "o": "1,13",
+       "comp": "Liga dos Campeões"
+      }
+     ]
+    }
+   ]
+  },
   {
    "dia": "2026-12-04",
    "rotulo": "Sexta-feira · 4 de dezembro de 2026",
@@ -238,15 +408,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,14",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Sporting CP vence o Marítimo (3-2)",
      "legs": [
       {
        "h": "20:15",
        "j": "Sporting CP vence o Marítimo",
        "m": "Resultado final",
        "o": "1,14",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       }
      ]
     },
@@ -254,29 +426,35 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,46",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 1 certa",
      "legs": [
       {
        "h": "19:45",
        "j": "Bolonha–Roma",
        "m": "Dupla hipótese: Empate ou Roma",
        "o": "1,16",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "1-0"
       },
       {
        "h": "20:00",
        "j": "Alavés vence o Espanhol",
        "m": "Resultado final",
        "o": "1,86",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "no",
+       "x": "2-2"
       },
       {
        "h": "20:15",
        "j": "Sporting CP vence o Marítimo",
        "m": "Resultado final",
        "o": "1,14",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       }
      ]
     },
@@ -284,36 +462,44 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,75",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 2 certas",
      "legs": [
       {
        "h": "19:30",
        "j": "Bayern Munique vence o Paderborn",
        "m": "Resultado final",
        "o": "1,12",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "19:45",
        "j": "Bolonha–Roma",
        "m": "Dupla hipótese: Empate ou Roma",
        "o": "1,16",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "1-0"
       },
       {
        "h": "20:00",
        "j": "Alavés vence o Espanhol",
        "m": "Resultado final",
        "o": "1,86",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "no",
+       "x": "2-2"
       },
       {
        "h": "20:15",
        "j": "Sporting CP vence o Marítimo",
        "m": "Resultado final",
        "o": "1,14",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       }
      ]
     },
@@ -321,8 +507,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,51",
-     "e": "pendente",
-     "d": "",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "14:30",
@@ -450,7 +636,7 @@
      "c": "t4",
      "total": "2,29",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 2 pernas certas até agora",
      "legs": [
       {
        "h": "20:15",
@@ -458,7 +644,9 @@
        "j": "Sporting CP vence o Marítimo",
        "m": "Resultado final",
        "o": "1,17",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       },
       {
        "h": "19:45",
@@ -699,7 +887,7 @@
      "c": "t4",
      "total": "2,20",
      "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "19:30",
@@ -717,7 +905,9 @@
        "j": "Bayern Munique vence o Paderborn",
        "m": "Resultado final",
        "o": "1,17",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "20:15",
@@ -829,8 +1019,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,83",
-     "e": "nao verificado",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Manchester City vence o Leeds (2-0); Chelsea vence o Crystal Palace (2-1); Bayern Munique vence o Paderborn (1-0)",
      "legs": [
       {
        "h": "19:30",
@@ -858,7 +1048,9 @@
        "j": "Bayern Munique vence o Paderborn",
        "m": "Resultado final",
        "o": "1,15",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "1-0"
       }
      ]
     }
@@ -963,7 +1155,7 @@
      "c": "t4",
      "total": "2,82",
      "e": "nao verificado",
-     "d": "2 de 5 pernas certas até agora",
+     "d": "3 de 5 pernas certas até agora",
      "legs": [
       {
        "h": "19:30",
@@ -991,7 +1183,9 @@
        "j": "Bayern Munique vence o Paderborn",
        "m": "Resultado final",
        "o": "1,17",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "19:45",
@@ -10141,46 +10335,46 @@
   }
  ],
  "estatisticas": {
-  "decididos": 265,
-  "ganhos": 142,
-  "pernas": 497,
-  "pernas_ok": 357,
-  "dias": 72,
+  "decididos": 269,
+  "ganhos": 144,
+  "pernas": 501,
+  "pernas_ok": 359,
+  "dias": 73,
   "odd_media": "1,38",
   "tipos": [
    {
-    "ok": 57,
-    "dec": 68,
+    "ok": 58,
+    "dec": 69,
     "pct": 84,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
     "ok": 37,
-    "dec": 67,
-    "pct": 55,
+    "dec": 68,
+    "pct": 54,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
     "ok": 27,
-    "dec": 66,
-    "pct": 41,
+    "dec": 67,
+    "pct": 40,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
    {
-    "ok": 21,
-    "dec": 64,
-    "pct": 33,
+    "ok": 22,
+    "dec": 65,
+    "pct": 34,
     "nome": "Múltipla dos próximos dias",
     "pend": 7
    }
   ],
   "mercados": [
    {
-    "ok": 173,
-    "dec": 272,
+    "ok": 175,
+    "dec": 275,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -10375,6 +10569,12 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 0,
+    "dec": 1,
+    "pct": 0,
+    "nome": "Dupla hipótese: Empate ou Roma"
    },
    {
     "ok": 1,
@@ -11033,8 +11233,8 @@
   ],
   "faixas": [
    {
-    "ok": 187,
-    "dec": 225,
+    "ok": 189,
+    "dec": 228,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -11046,8 +11246,8 @@
    },
    {
     "ok": 77,
-    "dec": 149,
-    "pct": 52,
+    "dec": 150,
+    "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -11056,8 +11256,15 @@
     "ok": 0,
     "dec": 0,
     "pct": null,
-    "nome": "Sexta-feira, 4 de dezembro",
+    "nome": "Sábado, 5 de dezembro",
     "pend": 4
+   },
+   {
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
+    "nome": "Sexta-feira, 4 de dezembro",
+    "pend": 1
    },
    {
     "ok": 1,
@@ -11081,11 +11288,11 @@
     "pend": 1
    },
    {
-    "ok": 3,
-    "dec": 3,
+    "ok": 4,
+    "dec": 4,
     "pct": 100,
     "nome": "Segunda-feira, 30 de novembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 1,
