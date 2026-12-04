@@ -152,7 +152,7 @@
     "c": "t1",
     "total": "1,14",
     "e": "ganho",
-    "d": "Todas as pernas certas: Sporting CP vence o Marítimo (3-2)",
+    "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)",
     "legs": [
      {
       "h": "20:15",
@@ -251,7 +251,7 @@
     "c": "t4",
     "total": "2,51",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 2 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
@@ -502,7 +502,7 @@
     "c": "t4",
     "total": "1,75",
     "e": "nao verificado",
-    "d": "1 de 3 pernas certas até agora",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "20:15",
@@ -510,7 +510,9 @@
       "j": "Sporting vence o Marítimo",
       "m": "Resultado final",
       "o": "1,16",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-2"
      },
      {
       "h": "19:45",
@@ -629,8 +631,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,20",
-    "e": "nao verificado",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Manchester City vence o Leeds (2-0); Bayern Munique vence o Paderborn (1-0); Sporting vence o Marítimo (3-2)",
     "legs": [
      {
       "h": "19:30",
@@ -658,7 +660,9 @@
       "j": "Sporting vence o Marítimo",
       "m": "Resultado final",
       "o": "1,17",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-2"
      }
     ]
    }
@@ -897,8 +901,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,82",
-    "e": "nao verificado",
-    "d": "3 de 5 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Bolonha–Roma (1-0) · 4 certas",
     "legs": [
      {
       "h": "19:30",
@@ -936,7 +940,9 @@
       "j": "Bolonha–Roma",
       "m": "Dupla hipótese: Roma ou empate",
       "o": "1,19",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "no",
+      "x": "1-0"
      },
      {
       "h": "20:00",
@@ -944,7 +950,9 @@
       "j": "Alavés–Espanhol",
       "m": "Dupla hipótese: Alavés ou empate",
       "o": "1,20",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "2-2"
      }
     ]
    }
