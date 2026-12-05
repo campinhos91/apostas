@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T16:54:55+00:00",
+ "atualizado": "2026-12-05T19:55:00+00:00",
  "dia": "2026-12-05",
  "rotulo": "Sábado · 5 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -282,8 +282,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "1,95",
-     "e": "pendente",
-     "d": "1 de 3 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Feyenoord vence o Willem II (0-1) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "14:30",
@@ -299,7 +299,9 @@
        "j": "Feyenoord vence o Willem II",
        "m": "Resultado final",
        "o": "1,19",
-       "comp": "Eredivisie"
+       "comp": "Eredivisie",
+       "r": "no",
+       "x": "0-1"
       },
       {
        "h": "19:45",
@@ -314,8 +316,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,91",
-     "e": "pendente",
-     "d": "2 de 6 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Feyenoord vence o Willem II (0-1) · 3 certas, 2 por jogar",
      "legs": [
       {
        "h": "14:30",
@@ -340,14 +342,18 @@
        "j": "Benfica vence o Nacional",
        "m": "Resultado final",
        "o": "1,14",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "15:30",
        "j": "Feyenoord vence o Willem II",
        "m": "Resultado final",
        "o": "1,19",
-       "comp": "Eredivisie"
+       "comp": "Eredivisie",
+       "r": "no",
+       "x": "0-1"
       },
       {
        "h": "19:45",
@@ -10355,10 +10361,10 @@
   }
  ],
  "estatisticas": {
-  "decididos": 272,
+  "decididos": 274,
   "ganhos": 146,
-  "pernas": 506,
-  "pernas_ok": 363,
+  "pernas": 508,
+  "pernas_ok": 364,
   "dias": 73,
   "odd_media": "1,38",
   "tipos": [
@@ -10371,17 +10377,17 @@
    },
    {
     "ok": 37,
-    "dec": 68,
+    "dec": 69,
     "pct": 54,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 27,
-    "dec": 67,
+    "dec": 68,
     "pct": 40,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 23,
@@ -10393,8 +10399,8 @@
   ],
   "mercados": [
    {
-    "ok": 178,
-    "dec": 278,
+    "ok": 179,
+    "dec": 280,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -11259,8 +11265,8 @@
   ],
   "faixas": [
    {
-    "ok": 193,
-    "dec": 233,
+    "ok": 194,
+    "dec": 235,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -11280,10 +11286,10 @@
   "por_dia": [
    {
     "ok": 1,
-    "dec": 1,
-    "pct": 100,
+    "dec": 3,
+    "pct": 33,
     "nome": "Sábado, 5 de dezembro",
-    "pend": 3
+    "pend": 1
    },
    {
     "ok": 1,
