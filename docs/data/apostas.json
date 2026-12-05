@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T23:24:13+00:00",
+ "atualizado": "2026-12-05T23:55:03+00:00",
  "dia": "2026-12-06",
  "rotulo": "Domingo · 6 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Bayer Leverkusen vence o Mönchengladbach (3-1)"
+   "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 1 certa"
+   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 4 certas"
+   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "3 de 4 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -307,7 +307,7 @@
      "c": "t1",
      "total": "1,26",
      "e": "ganho",
-     "d": "Todas as pernas certas: Bayer Leverkusen vence o Mönchengladbach (3-1)",
+     "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)",
      "legs": [
       {
        "h": "14:30",
@@ -424,7 +424,7 @@
      "c": "t4",
      "total": "2,58",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "3 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "17:00",
@@ -570,7 +570,7 @@
      "c": "t4",
      "total": "2,51",
      "e": "nao verificado",
-     "d": "2 de 4 pernas certas até agora",
+     "d": "3 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "14:30",
@@ -598,7 +598,9 @@
        "j": "Sporting Braga vence o Arouca",
        "m": "Resultado final",
        "o": "1,56",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       },
       {
        "h": "20:00",
@@ -701,8 +703,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,29",
-     "e": "nao verificado",
-     "d": "1 de 2 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Estrasburgo vence o Lorient (0-2) · 1 certa",
      "legs": [
       {
        "h": "20:15",
@@ -720,7 +722,9 @@
        "j": "Estrasburgo vence o Lorient",
        "m": "Resultado final",
        "o": "1,96",
-       "comp": "Ligue 1"
+       "comp": "Ligue 1",
+       "r": "no",
+       "x": "0-2"
       }
      ]
     }
@@ -824,8 +828,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "1,75",
-     "e": "nao verificado",
-     "d": "1 de 4 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Lens–Le Havre (0-1) · 2 certas, 1 por jogar",
      "legs": [
       {
        "h": "20:15",
@@ -843,7 +847,9 @@
        "j": "Lens–Le Havre",
        "m": "Dupla hipótese: Lens ou empate",
        "o": "1,11",
-       "comp": "Ligue 1"
+       "comp": "Ligue 1",
+       "r": "no",
+       "x": "0-1"
       },
       {
        "h": "20:30",
@@ -851,7 +857,9 @@
        "j": "Sporting Braga–Arouca",
        "m": "Dupla hipótese: Sporting Braga ou empate",
        "o": "1,18",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       },
       {
        "h": "17:00",
@@ -10409,10 +10417,10 @@
   }
  ],
  "estatisticas": {
-  "decididos": 274,
+  "decididos": 276,
   "ganhos": 146,
-  "pernas": 510,
-  "pernas_ok": 365,
+  "pernas": 514,
+  "pernas_ok": 367,
   "dias": 74,
   "odd_media": "1,38",
   "tipos": [
@@ -10439,16 +10447,16 @@
    },
    {
     "ok": 23,
-    "dec": 67,
-    "pct": 34,
+    "dec": 69,
+    "pct": 33,
     "nome": "Múltipla dos próximos dias",
-    "pend": 6
+    "pend": 4
    }
   ],
   "mercados": [
    {
-    "ok": 180,
-    "dec": 282,
+    "ok": 181,
+    "dec": 284,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -10697,6 +10705,18 @@
     "dec": 1,
     "pct": 100,
     "nome": "Dupla hipótese: Empate ou Arsenal"
+   },
+   {
+    "ok": 0,
+    "dec": 1,
+    "pct": 0,
+    "nome": "Dupla hipótese: Lens ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Sporting Braga ou empate"
    },
    {
     "ok": 1,
@@ -11313,9 +11333,9 @@
   ],
   "faixas": [
    {
-    "ok": 195,
-    "dec": 236,
-    "pct": 83,
+    "ok": 196,
+    "dec": 238,
+    "pct": 82,
     "nome": "Odd até 1,25"
    },
    {
@@ -11325,8 +11345,8 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 77,
-    "dec": 150,
+    "ok": 78,
+    "dec": 152,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
@@ -11355,17 +11375,17 @@
    },
    {
     "ok": 1,
-    "dec": 3,
-    "pct": 33,
+    "dec": 4,
+    "pct": 25,
     "nome": "Quinta-feira, 3 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,
-    "dec": 3,
-    "pct": 100,
+    "dec": 4,
+    "pct": 75,
     "nome": "Quarta-feira, 2 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 4,

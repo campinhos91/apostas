@@ -5,22 +5,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Bayer Leverkusen vence o Mönchengladbach (3-1)"
+   "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 1 certa"
+   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 4 certas"
+   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "3 de 4 pernas certas até agora"
   }
  ],
  "hoje": [
