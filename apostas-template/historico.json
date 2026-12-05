@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,26",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Bayer Leverkusen vence o Mönchengladbach (3-1)",
     "legs": [
      {
       "h": "14:30",
       "j": "Bayer Leverkusen vence o Mönchengladbach",
       "m": "Resultado final",
       "o": "1,26",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    },
@@ -24,14 +26,16 @@
     "c": "t2",
     "total": "1,95",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
       "j": "Bayer Leverkusen vence o Mönchengladbach",
       "m": "Resultado final",
       "o": "1,26",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "15:30",
@@ -54,21 +58,25 @@
     "c": "t3",
     "total": "2,91",
     "e": "pendente",
-    "d": "",
+    "d": "2 de 6 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
       "j": "Bayer Leverkusen vence o Mönchengladbach",
       "m": "Resultado final",
       "o": "1,26",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "15:00",
       "j": "Celtic vence o St Johnstone",
       "m": "Resultado final",
       "o": "1,15",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "5-1"
      },
      {
       "h": "15:30",
@@ -251,7 +259,7 @@
     "c": "t4",
     "total": "2,51",
     "e": "nao verificado",
-    "d": "1 de 2 pernas certas até agora",
+    "d": "2 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
@@ -259,7 +267,9 @@
       "j": "Bayer Leverkusen vence o Mönchengladbach",
       "m": "Resultado final",
       "o": "1,24",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "15:00",
@@ -267,7 +277,9 @@
       "j": "Celtic vence o St Johnstone",
       "m": "Resultado final",
       "o": "1,16",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "5-1"
      },
      {
       "h": "20:30",
