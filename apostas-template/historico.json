@@ -1,5 +1,121 @@
 [
  {
+  "dia": "2026-12-06",
+  "rotulo": "Domingo · 6 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,20",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "Milan vence o Parma",
+      "m": "Resultado final",
+      "o": "1,20",
+      "comp": "Superliga (Itália)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,42",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "14:30",
+      "j": "Dortmund vence o Schalke 04",
+      "m": "Resultado final",
+      "o": "1,57",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "20:00",
+      "j": "Atlético de Madrid vence o Betis",
+      "m": "Resultado final",
+      "o": "1,54",
+      "comp": "La Liga"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,38",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "14:30",
+      "j": "Dortmund vence o Schalke 04",
+      "m": "Resultado final",
+      "o": "1,57",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "17:00",
+      "j": "Juventus vence o Udinese",
+      "m": "Resultado final",
+      "o": "1,40",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:00",
+      "j": "Atlético de Madrid vence o Betis",
+      "m": "Resultado final",
+      "o": "1,54",
+      "comp": "La Liga"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "3,04",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "d": "SEG",
+      "j": "Sevilha vence o Málaga",
+      "m": "Resultado final",
+      "o": "1,38",
+      "comp": "La Liga"
+     },
+     {
+      "h": "20:00",
+      "d": "TER",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,13",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "20:00",
+      "d": "TER",
+      "j": "Manchester United vence o RB Leipzig",
+      "m": "Resultado final",
+      "o": "1,56",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "17:45",
+      "d": "QUI",
+      "j": "Midtjylland vence o Lincoln Red Imps",
+      "m": "Resultado final",
+      "o": "1,25",
+      "comp": "Liga Conferência"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-05",
   "rotulo": "Sábado · 5 de dezembro de 2026",
   "boletins": [
@@ -26,7 +142,7 @@
     "c": "t2",
     "total": "1,95",
     "e": "perdido",
-    "d": "Falhou: Feyenoord vence o Willem II (0-1) · 1 certa, 1 por jogar",
+    "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 1 certa",
     "legs": [
      {
       "h": "14:30",
@@ -51,7 +167,9 @@
       "j": "Nápoles vence o Lecce",
       "m": "Resultado final",
       "o": "1,30",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "no",
+      "x": "0-1"
      }
     ]
    },
@@ -60,7 +178,7 @@
     "c": "t3",
     "total": "2,91",
     "e": "perdido",
-    "d": "Falhou: Feyenoord vence o Willem II (0-1) · 3 certas, 2 por jogar",
+    "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 4 certas",
     "legs": [
      {
       "h": "14:30",
@@ -103,14 +221,18 @@
       "j": "Nápoles vence o Lecce",
       "m": "Resultado final",
       "o": "1,30",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "no",
+      "x": "0-1"
      },
      {
       "h": "20:00",
       "j": "Barcelona vence o Celta Vigo",
       "m": "Resultado final",
       "o": "1,14",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "4-1"
      }
     ]
    },
@@ -118,8 +240,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,58",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "17:00",

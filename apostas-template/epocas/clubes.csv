@@ -1,7 +1,4 @@
 liga,data,casa,fora,gc,gf,o1,ox,o2
-ARG,2022-08-16,Central Cordoba,Colon Santa Fe,3,0,2.43,3.23,2.92
-ARG,2022-08-16,San Lorenzo,Platense,2,0,2.21,2.93,3.76
-ARG,2022-08-16,Sarmiento Junin,Godoy Cruz,1,2,3.19,3.29,2.25
 ARG,2022-08-17,Arsenal Sarandi,River Plate,0,0,5.43,3.85,1.62
 ARG,2022-08-17,Independiente,Huracan,1,1,2.87,2.78,2.82
 ARG,2022-08-17,Newells Old Boys,Lanus,2,0,2.3,2.96,3.45
@@ -6212,7 +6209,6 @@ BRA,2026-12-03,Palmeiras,Coritiba,1,1,2,3.6,3.35
 BRA,2026-12-03,Remo,Corinthians,0,3,4.21,3.36,1.85
 BRA,2026-12-03,Santos,Botafogo RJ,4,0,1.64,4.08,4.48
 BRA,2026-12-03,Vasco,Vitoria,3,0,1.43,4.59,6.39
-CHN,2022-08-16,Shanghai Port,Shenzhen,2,0,1.64,3.79,5.01
 CHN,2022-08-17,Henan Songshan Longmen,Wuhan Three Towns,0,3,5.82,4.23,1.5
 CHN,2022-08-17,Meizhou Hakka,Guangzhou City,2,1,1.18,6.62,14.29
 CHN,2022-08-17,Shanghai Shenhua,Chengdu Rongcheng,0,2,2.08,3.34,3.45
@@ -12447,13 +12443,6 @@ E0,2026-12-02,Liverpool,Sunderland,2,1,1.3,5.51,9.25
 E0,2026-12-02,Man City,Leeds,2,0,1.63,4.14,4.75
 E0,2026-12-02,Newcastle,Man United,2,1,2.26,3.8,2.77
 E0,2026-12-03,Tottenham,Fulham,1,1,1.71,3.79,4.5
-E1,2022-08-16,Birmingham,Watford,1,1,3.63,3.38,2.08
-E1,2022-08-16,Bristol City,Luton,2,0,2.68,3.34,2.64
-E1,2022-08-16,Burnley,Hull,1,1,1.54,4.04,6.47
-E1,2022-08-16,Norwich,Huddersfield,2,1,1.59,3.97,5.86
-E1,2022-08-16,Preston,Rotherham,0,0,1.97,3.34,4.08
-E1,2022-08-16,QPR,Blackpool,0,1,1.98,3.58,3.75
-E1,2022-08-16,Swansea,Millwall,2,2,2.46,3.18,3.03
 E1,2022-08-17,Reading,Blackburn,3,0,3.17,3.33,2.29
 E1,2022-08-17,Sheffield United,Sunderland,2,1,1.79,3.59,4.67
 E1,2022-08-17,Stoke,Middlesbrough,2,2,2.64,3.24,2.75

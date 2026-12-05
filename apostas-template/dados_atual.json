@@ -1,26 +1,26 @@
 {
- "data": "Sábado · 5 de dezembro de 2026",
+ "data": "Domingo · 6 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "ontem": [
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)"
+   "d": "Todas as pernas certas: Bayer Leverkusen vence o Mönchengladbach (3-1)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 1 certa"
+   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Bolonha–Roma (1-0); Alavés vence o Espanhol (2-2) · 2 certas"
+   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 4 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "2 de 4 pernas certas até agora"
+   "d": "Ainda sem resultados dos jogos"
   }
  ],
  "hoje": [
@@ -30,11 +30,11 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "14:30",
-     "j": "Bayer Leverkusen vence o Mönchengladbach",
+     "h": "19:45",
+     "j": "Milan vence o Parma",
      "m": "Resultado final",
-     "o": "1,26",
-     "comp": "Bundesliga"
+     "o": "1,20",
+     "comp": "Superliga (Itália)"
     }
    ]
   },
@@ -45,24 +45,17 @@
    "legs": [
     {
      "h": "14:30",
-     "j": "Bayer Leverkusen vence o Mönchengladbach",
+     "j": "Dortmund vence o Schalke 04",
      "m": "Resultado final",
-     "o": "1,26",
+     "o": "1,57",
      "comp": "Bundesliga"
     },
     {
-     "h": "15:30",
-     "j": "Feyenoord vence o Willem II",
+     "h": "20:00",
+     "j": "Atlético de Madrid vence o Betis",
      "m": "Resultado final",
-     "o": "1,19",
-     "comp": "Eredivisie"
-    },
-    {
-     "h": "19:45",
-     "j": "Nápoles vence o Lecce",
-     "m": "Resultado final",
-     "o": "1,30",
-     "comp": "Superliga (Itália)"
+     "o": "1,54",
+     "comp": "La Liga"
     }
    ]
   },
@@ -74,44 +67,23 @@
    "legs": [
     {
      "h": "14:30",
-     "j": "Bayer Leverkusen vence o Mönchengladbach",
+     "j": "Dortmund vence o Schalke 04",
      "m": "Resultado final",
-     "o": "1,26",
+     "o": "1,57",
      "comp": "Bundesliga"
     },
     {
-     "h": "15:00",
-     "j": "Celtic vence o St Johnstone",
+     "h": "17:00",
+     "j": "Juventus vence o Udinese",
      "m": "Resultado final",
-     "o": "1,15",
-     "comp": "Primeira Liga (Escócia)"
-    },
-    {
-     "h": "15:30",
-     "j": "Benfica vence o Nacional",
-     "m": "Resultado final",
-     "o": "1,14",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "15:30",
-     "j": "Feyenoord vence o Willem II",
-     "m": "Resultado final",
-     "o": "1,19",
-     "comp": "Eredivisie"
-    },
-    {
-     "h": "19:45",
-     "j": "Nápoles vence o Lecce",
-     "m": "Resultado final",
-     "o": "1,30",
+     "o": "1,40",
      "comp": "Superliga (Itália)"
     },
     {
      "h": "20:00",
-     "j": "Barcelona vence o Celta Vigo",
+     "j": "Atlético de Madrid vence o Betis",
      "m": "Resultado final",
-     "o": "1,14",
+     "o": "1,54",
      "comp": "La Liga"
     }
    ]
@@ -123,22 +95,6 @@
    "t": "Múltipla dos próximos dias",
    "risco": "médio",
    "legs": [
-    {
-     "h": "17:00",
-     "d": "DOM",
-     "j": "Juventus vence o Udinese",
-     "m": "Resultado final",
-     "o": "1,40",
-     "comp": "Superliga (Itália)"
-    },
-    {
-     "h": "19:45",
-     "d": "DOM",
-     "j": "Milan vence o Parma",
-     "m": "Resultado final",
-     "o": "1,18",
-     "comp": "Superliga (Itália)"
-    },
     {
      "h": "20:00",
      "d": "SEG",
@@ -154,89 +110,59 @@
      "m": "Resultado final",
      "o": "1,13",
      "comp": "Liga dos Campeões"
+    },
+    {
+     "h": "20:00",
+     "d": "TER",
+     "j": "Manchester United vence o RB Leipzig",
+     "m": "Resultado final",
+     "o": "1,56",
+     "comp": "Liga dos Campeões"
+    },
+    {
+     "h": "17:45",
+     "d": "QUI",
+     "j": "Midtjylland vence o Lincoln Red Imps",
+     "m": "Resultado final",
+     "o": "1,25",
+     "comp": "Liga Conferência"
     }
    ]
   }
  ],
- "amanha": [
-  {
-   "h": "14:00",
-   "d": "DOM",
-   "j": "Newcastle vence o Sunderland",
-   "m": "Resultado final",
-   "o": "1,75",
-   "comp": "Premier League",
-   "n": "Modelo dá 53% ao Newcastle em casa (fair 1,90), perto dos 57% implícitos pela odd; boa forma recente (VDEEVV) e Sunderland fraco fora (5V8E13D em 26 jogos)."
-  },
-  {
-   "h": "15:15",
-   "d": "DOM",
-   "j": "Real Madrid vence o Athletic Bilbao",
-   "m": "Resultado final",
-   "o": "1,50",
-   "comp": "La Liga",
-   "n": "Modelo dá 51% ao Real Madrid fora (fair 1,97) contra os 67% implícitos pela odd; diferença grande, mas confronto direto muito favorável (só 1 derrota em 8) e boa forma (VVVVDV)."
-  },
-  {
-   "h": "16:30",
-   "d": "DOM",
-   "j": "Arsenal vence o Tottenham",
-   "m": "Resultado final",
-   "o": "1,89",
-   "comp": "Premier League",
-   "n": "Modelo dá 55% ao Arsenal fora (fair 1,83), acima dos 53% implícitos pela odd; confronto direto muito desfavorável ao Tottenham (0V1E7D nos últimos 8)."
-  },
-  {
-   "h": "17:00",
-   "d": "DOM",
-   "j": "Juventus vence o Udinese",
-   "m": "Resultado final",
-   "o": "1,40",
-   "comp": "Superliga (Itália)",
-   "n": "Modelo dá 58% à Juventus em casa (fair 1,73) contra os 71% implícitos pela odd; confronto direto muito favorável (7V0E1D nos últimos 8) e boa forma em casa."
-  },
-  {
-   "h": "19:45",
-   "d": "DOM",
-   "j": "Milan vence o Parma",
-   "m": "Resultado final",
-   "o": "1,18",
-   "comp": "Superliga (Itália)",
-   "n": "Modelo dá 63% ao Milan em casa (fair 1,58) contra os 85% implícitos pela odd; diferença grande, mas boa forma (VDVVVV) e Parma fraco fora (8V11E19D em 38 jogos)."
-  }
- ],
+ "amanha": [],
  "fora": [
   [
-   "Villarreal–Sabah FK (1,14 Villarreal)",
-   "Modelo dá só 55% ao Villarreal em casa (fair 1,81) contra os 88% implícitos pela odd; diferença muito grande, mesmo com o adversário do Azerbaijão"
+   "Ajax–Utrecht (1,26 Ajax)",
+   "Modelo dá só 58% ao Ajax em casa (fair 1,71) contra os 79% implícitos pela odd; confronto direto desfavorável (Utrecht ganhou 3 dos últimos 4)"
   ],
   [
-   "Ajax–Utrecht (1,29 Ajax)",
-   "Modelo dá só 58% ao Ajax em casa (fair 1,71) contra os 78% implícitos pela odd; confronto direto desfavorável (Utrecht venceu 3 dos últimos 4)"
+   "Villarreal–Sabah FK (1,14 Villarreal, Liga dos Campeões)",
+   "Modelo dá só 55% ao Villarreal em casa (fair 1,81) contra os 88% implícitos pela odd; diferença muito grande"
   ],
   [
-   "Roma–Sporting CP (1,50 Roma, Liga dos Campeões)",
-   "Modelo dá apenas 49% à Roma em casa (fair 2,04) contra os 67% implícitos pela odd; sem favorito claro"
+   "Getafe–Inter Club de Escaldes (1,14 Getafe, Liga Conferência)",
+   "Modelo dá só 52% ao Getafe em casa (fair 1,91) contra os 88% implícitos pela odd; Getafe fraco mesmo em casa (14V 8E 18D em 40 jogos)"
   ],
   [
-   "Santa Clara–FC Porto (1,42 Porto)",
-   "Modelo dá 54% ao FC Porto fora (fair 1,86) contra os 70% implícitos pela odd; diferença grande apesar da forma 6V em 6"
+   "Roma–Sporting CP (1,47 Roma, Liga dos Campeões)",
+   "Modelo dá apenas 49% à Roma em casa (fair 2,04) contra os 68% implícitos pela odd; sem favorito claro"
   ],
   [
-   "Rayo Vallecano–Levante",
-   "Sem favorito claro (modelo: 47% casa, 28% empate, 26% fora); sem valor para boletim"
+   "Heerenveen–Cambuur (1,52 Heerenveen, Eredivisie)",
+   "Modelo dá só 48% ao Heerenveen em casa (fair 2,08) contra os 66% implícitos pela odd; Cambuur com poucos dados (6 jogos, promovido)"
   ],
   [
-   "Lazio–Atalanta",
-   "Odds equilibradas (1,91/3,70/3,25), sem favorito claro"
+   "Osasuna–Elche (La Liga)",
+   "Sem favorito claro (modelo: 42% casa, 27% empate, 30% fora)"
   ],
   [
-   "Rio Ave–Casa Pia AC",
-   "Odds equilibradas (2,23/3,32/3,22), sem favorito claro"
+   "Hibernian–Rangers (1,55 Rangers, Escócia)",
+   "Modelo dá só 48% ao Rangers fora (fair 2,10) contra os 65% implícitos pela odd, apesar da boa forma recente (EVVVVV)"
   ],
   [
    "Cobertura da Betclic",
-   "betclic.pt respondeu normalmente (sem 403). Consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Liga dos Campeões, Eredivisie, Escócia Premiership e Liga Europa. A Liga Conferência deu 403 e não foi consultada. A Liga das Nações só tem jogos marcados para março (pausa). Não verificadas as ligas menores (Dinamarca, Finlândia, Grécia, Noruega, Roménia, Sérvia, Suécia, Áustria, Bulgária, Brasil, Argentina, MLS, Liga MX, Japão, Coreia do Sul, Arábia Saudita, taças europeias de qualificação) nem as taças nacionais fora de Portugal."
+   "betclic.pt respondeu normalmente (sem 403). Consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Superliga (Itália), Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões, Liga Europa, Liga Conferência, Escócia Premiership, FA Cup, Taça do Rei e Taça de Portugal. As duas últimas só mostram o mercado de vencedor final, sem jogos individuais. A Liga das Nações só retoma a 25/03 e não há amigáveis de seleções agendados. Não verificadas as ligas menores (Dinamarca, Finlândia, Grécia, Noruega, Roménia, Sérvia, Suécia, Áustria, Bulgária, Brasil, Argentina, MLS, Liga MX, Japão, Coreia do Sul, Arábia Saudita, Irlanda, Irlanda do Norte) nem a Liga Portugal 2."
   ]
  ]
 }
