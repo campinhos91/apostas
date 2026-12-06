@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-06T19:55:05+00:00",
- "dia": "2026-12-06",
- "rotulo": "Domingo · 6 de dezembro de 2026",
+ "atualizado": "2026-12-06T23:22:25+00:00",
+ "dia": "2026-12-07",
+ "rotulo": "Segunda-feira · 7 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: New England Revolution–Philadelphia Union (2-1)"
+   "d": "Todas as pernas certas: Milan vence o Parma (1-0)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 1 certa"
+   "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Feyenoord vence o Willem II (0-1); Nápoles vence o Lecce (0-1) · 4 certas"
+   "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "1 de 4 pernas certas até agora"
+   "d": "Ainda sem resultados dos jogos"
   }
  ],
  "hoje": [
@@ -39,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "19:45",
-     "j": "Milan vence o Parma",
-     "m": "Resultado final",
-     "o": "1,20",
-     "comp": "Superliga (Itália)"
+     "h": "20:00",
+     "j": "Sevilha–Málaga",
+     "m": "Mais de 1,5 golos",
+     "o": "1,19",
+     "comp": "La Liga"
     }
    ],
-   "total": "1,20",
+   "total": "1,19",
    "rodape": "Uma seleção"
   },
   {
@@ -55,22 +55,29 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "14:30",
-     "j": "Dortmund vence o Schalke 04",
-     "m": "Resultado final",
-     "o": "1,57",
-     "comp": "Bundesliga"
+     "h": "19:45",
+     "j": "Fiorentina–Cagliari",
+     "m": "Mais de 1,5 golos",
+     "o": "1,17",
+     "comp": "Superliga (Itália)"
     },
     {
      "h": "20:00",
-     "j": "Atlético de Madrid vence o Betis",
-     "m": "Resultado final",
-     "o": "1,54",
-     "comp": "La Liga"
+     "j": "Hibernian–Rangers",
+     "m": "Mais de 1,5 golos",
+     "o": "1,12",
+     "comp": "Primeira Liga (Escócia)"
+    },
+    {
+     "h": "20:15",
+     "j": "Alverca–Moreirense",
+     "m": "Mais de 1,5 golos",
+     "o": "1,26",
+     "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "2,42",
-   "rodape": "2 seleções"
+   "total": "1,65",
+   "rodape": "3 seleções"
   },
   {
    "c": "t3",
@@ -78,29 +85,36 @@
    "risco": "alto",
    "legs": [
     {
-     "h": "14:30",
-     "j": "Dortmund vence o Schalke 04",
-     "m": "Resultado final",
-     "o": "1,57",
-     "comp": "Bundesliga"
+     "h": "20:00",
+     "j": "Sevilha–Málaga",
+     "m": "Mais de 1,5 golos",
+     "o": "1,19",
+     "comp": "La Liga"
     },
     {
-     "h": "17:00",
-     "j": "Juventus vence o Udinese",
-     "m": "Resultado final",
-     "o": "1,40",
+     "h": "17:30",
+     "j": "Venezia–Sassuolo",
+     "m": "Dupla hipótese: Venezia ou Sassuolo",
+     "o": "1,29",
      "comp": "Superliga (Itália)"
     },
     {
-     "h": "20:00",
-     "j": "Atlético de Madrid vence o Betis",
-     "m": "Resultado final",
-     "o": "1,54",
-     "comp": "La Liga"
+     "h": "20:15",
+     "j": "Alverca–Moreirense",
+     "m": "Mais de 1,5 golos",
+     "o": "1,26",
+     "comp": "Liga Portugal Betclic"
+    },
+    {
+     "h": "19:45",
+     "j": "Fiorentina–Cagliari",
+     "m": "Dupla hipótese: Fiorentina ou empate",
+     "o": "1,15",
+     "comp": "Superliga (Itália)"
     }
    ],
-   "total": "3,38",
-   "rodape": "3 seleções · falhar uma perde tudo"
+   "total": "2,22",
+   "rodape": "4 seleções · falhar uma perde tudo"
   }
  ],
  "proximos": [
@@ -111,14 +125,6 @@
    "legs": [
     {
      "h": "20:00",
-     "d": "SEG",
-     "j": "Sevilha vence o Málaga",
-     "m": "Resultado final",
-     "o": "1,38",
-     "comp": "La Liga"
-    },
-    {
-     "h": "20:00",
      "d": "TER",
      "j": "Bayern Munique vence o Slavia Praga",
      "m": "Resultado final",
@@ -126,62 +132,205 @@
      "comp": "Liga dos Campeões"
     },
     {
-     "h": "20:00",
+     "h": "19:45",
      "d": "TER",
-     "j": "Manchester United vence o RB Leipzig",
+     "j": "West Bromwich vence o Cardiff",
      "m": "Resultado final",
-     "o": "1,56",
-     "comp": "Liga dos Campeões"
-    },
-    {
-     "h": "17:45",
-     "d": "QUI",
-     "j": "Midtjylland vence o Lincoln Red Imps",
-     "m": "Resultado final",
-     "o": "1,25",
-     "comp": "Liga Conferência"
+     "o": "1,60",
+     "comp": "Championship"
     }
    ],
-   "total": "3,04",
-   "rodape": "4 seleções · segunda, terça e quinta"
+   "total": "1,81",
+   "rodape": "2 seleções · todas no terça"
   }
  ],
- "amanha": [],
+ "amanha": [
+  {
+   "h": "20:00",
+   "d": "TER",
+   "j": "Bayern Munique vence o Slavia Praga",
+   "m": "Resultado final",
+   "o": "1,13",
+   "comp": "Liga dos Campeões",
+   "n": "Bayern 36V em 47 jogos em casa nas últimas 2 épocas (média 3,5 golos marcados); Slavia Praga só 2V em 7 jogos fora na Europa; modelo dá 92% ao Bayern (fair 1,08)."
+  },
+  {
+   "h": "20:00",
+   "d": "TER",
+   "j": "AEK Atenas vence o Galatasaray",
+   "m": "Resultado final",
+   "o": "2,47",
+   "comp": "Liga dos Campeões",
+   "n": "AEK fortíssimo em casa (30V em 41 jogos), mas Galatasaray também muito forte fora (27V em 46, forma VVVVVE); modelo e odd praticamente de acordo (41% vs 40% implícitos)."
+  },
+  {
+   "h": "19:45",
+   "d": "TER",
+   "j": "West Bromwich vence o Cardiff",
+   "m": "Resultado final",
+   "o": "1,60",
+   "comp": "Championship",
+   "n": "West Brom em grande forma em casa (22V 16E 9D, forma VEVEVV); Cardiff fraco fora (2V 8E 13D); confronto direto favorável (2V 3E, sem derrotas em 5)."
+  },
+  {
+   "h": "20:00",
+   "d": "TER",
+   "j": "Birmingham vence o Watford",
+   "m": "Resultado final",
+   "o": "1,46",
+   "comp": "Championship",
+   "n": "Birmingham fortíssimo em casa (16V 12E 4D); confronto direto muito favorável (4 vitórias nos últimos 5 jogos); Watford fraco fora (6V 14E 26D)."
+  }
+ ],
  "fora": [
   [
-   "Ajax–Utrecht (1,26 Ajax)",
-   "Modelo dá só 58% ao Ajax em casa (fair 1,71) contra os 79% implícitos pela odd; confronto direto desfavorável (Utrecht ganhou 3 dos últimos 4)"
+   "Napoles–Club Brugge (1,74 Napoles, Liga dos Campeões)",
+   "Modelo dá só 36% ao Napoles em casa (fair 2,78) contra os 57% implícitos pela odd; Club Brugge muito forte fora (30V em 51 jogos)"
   ],
   [
-   "Villarreal–Sabah FK (1,14 Villarreal, Liga dos Campeões)",
-   "Modelo dá só 55% ao Villarreal em casa (fair 1,81) contra os 88% implícitos pela odd; diferença muito grande"
+   "Villarreal–Sabah FK (1,16 Villarreal, Liga dos Campeões)",
+   "Mesmo caso de dias anteriores: modelo continua a dar muito menos do que a odd implica; diferença grande de novo"
   ],
   [
    "Getafe–Inter Club de Escaldes (1,14 Getafe, Liga Conferência)",
-   "Modelo dá só 52% ao Getafe em casa (fair 1,91) contra os 88% implícitos pela odd; Getafe fraco mesmo em casa (14V 8E 18D em 40 jogos)"
+   "Modelo continua a dar só cerca de metade da probabilidade implícita pela odd; Getafe fraco mesmo em casa"
   ],
   [
-   "Roma–Sporting CP (1,47 Roma, Liga dos Campeões)",
-   "Modelo dá apenas 49% à Roma em casa (fair 2,04) contra os 68% implícitos pela odd; sem favorito claro"
+   "Roma–Sporting CP (1,45 Roma, Liga dos Campeões)",
+   "Sem favorito claro segundo o modelo (perto de 49% só à Roma, fair 2,04) apesar da odd curta"
   ],
   [
-   "Heerenveen–Cambuur (1,52 Heerenveen, Eredivisie)",
-   "Modelo dá só 48% ao Heerenveen em casa (fair 2,08) contra os 66% implícitos pela odd; Cambuur com poucos dados (6 jogos, promovido)"
+   "Aston Villa–PSG (1,86 PSG, Liga dos Campeões)",
+   "Modelo dá só 39% ao PSG fora (fair 2,55) contra os 54% implícitos pela odd; Aston Villa muito forte em casa (34V em 50 jogos)"
   ],
   [
-   "Osasuna–Elche (La Liga)",
-   "Sem favorito claro (modelo: 42% casa, 27% empate, 30% fora)"
+   "Manchester United–RB Leipzig (2,00/4,00/3,05, Liga dos Campeões)",
+   "Sem favorito claro em nenhum lado"
   ],
   [
-   "Hibernian–Rangers (1,55 Rangers, Escócia)",
-   "Modelo dá só 48% ao Rangers fora (fair 2,10) contra os 65% implícitos pela odd, apesar da boa forma recente (EVVVVV)"
+   "Hapoel Beer Sheva–Juventus (1,24 Juventus, Liga Europa)",
+   "Modelo dá só 63% à Juventus fora (fair 1,58) contra os 81% implícitos pela odd; Hapoel Beer Sheva com poucos dados recentes (6 jogos em casa)"
   ],
   [
    "Cobertura da Betclic",
-   "betclic.pt respondeu normalmente (sem 403). Consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Superliga (Itália), Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões, Liga Europa, Liga Conferência, Escócia Premiership, FA Cup, Taça do Rei e Taça de Portugal. As duas últimas só mostram o mercado de vencedor final, sem jogos individuais. A Liga das Nações só retoma a 25/03 e não há amigáveis de seleções agendados. Não verificadas as ligas menores (Dinamarca, Finlândia, Grécia, Noruega, Roménia, Sérvia, Suécia, Áustria, Bulgária, Brasil, Argentina, MLS, Liga MX, Japão, Coreia do Sul, Arábia Saudita, Irlanda, Irlanda do Norte) nem a Liga Portugal 2."
+   "betclic.pt respondeu normalmente (sem 403). Consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Superliga (Itália), Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões, Liga Europa, Liga Conferência, Escócia Premiership, Liga das Nações, amigáveis de seleções, Taça de Portugal, Taça do Rei e FA Cup. A Taça de Portugal e a Taça do Rei não têm jogos de ronda agendados nos próximos dias; a Liga das Nações só retoma a 25/03; a FA Cup só tem jogos de escalões baixos (Guiseley-Notts County) sem dados fiáveis. Não verificadas as ligas menores (Dinamarca, Finlândia, Grécia, Noruega, Roménia, Sérvia, Suécia, Áustria, Bulgária, Brasil, Argentina, MLS, Liga MX, Japão, Coreia do Sul, Arábia Saudita, Irlanda, Irlanda do Norte) nem a Liga Portugal 2."
   ]
  ],
  "historico": [
+  {
+   "dia": "2026-12-07",
+   "rotulo": "Segunda-feira · 7 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,19",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "20:00",
+       "j": "Sevilha–Málaga",
+       "m": "Mais de 1,5 golos",
+       "o": "1,19",
+       "comp": "La Liga"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "1,65",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:45",
+       "j": "Fiorentina–Cagliari",
+       "m": "Mais de 1,5 golos",
+       "o": "1,17",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "20:00",
+       "j": "Hibernian–Rangers",
+       "m": "Mais de 1,5 golos",
+       "o": "1,12",
+       "comp": "Primeira Liga (Escócia)"
+      },
+      {
+       "h": "20:15",
+       "j": "Alverca–Moreirense",
+       "m": "Mais de 1,5 golos",
+       "o": "1,26",
+       "comp": "Liga Portugal Betclic"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla arriscada",
+     "c": "t3",
+     "total": "2,22",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "20:00",
+       "j": "Sevilha–Málaga",
+       "m": "Mais de 1,5 golos",
+       "o": "1,19",
+       "comp": "La Liga"
+      },
+      {
+       "h": "17:30",
+       "j": "Venezia–Sassuolo",
+       "m": "Dupla hipótese: Venezia ou Sassuolo",
+       "o": "1,29",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "20:15",
+       "j": "Alverca–Moreirense",
+       "m": "Mais de 1,5 golos",
+       "o": "1,26",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "19:45",
+       "j": "Fiorentina–Cagliari",
+       "m": "Dupla hipótese: Fiorentina ou empate",
+       "o": "1,15",
+       "comp": "Superliga (Itália)"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "1,81",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "20:00",
+       "d": "TER",
+       "j": "Bayern Munique vence o Slavia Praga",
+       "m": "Resultado final",
+       "o": "1,13",
+       "comp": "Liga dos Campeões"
+      },
+      {
+       "h": "19:45",
+       "d": "TER",
+       "j": "West Bromwich vence o Cardiff",
+       "m": "Resultado final",
+       "o": "1,60",
+       "comp": "Championship"
+      }
+     ]
+    }
+   ]
+  },
   {
    "dia": "2026-12-06",
    "rotulo": "Domingo · 6 de dezembro de 2026",
@@ -190,15 +339,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,20",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Milan vence o Parma (1-0)",
      "legs": [
       {
        "h": "19:45",
        "j": "Milan vence o Parma",
        "m": "Resultado final",
        "o": "1,20",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "1-0"
       }
      ]
     },
@@ -206,8 +357,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,42",
-     "e": "pendente",
-     "d": "1 de 2 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 1 certa",
      "legs": [
       {
        "h": "14:30",
@@ -223,7 +374,9 @@
        "j": "Atlético de Madrid vence o Betis",
        "m": "Resultado final",
        "o": "1,54",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "no",
+       "x": "5-6"
       }
      ]
     },
@@ -231,8 +384,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,38",
-     "e": "pendente",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 2 certas",
      "legs": [
       {
        "h": "14:30",
@@ -257,7 +410,9 @@
        "j": "Atlético de Madrid vence o Betis",
        "m": "Resultado final",
        "o": "1,54",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "no",
+       "x": "5-6"
       }
      ]
     },
@@ -265,8 +420,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "3,04",
-     "e": "pendente",
-     "d": "",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "20:00",
@@ -430,7 +585,7 @@
      "c": "t4",
      "total": "2,58",
      "e": "nao verificado",
-     "d": "1 de 4 pernas certas até agora",
+     "d": "2 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "17:00",
@@ -448,7 +603,9 @@
        "j": "Milan vence o Parma",
        "m": "Resultado final",
        "o": "1,18",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "20:00",
@@ -10427,31 +10584,31 @@
   }
  ],
  "estatisticas": {
-  "decididos": 276,
-  "ganhos": 146,
-  "pernas": 517,
-  "pernas_ok": 370,
-  "dias": 74,
+  "decididos": 279,
+  "ganhos": 147,
+  "pernas": 519,
+  "pernas_ok": 371,
+  "dias": 75,
   "odd_media": "1,38",
   "tipos": [
    {
-    "ok": 59,
-    "dec": 70,
-    "pct": 84,
+    "ok": 60,
+    "dec": 71,
+    "pct": 85,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
     "ok": 37,
-    "dec": 69,
-    "pct": 54,
+    "dec": 70,
+    "pct": 53,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
     "ok": 27,
-    "dec": 68,
-    "pct": 40,
+    "dec": 69,
+    "pct": 39,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
@@ -10460,13 +10617,13 @@
     "dec": 69,
     "pct": 33,
     "nome": "Múltipla dos próximos dias",
-    "pend": 4
+    "pend": 5
    }
   ],
   "mercados": [
    {
-    "ok": 183,
-    "dec": 286,
+    "ok": 184,
+    "dec": 288,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -11343,8 +11500,8 @@
   ],
   "faixas": [
    {
-    "ok": 197,
-    "dec": 239,
+    "ok": 198,
+    "dec": 240,
     "pct": 82,
     "nome": "Odd até 1,25"
    },
@@ -11356,8 +11513,8 @@
    },
    {
     "ok": 79,
-    "dec": 153,
-    "pct": 52,
+    "dec": 154,
+    "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -11366,8 +11523,15 @@
     "ok": 0,
     "dec": 0,
     "pct": null,
-    "nome": "Domingo, 6 de dezembro",
+    "nome": "Segunda-feira, 7 de dezembro",
     "pend": 4
+   },
+   {
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
+    "nome": "Domingo, 6 de dezembro",
+    "pend": 1
    },
    {
     "ok": 1,

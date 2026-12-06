@@ -1,5 +1,119 @@
 [
  {
+  "dia": "2026-12-07",
+  "rotulo": "Segunda-feira · 7 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,19",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Sevilha–Málaga",
+      "m": "Mais de 1,5 golos",
+      "o": "1,19",
+      "comp": "La Liga"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,65",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "Fiorentina–Cagliari",
+      "m": "Mais de 1,5 golos",
+      "o": "1,17",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:00",
+      "j": "Hibernian–Rangers",
+      "m": "Mais de 1,5 golos",
+      "o": "1,12",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "20:15",
+      "j": "Alverca–Moreirense",
+      "m": "Mais de 1,5 golos",
+      "o": "1,26",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,22",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Sevilha–Málaga",
+      "m": "Mais de 1,5 golos",
+      "o": "1,19",
+      "comp": "La Liga"
+     },
+     {
+      "h": "17:30",
+      "j": "Venezia–Sassuolo",
+      "m": "Dupla hipótese: Venezia ou Sassuolo",
+      "o": "1,29",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:15",
+      "j": "Alverca–Moreirense",
+      "m": "Mais de 1,5 golos",
+      "o": "1,26",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "19:45",
+      "j": "Fiorentina–Cagliari",
+      "m": "Dupla hipótese: Fiorentina ou empate",
+      "o": "1,15",
+      "comp": "Superliga (Itália)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "1,81",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "d": "TER",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,13",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "19:45",
+      "d": "TER",
+      "j": "West Bromwich vence o Cardiff",
+      "m": "Resultado final",
+      "o": "1,60",
+      "comp": "Championship"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-06",
   "rotulo": "Domingo · 6 de dezembro de 2026",
   "boletins": [
@@ -7,15 +121,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,20",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Milan vence o Parma (1-0)",
     "legs": [
      {
       "h": "19:45",
       "j": "Milan vence o Parma",
       "m": "Resultado final",
       "o": "1,20",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "1-0"
      }
     ]
    },
@@ -23,8 +139,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,42",
-    "e": "pendente",
-    "d": "1 de 2 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 1 certa",
     "legs": [
      {
       "h": "14:30",
@@ -40,7 +156,9 @@
       "j": "Atlético de Madrid vence o Betis",
       "m": "Resultado final",
       "o": "1,54",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "no",
+      "x": "5-6"
      }
     ]
    },
@@ -48,8 +166,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,38",
-    "e": "pendente",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 2 certas",
     "legs": [
      {
       "h": "14:30",
@@ -74,7 +192,9 @@
       "j": "Atlético de Madrid vence o Betis",
       "m": "Resultado final",
       "o": "1,54",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "no",
+      "x": "5-6"
      }
     ]
    },
@@ -82,8 +202,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "3,04",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "20:00",
@@ -247,7 +367,7 @@
     "c": "t4",
     "total": "2,58",
     "e": "nao verificado",
-    "d": "1 de 4 pernas certas até agora",
+    "d": "2 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "17:00",
@@ -265,7 +385,9 @@
       "j": "Milan vence o Parma",
       "m": "Resultado final",
       "o": "1,18",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "20:00",

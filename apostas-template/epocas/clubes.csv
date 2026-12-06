@@ -1,8 +1,4 @@
 liga,data,casa,fora,gc,gf,o1,ox,o2
-ARG,2022-08-17,Arsenal Sarandi,River Plate,0,0,5.43,3.85,1.62
-ARG,2022-08-17,Independiente,Huracan,1,1,2.87,2.78,2.82
-ARG,2022-08-17,Newells Old Boys,Lanus,2,0,2.3,2.96,3.45
-ARG,2022-08-17,Tigre,Atl. Tucuman,0,0,2.11,3.21,3.61
 ARG,2022-08-18,Aldosivi,Velez Sarsfield,3,2,3.75,3.22,2.07
 ARG,2022-08-18,Barracas Central,Defensa y Justicia,3,1,3.21,3.09,2.34
 ARG,2022-08-18,Boca Juniors,Rosario Central,0,0,1.57,3.89,6.03
@@ -6209,10 +6205,6 @@ BRA,2026-12-03,Palmeiras,Coritiba,1,1,2,3.6,3.35
 BRA,2026-12-03,Remo,Corinthians,0,3,4.21,3.36,1.85
 BRA,2026-12-03,Santos,Botafogo RJ,4,0,1.64,4.08,4.48
 BRA,2026-12-03,Vasco,Vitoria,3,0,1.43,4.59,6.39
-CHN,2022-08-17,Henan Songshan Longmen,Wuhan Three Towns,0,3,5.82,4.23,1.5
-CHN,2022-08-17,Meizhou Hakka,Guangzhou City,2,1,1.18,6.62,14.29
-CHN,2022-08-17,Shanghai Shenhua,Chengdu Rongcheng,0,2,2.08,3.34,3.45
-CHN,2022-08-17,Wuhan FC,Beijing Guoan,1,4,3.49,3.6,1.96
 CHN,2022-08-18,Dalian Pro,Cangzhou,2,0,2.05,3.38,3.42
 CHN,2022-08-19,Hebei,Changchun Yatai,1,7,13.08,6.25,1.2
 CHN,2022-08-20,Shanghai Port,Zhejiang Professional,1,1,2.13,3.26,3.35
@@ -12443,10 +12435,6 @@ E0,2026-12-02,Liverpool,Sunderland,2,1,1.3,5.51,9.25
 E0,2026-12-02,Man City,Leeds,2,0,1.63,4.14,4.75
 E0,2026-12-02,Newcastle,Man United,2,1,2.26,3.8,2.77
 E0,2026-12-03,Tottenham,Fulham,1,1,1.71,3.79,4.5
-E1,2022-08-17,Reading,Blackburn,3,0,3.17,3.33,2.29
-E1,2022-08-17,Sheffield United,Sunderland,2,1,1.79,3.59,4.67
-E1,2022-08-17,Stoke,Middlesbrough,2,2,2.64,3.24,2.75
-E1,2022-08-17,West Brom,Cardiff,0,0,1.65,3.85,5.34
 E1,2022-08-19,Norwich,Millwall,2,0,1.96,3.36,4.1
 E1,2022-08-20,Birmingham,Wigan,0,1,2.59,3.16,2.85
 E1,2022-08-20,Burnley,Blackpool,3,3,1.56,4.02,6.14
@@ -24847,9 +24835,6 @@ JPN,2026-11-29,Machida,Verdy,4,1,1.66,3.43,5.23
 JPN,2026-11-29,Mito,V-Varen Nagasaki,1,0,2.21,3.18,3.11
 JPN,2026-11-29,Nagoya Grampus,Avispa Fukuoka,1,0,1.88,3.25,4.02
 JPN,2026-11-29,Yokohama F. Marinos,FC Tokyo,1,1,4.84,4.04,1.58
-MEX,2022-08-17,Atlas,Juarez,0,1,2.1,3.03,3.78
-MEX,2022-08-17,Mazatlan FC,Queretaro,1,1,1.97,3.53,3.56
-MEX,2022-08-17,Puebla,Necaxa,2,2,2.3,3.16,3.11
 MEX,2022-08-18,Cruz Azul,Club Tijuana,1,2,1.87,3.5,4
 MEX,2022-08-18,Pachuca,Club America,0,3,2.27,3.31,3.05
 MEX,2022-08-18,Toluca,Monterrey,1,1,2.35,3.42,2.8
@@ -40810,7 +40795,6 @@ T1,2026-11-29,Eyupspor,Buyuksehyr,1,5,6.04,4.48,1.43
 T1,2026-11-29,Fenerbahce,Erzurumspor,3,0,1.23,5.66,9.86
 T1,2026-11-30,Besiktas,Galatasaray,1,1,2,3.72,3.13
 T1,2026-11-30,Goztep,Trabzonspor,0,1,3.16,3.67,2
-USA,2022-08-17,Los Angeles FC,DC United,1,0,1.25,6.46,9.61
 USA,2022-08-18,Atlanta Utd,New York Red Bulls,1,2,2.33,3.51,2.88
 USA,2022-08-18,FC Dallas,Philadelphia Union,1,0,2.27,3.49,2.99
 USA,2022-08-18,New York City,Charlotte,1,3,1.4,5.02,7.02

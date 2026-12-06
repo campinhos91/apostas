@@ -1,7 +1,4 @@
 liga,epoca,data,casa,fora,gc,gf,neutro,casa_fs,fora_fs
-UCL,2022-2023,2022-08-17,Dyn. Kyiv,Benfica,0,2,0,Dyn. Kyiv (Ukr),Benfica (Por)
-UCL,2022-2023,2022-08-17,Maccabi Haifa,Crvena zvezda,3,2,0,Maccabi Haifa (Isr),Crvena zvezda (Srb)
-UCL,2022-2023,2022-08-17,Qarabag,Plzen,0,0,0,Qarabag (Aze),Plzen (Cze)
 UCL,2022-2023,2022-08-23,Benfica,Dyn. Kyiv,3,0,0,Benfica (Por),Dyn. Kyiv (Ukr)
 UCL,2022-2023,2022-08-23,Crvena zvezda,Maccabi Haifa,2,2,0,Crvena zvezda (Srb),Maccabi Haifa (Isr)
 UCL,2022-2023,2022-08-23,Plzen,Qarabag,2,1,0,Plzen (Cze),Qarabag (Aze)
@@ -1045,7 +1042,6 @@ UCL,2026-2027,2026-11-25,Sabah FC,Barcelona,1,4,0,Sabah FC,Barcelona
 UCL,2026-2027,2026-11-25,Shakhtar Donetsk,Fenerbahce,0,1,0,Shakhtar Donetsk,Fenerbahce
 UCL,2026-2027,2026-11-25,Slavia Prague,Villarreal,0,1,0,Slavia Prague,Villarreal
 UCL,2026-2027,2026-11-25,Sp Lisbon,Man United,2,2,0,Sporting CP,Manchester Utd
-UECL,2022-2023,2022-08-17,Djurgarden,APOEL,3,0,0,Djurgarden (Swe),APOEL (Cyp)
 UECL,2022-2023,2022-08-18,AZ Alkmaar,Gil Vicente,4,0,0,AZ Alkmaar (Ned),Gil Vicente (Por)
 UECL,2022-2023,2022-08-18,Buyuksehyr,Antwerp,1,1,0,Basaksehir (Tur),Antwerp (Bel)
 UECL,2022-2023,2022-08-18,CSKA Sofia,Basel,1,0,0,CSKA Sofia (Bul),Basel (Sui)
