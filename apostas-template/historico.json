@@ -24,14 +24,16 @@
     "c": "t2",
     "total": "2,42",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 2 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
       "j": "Dortmund vence o Schalke 04",
       "m": "Resultado final",
       "o": "1,57",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "20:00",
@@ -47,14 +49,16 @@
     "c": "t3",
     "total": "3,38",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
       "j": "Dortmund vence o Schalke 04",
       "m": "Resultado final",
       "o": "1,57",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "17:00",
