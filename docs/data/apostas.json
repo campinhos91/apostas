@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T23:23:38+00:00",
+ "atualizado": "2026-12-07T23:54:53+00:00",
  "dia": "2026-12-08",
  "rotulo": "Terça-feira · 8 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Sevilha–Málaga (6-1)"
+   "d": "Todas as pernas certas: Milan vence o Parma (1-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Fiorentina–Cagliari (3-1); Hibernian–Rangers (1-2); Alverca–Moreirense (4-2)"
+   "e": "perdido",
+   "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Sevilha–Málaga (6-1); Venezia–Sassuolo (2-1); Alverca–Moreirense (4-2); Fiorentina–Cagliari (3-1)"
+   "e": "perdido",
+   "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 4 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -279,7 +279,7 @@
      "c": "t1",
      "total": "1,19",
      "e": "ganho",
-     "d": "Todas as pernas certas: Sevilha–Málaga (6-1)",
+     "d": "Todas as pernas certas: Milan vence o Parma (1-0)",
      "legs": [
       {
        "h": "20:00",
@@ -378,7 +378,7 @@
      "c": "t4",
      "total": "1,81",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "20:00",
@@ -490,7 +490,7 @@
      "c": "t4",
      "total": "3,04",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "20:00",
@@ -498,7 +498,9 @@
        "j": "Sevilha vence o Málaga",
        "m": "Resultado final",
        "o": "1,38",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "6-1"
       },
       {
        "h": "20:00",
@@ -654,7 +656,7 @@
      "c": "t4",
      "total": "2,58",
      "e": "nao verificado",
-     "d": "2 de 4 pernas certas até agora",
+     "d": "3 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "17:00",
@@ -682,7 +684,9 @@
        "j": "Sevilha vence o Málaga",
        "m": "Resultado final",
        "o": "1,38",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "6-1"
       },
       {
        "h": "20:00",
@@ -10655,8 +10659,8 @@
  "estatisticas": {
   "decididos": 282,
   "ganhos": 150,
-  "pernas": 525,
-  "pernas_ok": 377,
+  "pernas": 526,
+  "pernas_ok": 378,
   "dias": 76,
   "odd_media": "1,38",
   "tipos": [
@@ -10691,8 +10695,8 @@
   ],
   "mercados": [
    {
-    "ok": 184,
-    "dec": 288,
+    "ok": 185,
+    "dec": 289,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -11581,8 +11585,8 @@
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 96,
-    "dec": 127,
+    "ok": 97,
+    "dec": 128,
     "pct": 76,
     "nome": "Odd de 1,26 a 1,45"
    },

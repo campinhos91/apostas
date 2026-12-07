@@ -108,7 +108,7 @@
     "c": "t1",
     "total": "1,19",
     "e": "ganho",
-    "d": "Todas as pernas certas: Sevilha–Málaga (6-1)",
+    "d": "Todas as pernas certas: Milan vence o Parma (1-0)",
     "legs": [
      {
       "h": "20:00",
@@ -207,7 +207,7 @@
     "c": "t4",
     "total": "1,81",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "20:00",
@@ -319,7 +319,7 @@
     "c": "t4",
     "total": "3,04",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "20:00",
@@ -327,7 +327,9 @@
       "j": "Sevilha vence o Málaga",
       "m": "Resultado final",
       "o": "1,38",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "6-1"
      },
      {
       "h": "20:00",
@@ -483,7 +485,7 @@
     "c": "t4",
     "total": "2,58",
     "e": "nao verificado",
-    "d": "2 de 4 pernas certas até agora",
+    "d": "3 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "17:00",
@@ -511,7 +513,9 @@
       "j": "Sevilha vence o Málaga",
       "m": "Resultado final",
       "o": "1,38",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "6-1"
      },
      {
       "h": "20:00",
