@@ -1,5 +1,105 @@
 [
  {
+  "dia": "2026-12-08",
+  "rotulo": "Terça-feira · 8 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,12",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga dos Campeões"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,12",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "20:00",
+      "j": "Manchester United vence o RB Leipzig",
+      "m": "Resultado final",
+      "o": "1,89",
+      "comp": "Liga dos Campeões"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,39",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "West Bromwich vence o Cardiff",
+      "m": "Resultado final",
+      "o": "1,60",
+      "comp": "Championship"
+     },
+     {
+      "h": "20:00",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "20:00",
+      "j": "Manchester United vence o RB Leipzig",
+      "m": "Resultado final",
+      "o": "1,89",
+      "comp": "Liga dos Campeões"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,85",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "17:45",
+      "d": "QUA",
+      "j": "Shakhtar Donetsk vence o Slovan Bratislava",
+      "m": "Resultado final",
+      "o": "1,60",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "17:45",
+      "d": "QUI",
+      "j": "FC Copenhaga vence o Lugano",
+      "m": "Resultado final",
+      "o": "1,78",
+      "comp": "Liga Conferência"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-07",
   "rotulo": "Segunda-feira · 7 de dezembro de 2026",
   "boletins": [
@@ -7,15 +107,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,19",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sevilha–Málaga (6-1)",
     "legs": [
      {
       "h": "20:00",
       "j": "Sevilha–Málaga",
       "m": "Mais de 1,5 golos",
       "o": "1,19",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "6-1"
      }
     ]
    },
@@ -23,29 +125,35 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,65",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Fiorentina–Cagliari (3-1); Hibernian–Rangers (1-2); Alverca–Moreirense (4-2)",
     "legs": [
      {
       "h": "19:45",
       "j": "Fiorentina–Cagliari",
       "m": "Mais de 1,5 golos",
       "o": "1,17",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "20:00",
       "j": "Hibernian–Rangers",
       "m": "Mais de 1,5 golos",
       "o": "1,12",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "20:15",
       "j": "Alverca–Moreirense",
       "m": "Mais de 1,5 golos",
       "o": "1,26",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-2"
      }
     ]
    },
@@ -53,15 +161,17 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,22",
-    "e": "pendente",
-    "d": "1 de 4 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sevilha–Málaga (6-1); Venezia–Sassuolo (2-1); Alverca–Moreirense (4-2); Fiorentina–Cagliari (3-1)",
     "legs": [
      {
       "h": "20:00",
       "j": "Sevilha–Málaga",
       "m": "Mais de 1,5 golos",
       "o": "1,19",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "6-1"
      },
      {
       "h": "17:30",
@@ -77,14 +187,18 @@
       "j": "Alverca–Moreirense",
       "m": "Mais de 1,5 golos",
       "o": "1,26",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-2"
      },
      {
       "h": "19:45",
       "j": "Fiorentina–Cagliari",
       "m": "Dupla hipótese: Fiorentina ou empate",
       "o": "1,15",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    },
@@ -92,8 +206,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,81",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "20:00",
