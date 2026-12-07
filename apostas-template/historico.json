@@ -54,7 +54,7 @@
     "c": "t3",
     "total": "2,22",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "20:00",
@@ -68,7 +68,9 @@
       "j": "Venezia–Sassuolo",
       "m": "Dupla hipótese: Venezia ou Sassuolo",
       "o": "1,29",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "ok",
+      "x": "2-1"
      },
      {
       "h": "20:15",
