@@ -1,42 +1,49 @@
 {
- "data": "Terça-feira · 8 de dezembro de 2026",
+ "data": "Quarta-feira · 9 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "ontem": [
-  {"t": "Aposta simples segura", "e": "ganho", "d": "Todas as pernas certas: Milan vence o Parma (1-0)"},
-  {"t": "Múltipla segura", "e": "perdido", "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 1 certa"},
-  {"t": "Múltipla arriscada", "e": "perdido", "d": "Falhou: Atlético de Madrid vence o Betis (5-6) · 2 certas"},
-  {"t": "Múltipla dos próximos dias", "e": "nao verificado", "d": "1 de 4 pernas certas até agora"}
+  {"t": "Aposta simples segura", "e": "perdido", "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5) · 0 certas"},
+  {"t": "Múltipla segura", "e": "perdido", "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 0 certas"},
+  {"t": "Múltipla arriscada", "e": "perdido", "d": "Falhou: West Bromwich vence o Cardiff (1-1); Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 0 certas"},
+  {"t": "Múltipla dos próximos dias", "e": "nao verificado", "d": "Ainda sem resultados dos jogos"}
  ],
  "hoje": [
   {"c": "t1", "t": "Aposta simples segura", "risco": "baixo", "legs": [
-   {"h": "20:00", "j": "Bayern Munique vence o Slavia Praga", "m": "Resultado final", "o": "1,12", "comp": "Liga dos Campeões"}
+   {"h": "20:00", "j": "Liverpool–FC Porto", "m": "Dupla hipótese: Liverpool ou empate", "o": "1,11", "comp": "Liga dos Campeões"}
   ]},
   {"c": "t2", "t": "Múltipla segura", "risco": "médio", "legs": [
-   {"h": "20:00", "j": "Bayern Munique vence o Slavia Praga", "m": "Resultado final", "o": "1,12", "comp": "Liga dos Campeões"},
-   {"h": "20:00", "j": "Manchester United vence o RB Leipzig", "m": "Resultado final", "o": "1,89", "comp": "Liga dos Campeões"}
+   {"h": "17:45", "j": "Slovan Bratislava–Shakhtar Donetsk", "m": "Dupla hipótese: Shakhtar Donetsk ou empate", "o": "1,15", "comp": "Liga dos Campeões"},
+   {"h": "20:00", "j": "Arsenal–Real Madrid", "m": "Dupla hipótese: Arsenal ou empate", "o": "1,34", "comp": "Liga dos Campeões"},
+   {"h": "20:00", "j": "Dortmund–Inter", "m": "Dupla hipótese: Dortmund ou empate", "o": "1,43", "comp": "Liga dos Campeões"}
   ]},
   {"c": "t3", "t": "Múltipla arriscada", "risco": "alto", "extra": "falhar uma perde tudo", "legs": [
-   {"h": "19:45", "j": "West Bromwich vence o Cardiff", "m": "Resultado final", "o": "1,60", "comp": "Championship"},
-   {"h": "20:00", "j": "Bayern Munique vence o Slavia Praga", "m": "Resultado final", "o": "1,12", "comp": "Liga dos Campeões"},
-   {"h": "20:00", "j": "Manchester United vence o RB Leipzig", "m": "Resultado final", "o": "1,89", "comp": "Liga dos Campeões"}
+   {"h": "17:45", "j": "Slovan Bratislava–Shakhtar Donetsk", "m": "Dupla hipótese: Shakhtar Donetsk ou empate", "o": "1,15", "comp": "Liga dos Campeões"},
+   {"h": "20:00", "j": "Arsenal–Real Madrid", "m": "Dupla hipótese: Arsenal ou empate", "o": "1,34", "comp": "Liga dos Campeões"},
+   {"h": "20:00", "j": "Dortmund–Inter", "m": "Dupla hipótese: Dortmund ou empate", "o": "1,43", "comp": "Liga dos Campeões"},
+   {"h": "20:00", "j": "Estugarda–Lille", "m": "Dupla hipótese: Estugarda ou empate", "o": "1,25", "comp": "Liga dos Campeões"}
   ]}
  ],
  "proximos": [
   {"c": "t4", "t": "Múltipla dos próximos dias", "risco": "médio", "legs": [
-   {"h": "17:45", "d": "QUA", "j": "Shakhtar Donetsk vence o Slovan Bratislava", "m": "Resultado final", "o": "1,60", "comp": "Liga dos Campeões"},
-   {"h": "17:45", "d": "QUI", "j": "FC Copenhaga vence o Lugano", "m": "Resultado final", "o": "1,78", "comp": "Liga Conferência"}
+   {"h": "17:45", "d": "QUI", "j": "Atalanta vence o Riga FC", "m": "Resultado final", "o": "1,53", "comp": "Liga Conferência"},
+   {"h": "20:00", "d": "QUI", "j": "Salzburg vence o Sparta Praga", "m": "Resultado final", "o": "1,97", "comp": "Liga Europa"}
   ]}
  ],
- "amanha": [],
+ "amanha": [
+  {"h": "17:45", "d": "QUI", "j": "Atalanta vence o Riga FC", "m": "Resultado final", "o": "1,53", "comp": "Liga Conferência", "n": "Atalanta tem 20V 13E 15D fora nas últimas 2 épocas; Riga FC estreia-se a esta fase da competição europeia"},
+  {"h": "20:00", "d": "QUI", "j": "Salzburg vence o Sparta Praga", "m": "Resultado final", "o": "1,97", "comp": "Liga Europa", "n": "Salzburg tem 23V 8E 13D em casa nas últimas 2 épocas; Sparta Praga só venceu 4 dos 12 jogos fora nos dados"},
+  {"h": "17:45", "d": "QUI", "j": "AZ vence o Sturm Graz", "m": "Resultado final", "o": "1,37", "comp": "Liga Europa", "n": "AZ ganhou 28 dos 48 jogos em casa (2 épocas); Sturm Graz chega em forma fraca fora (DDDDDV)"},
+  {"h": "17:45", "d": "QUI", "j": "Midtjylland vence o Lincoln Red Imps", "m": "Resultado final", "o": "1,25", "comp": "Liga Conferência", "n": "Midtjylland tem 24V 14E 9D fora nas últimas 2 épocas; Lincoln Red Imps, semiprofissional, só venceu 5 dos 13 jogos em casa"}
+ ],
  "fora": [
-  ["Villarreal vence o Sabah FC (1,16)", "o modelo dá só 56% apesar de a odd implicar ~86%: favoritismo exagerado e forma irregular (DDVDVV)"],
-  ["Roma vence o Sporting (1,44)", "o modelo dá 49% apesar de a odd implicar ~69%: diferença grande demais"],
-  ["Napoli vence o Club Brugge (1,77)", "o modelo dá 36% apesar de a odd implicar ~56%: diferença grande demais"],
-  ["Birmingham vence o Watford (1,45)", "o modelo dá 57% apesar de a odd implicar ~69%: diferença grande demais"],
-  ["Juventus vence o Hapoel Beer Sheva (1,27)", "o modelo dá só 63% apesar de a odd implicar ~79%, e o Hapoel só tem 6 jogos em casa nos dados"],
-  ["Getafe vence o Inter Club d'Escaldes (1,17)", "o modelo dá só 52% apesar de a odd implicar ~85%: sobrevalorização forte, e o Escaldes só tem 7 jogos fora nos dados"],
-  ["Trabzonspor vence o Jablonec (1,43)", "o modelo dá só 35% apesar de a odd implicar ~70%, e o Jablonec só tem poucos jogos nos dados"],
-  ["AEK Atenas–Galatasaray", "sem favorito claro (41%/26%/33%)"],
-  ["Cobertura da Betclic", "lidas as páginas de competição da Betclic (betclic.com, cloud bloqueia .pt com 403) para Liga dos Campeões, Liga Europa, Liga Conferência, Premier League, Championship, LaLiga, Serie A, Bundesliga, Ligue 1, Liga Portugal Betclic e Eredivisie; as páginas de cada jogo deram 403, por isso só entrou o mercado 'Resultado final' em todos os boletins. Taças (Taça do Rei, KNVB Beker, FA Cup) só tinham mercado de vencedor final, sem jogos agendados. Brasil, Liga MX e MLS sem jogos relevantes nos próximos dias."]
+  ["Atlético de Madrid em PSV Eindhoven (1,90)", "o modelo dá 43% ao Atlético apesar de a odd implicar ~53%: diferença grande demais"],
+  ["RC Lens–Bodø/Glimt", "o modelo diverge muito do mercado (dá 67% ao Bodø/Glimt quando a odd implica só 38%): sem confiança em qualquer lado"],
+  ["Fenerbahce em LASK Linz (2,68)", "o modelo dá só 31% à vitória e 56% à dupla hipótese, quando a odd implica 37% e 67%: diferenças grandes demais"],
+  ["Southampton vence o Burnley (1,57)", "o modelo dá 55% apesar de a odd implicar 64%: diferença grande demais"],
+  ["Portsmouth em Preston (2,23)", "o modelo dá só 32% apesar de a odd implicar 45%: diferença grande demais"],
+  ["Real Madrid vence o Osasuna (1,12)", "o modelo dá 72% apesar de a odd implicar 89%: sobrevalorização forte"],
+  ["Juventus em Hapoel Beer Sheva (1,25)", "o modelo dá 63% apesar de a odd implicar 80%, e o Hapoel só tem 6 jogos em casa nos dados"],
+  ["Crystal Palace em Jagiellonia Bialystok (1,63)", "o modelo dá 49% apesar de a odd implicar 61%: diferença grande demais"],
+  ["Cobertura da Betclic", "lidas as páginas de competição em betclic.pt (sem bloqueio na maior parte do dia) e betclic.com (Serie A, Ligue 1 e Championship, quando o .pt deu 403) para Liga dos Campeões, Liga Europa, Liga Conferência, Premier League, La Liga, Serie A, Ligue 1 e Championship. Bundesliga, Eredivisie e Liga Portugal Betclic deram 403 em ambos os domínios; pesquisa externa confirmou que Bundesliga e Eredivisie não têm jornada a meio desta semana, e não foi possível confirmar jogos da Liga Portugal Betclic. Não foram consultadas as ligas da Escócia, Turquia, países nórdicos, Brasil, Argentina, MLS, Liga MX, Japão, Austrália, Sérvia, Roménia, nem a Liga das Nações/seleções, por haver jogos suficientes nas ligas principais."]
  ]
 }

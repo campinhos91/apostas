@@ -1,20 +1,20 @@
 [
  {
-  "dia": "2026-12-08",
-  "rotulo": "Terça-feira · 8 de dezembro de 2026",
+  "dia": "2026-12-09",
+  "rotulo": "Quarta-feira · 9 de dezembro de 2026",
   "boletins": [
    {
     "t": "Aposta simples segura",
     "c": "t1",
-    "total": "1,12",
+    "total": "1,11",
     "e": "pendente",
     "d": "",
     "legs": [
      {
       "h": "20:00",
-      "j": "Bayern Munique vence o Slavia Praga",
-      "m": "Resultado final",
-      "o": "1,12",
+      "j": "Liverpool–FC Porto",
+      "m": "Dupla hipótese: Liverpool ou empate",
+      "o": "1,11",
       "comp": "Liga dos Campeões"
      }
     ]
@@ -22,22 +22,29 @@
    {
     "t": "Múltipla segura",
     "c": "t2",
-    "total": "2,12",
+    "total": "2,20",
     "e": "pendente",
     "d": "",
     "legs": [
      {
-      "h": "20:00",
-      "j": "Bayern Munique vence o Slavia Praga",
-      "m": "Resultado final",
-      "o": "1,12",
+      "h": "17:45",
+      "j": "Slovan Bratislava–Shakhtar Donetsk",
+      "m": "Dupla hipótese: Shakhtar Donetsk ou empate",
+      "o": "1,15",
       "comp": "Liga dos Campeões"
      },
      {
       "h": "20:00",
-      "j": "Manchester United vence o RB Leipzig",
-      "m": "Resultado final",
-      "o": "1,89",
+      "j": "Arsenal–Real Madrid",
+      "m": "Dupla hipótese: Arsenal ou empate",
+      "o": "1,34",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "20:00",
+      "j": "Dortmund–Inter",
+      "m": "Dupla hipótese: Dortmund ou empate",
+      "o": "1,43",
       "comp": "Liga dos Campeões"
      }
     ]
@@ -45,29 +52,36 @@
    {
     "t": "Múltipla arriscada",
     "c": "t3",
-    "total": "3,39",
+    "total": "2,75",
     "e": "pendente",
     "d": "",
     "legs": [
      {
-      "h": "19:45",
-      "j": "West Bromwich vence o Cardiff",
-      "m": "Resultado final",
-      "o": "1,60",
-      "comp": "Championship"
-     },
-     {
-      "h": "20:00",
-      "j": "Bayern Munique vence o Slavia Praga",
-      "m": "Resultado final",
-      "o": "1,12",
+      "h": "17:45",
+      "j": "Slovan Bratislava–Shakhtar Donetsk",
+      "m": "Dupla hipótese: Shakhtar Donetsk ou empate",
+      "o": "1,15",
       "comp": "Liga dos Campeões"
      },
      {
       "h": "20:00",
-      "j": "Manchester United vence o RB Leipzig",
-      "m": "Resultado final",
-      "o": "1,89",
+      "j": "Arsenal–Real Madrid",
+      "m": "Dupla hipótese: Arsenal ou empate",
+      "o": "1,34",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "20:00",
+      "j": "Dortmund–Inter",
+      "m": "Dupla hipótese: Dortmund ou empate",
+      "o": "1,43",
+      "comp": "Liga dos Campeões"
+     },
+     {
+      "h": "20:00",
+      "j": "Estugarda–Lille",
+      "m": "Dupla hipótese: Estugarda ou empate",
+      "o": "1,25",
       "comp": "Liga dos Campeões"
      }
     ]
@@ -75,9 +89,121 @@
    {
     "t": "Múltipla dos próximos dias",
     "c": "t4",
-    "total": "2,85",
+    "total": "3,01",
     "e": "pendente",
     "d": "",
+    "legs": [
+     {
+      "h": "17:45",
+      "d": "QUI",
+      "j": "Atalanta vence o Riga FC",
+      "m": "Resultado final",
+      "o": "1,53",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "20:00",
+      "d": "QUI",
+      "j": "Salzburg vence o Sparta Praga",
+      "m": "Resultado final",
+      "o": "1,97",
+      "comp": "Liga Europa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dia": "2026-12-08",
+  "rotulo": "Terça-feira · 8 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,12",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5) · 0 certas",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "3-5"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,12",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 0 certas",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "3-5"
+     },
+     {
+      "h": "20:00",
+      "j": "Manchester United vence o RB Leipzig",
+      "m": "Resultado final",
+      "o": "1,89",
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "1-1"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,39",
+    "e": "perdido",
+    "d": "Falhou: West Bromwich vence o Cardiff (1-1); Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 0 certas",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "West Bromwich vence o Cardiff",
+      "m": "Resultado final",
+      "o": "1,60",
+      "comp": "Championship",
+      "r": "no",
+      "x": "1-1"
+     },
+     {
+      "h": "20:00",
+      "j": "Bayern Munique vence o Slavia Praga",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "3-5"
+     },
+     {
+      "h": "20:00",
+      "j": "Manchester United vence o RB Leipzig",
+      "m": "Resultado final",
+      "o": "1,89",
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "1-1"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,85",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "17:45",
@@ -206,8 +332,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,81",
-    "e": "nao verificado",
-    "d": "1 de 4 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); West Bromwich vence o Cardiff (1-1) · 0 certas",
     "legs": [
      {
       "h": "20:00",
@@ -215,7 +341,9 @@
       "j": "Bayern Munique vence o Slavia Praga",
       "m": "Resultado final",
       "o": "1,13",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "3-5"
      },
      {
       "h": "19:45",
@@ -223,7 +351,9 @@
       "j": "West Bromwich vence o Cardiff",
       "m": "Resultado final",
       "o": "1,60",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "no",
+      "x": "1-1"
      }
     ]
    }
@@ -318,8 +448,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "3,04",
-    "e": "nao verificado",
-    "d": "1 de 4 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 1 certa, 1 por jogar",
     "legs": [
      {
       "h": "20:00",
@@ -337,7 +467,9 @@
       "j": "Bayern Munique vence o Slavia Praga",
       "m": "Resultado final",
       "o": "1,13",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "3-5"
      },
      {
       "h": "20:00",
@@ -345,7 +477,9 @@
       "j": "Manchester United vence o RB Leipzig",
       "m": "Resultado final",
       "o": "1,56",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "1-1"
      },
      {
       "h": "17:45",
@@ -484,8 +618,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,58",
-    "e": "nao verificado",
-    "d": "3 de 4 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5) · 3 certas",
     "legs": [
      {
       "h": "17:00",
@@ -523,7 +657,9 @@
       "j": "Bayern Munique vence o Slavia Praga",
       "m": "Resultado final",
       "o": "1,13",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "3-5"
      }
     ]
    }
@@ -636,8 +772,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,51",
-    "e": "nao verificado",
-    "d": "3 de 4 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5) · 3 certas",
     "legs": [
      {
       "h": "14:30",
@@ -675,7 +811,9 @@
       "j": "Bayern Munique vence o Slavia Praga",
       "m": "Resultado final",
       "o": "1,12",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "no",
+      "x": "3-5"
      }
     ]
    }
