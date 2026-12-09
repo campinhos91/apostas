@@ -5,7 +5,7 @@
   {"t": "Aposta simples segura", "e": "perdido", "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5) · 0 certas"},
   {"t": "Múltipla segura", "e": "perdido", "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 0 certas"},
   {"t": "Múltipla arriscada", "e": "perdido", "d": "Falhou: West Bromwich vence o Cardiff (1-1); Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 0 certas"},
-  {"t": "Múltipla dos próximos dias", "e": "nao verificado", "d": "Ainda sem resultados dos jogos"}
+  {"t": "Múltipla dos próximos dias", "e": "nao verificado", "d": "1 de 2 pernas certas até agora"}
  ],
  "hoje": [
   {"c": "t1", "t": "Aposta simples segura", "risco": "baixo", "legs": [

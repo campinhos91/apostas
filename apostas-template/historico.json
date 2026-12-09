@@ -24,14 +24,16 @@
     "c": "t2",
     "total": "2,20",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "17:45",
       "j": "Slovan Bratislava–Shakhtar Donetsk",
       "m": "Dupla hipótese: Shakhtar Donetsk ou empate",
       "o": "1,15",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "ok",
+      "x": "0-3"
      },
      {
       "h": "20:00",
@@ -54,14 +56,16 @@
     "c": "t3",
     "total": "2,75",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "17:45",
       "j": "Slovan Bratislava–Shakhtar Donetsk",
       "m": "Dupla hipótese: Shakhtar Donetsk ou empate",
       "o": "1,15",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "ok",
+      "x": "0-3"
      },
      {
       "h": "20:00",
@@ -203,7 +207,7 @@
     "c": "t4",
     "total": "2,85",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 2 pernas certas até agora",
     "legs": [
      {
       "h": "17:45",
@@ -211,7 +215,9 @@
       "j": "Shakhtar Donetsk vence o Slovan Bratislava",
       "m": "Resultado final",
       "o": "1,60",
-      "comp": "Liga dos Campeões"
+      "comp": "Liga dos Campeões",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "17:45",
