@@ -2656,6 +2656,24 @@ UECL,2026-2027,2026-11-26,Kauno Zalgiris,Riga FC,2,0,0,Kauno Zalgiris,Riga FC
 UECL,2026-2027,2026-11-26,Nordsjaelland,Panathinaikos,3,2,0,Nordsjaelland,Panathinaikos
 UECL,2026-2027,2026-11-26,Pafos,Midtjylland,0,2,0,Pafos,Midtjylland
 UECL,2026-2027,2026-11-26,Sp Braga,KuPS,4,0,0,Braga,KuPS
+UECL,2026-2027,2026-12-10,Aarhus,Twente,1,0,0,Aarhus,Twente
+UECL,2026-2027,2026-12-10,Brann,Sp Braga,1,0,0,Brann,Braga
+UECL,2026-2027,2026-12-10,Brighton,Monaco,2,2,0,Brighton,Monaco
+UECL,2026-2027,2026-12-10,Egnatia,Kauno Zalgiris,3,1,0,Egnatia,Kauno Zalgiris
+UECL,2026-2027,2026-12-10,FC Copenhagen,Lugano,1,1,0,FC Copenhagen,Lugano
+UECL,2026-2027,2026-12-10,Freiburg,Panathinaikos,2,1,0,Freiburg,Panathinaikos
+UECL,2026-2027,2026-12-10,Getafe,Inter Escaldes,4,1,0,Getafe,Inter Escaldes
+UECL,2026-2027,2026-12-10,Hajduk Split,Nordsjaelland,0,4,0,Hajduk Split,Nordsjaelland
+UECL,2026-2027,2026-12-10,Hearts,Borac Banja Luka,1,0,0,Hearts,Borac Banja Luka
+UECL,2026-2027,2026-12-10,Iberia 1999,Crvena zvezda,0,1,0,Iberia 1999,Crvena zvezda
+UECL,2026-2027,2026-12-10,Kairat Almaty,Univ. Craiova,0,3,0,Kairat Almaty,Univ. Craiova
+UECL,2026-2027,2026-12-10,KuPS,CSKA Sofia,0,1,0,KuPS,CSKA Sofia
+UECL,2026-2027,2026-12-10,Lincoln Red Imps,Midtjylland,0,4,0,Lincoln Red Imps,Midtjylland
+UECL,2026-2027,2026-12-10,Mjallby,Pafos,0,1,0,Mjallby,Pafos
+UECL,2026-2027,2026-12-10,Riga FC,Atalanta,1,6,0,Riga FC,Atalanta
+UECL,2026-2027,2026-12-10,St Truiden,Ajax,2,0,0,St. Truiden,Ajax
+UECL,2026-2027,2026-12-10,Thun,Gent,2,3,0,Thun,Gent
+UECL,2026-2027,2026-12-10,Trabzonspor,Jablonec,2,0,0,Trabzonspor,Jablonec
 UEL,2022-2023,2022-08-25,AEK Larnaca,Dnipro-1,3,0,0,AEK Larnaca (Cyp),Dnipro-1 (Ukr)
 UEL,2022-2023,2022-08-25,Fenerbahce,Austria Vienna,4,1,0,Fenerbahce (Tur),Austria Vienna (Aut)
 UEL,2022-2023,2022-08-25,Hearts,Zurich,0,1,0,Hearts (Sco),Zurich (Sui)
@@ -3644,3 +3662,21 @@ UEL,2026-2027,2026-11-26,Sparta Prague,AZ Alkmaar,2,4,0,Sparta Prague,AZ Alkmaar
 UEL,2026-2027,2026-11-26,St. Gilloise,Lech Poznan,2,2,0,Royale Union SG,Lech Poznan
 UEL,2026-2027,2026-11-26,Sunderland,Jagiellonia,1,1,0,Sunderland,Jagiellonia
 UEL,2026-2027,2026-11-26,Torreense,Celtic,1,2,0,Torreense,Celtic
+UEL,2026-2027,2026-12-10,AZ Alkmaar,Sturm Graz,1,0,0,AZ Alkmaar,Sturm Graz
+UEL,2026-2027,2026-12-10,Anderlecht,Hoffenheim,1,4,0,Anderlecht,Hoffenheim
+UEL,2026-2027,2026-12-10,Ararat-Armenia,Nijmegen,2,3,0,Ararat-Armenia,Nijmegen
+UEL,2026-2027,2026-12-10,Benfica,OFI Crete,6,1,0,Benfica,OFI Crete
+UEL,2026-2027,2026-12-10,Bournemouth,Plzen,2,3,0,Bournemouth,Plzen
+UEL,2026-2027,2026-12-10,Celje,Olympiakos,1,1,0,Celje,Olympiacos Piraeus
+UEL,2026-2027,2026-12-10,H. Beer Sheva,Juventus,1,5,0,H. Beer Sheva,Juventus
+UEL,2026-2027,2026-12-10,Jagiellonia,Crystal Palace,2,2,0,Jagiellonia,Crystal Palace
+UEL,2026-2027,2026-12-10,Lech Poznan,Ferencvaros,2,1,0,Lech Poznan,Ferencvaros
+UEL,2026-2027,2026-12-10,Leverkusen,Besiktas,4,0,0,Bayer Leverkusen,Besiktas
+UEL,2026-2027,2026-12-10,Levski Sofia,Lillestrom,3,3,0,Levski Sofia,Lillestrom
+UEL,2026-2027,2026-12-10,Lyon,St. Gilloise,2,2,0,Lyon,Royale Union SG
+UEL,2026-2027,2026-12-10,Marseille,Celta,1,1,0,Marseille,Celta Vigo
+UEL,2026-2027,2026-12-10,Milan,Sunderland,3,0,0,AC Milan,Sunderland
+UEL,2026-2027,2026-12-10,Omonia,Celtic,2,3,0,Omonia,Celtic
+UEL,2026-2027,2026-12-10,Rennes,Din. Zagreb,2,1,0,Rennes,Din. Zagreb
+UEL,2026-2027,2026-12-10,Salzburg,Sparta Prague,1,0,0,Salzburg,Sparta Prague
+UEL,2026-2027,2026-12-10,Sociedad,Torreense,3,2,0,Real Sociedad,Torreense

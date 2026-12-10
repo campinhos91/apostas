@@ -1,5 +1,105 @@
 [
  {
+  "dia": "2026-12-11",
+  "rotulo": "Sexta-feira · 11 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,41",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:15",
+      "j": "Académico Viseu–Arouca",
+      "m": "Dupla hipótese: Académico Viseu ou empate",
+      "o": "1,41",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,76",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:30",
+      "j": "Hamburgo–Schalke 04",
+      "m": "Dupla hipótese: Hamburgo ou empate",
+      "o": "1,33",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "19:45",
+      "j": "Udinese–Frosinone",
+      "m": "Dupla hipótese: Frosinone ou empate",
+      "o": "1,32",
+      "comp": "Superliga (Itália)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,29",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:45",
+      "j": "Udinese–Frosinone",
+      "m": "Dupla hipótese: Frosinone ou empate",
+      "o": "1,32",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "19:45",
+      "j": "Auxerre–Toulouse",
+      "m": "Dupla hipótese: Auxerre ou empate",
+      "o": "1,77",
+      "comp": "Ligue 1"
+     },
+     {
+      "h": "20:15",
+      "j": "Académico Viseu–Arouca",
+      "m": "Dupla hipótese: Académico Viseu ou empate",
+      "o": "1,41",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,56",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:15",
+      "d": "SÁB",
+      "j": "Villarreal vence o Rayo Vallecano",
+      "m": "Resultado final",
+      "o": "1,59",
+      "comp": "La Liga"
+     },
+     {
+      "h": "16:30",
+      "d": "DOM",
+      "j": "Bayern Munique vence o Hoffenheim",
+      "m": "Resultado final",
+      "o": "1,61",
+      "comp": "Bundesliga"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-10",
   "rotulo": "Quinta-feira · 10 de dezembro de 2026",
   "boletins": [
@@ -62,7 +162,7 @@
     "c": "t3",
     "total": "2,23",
     "e": "perdido",
-    "d": "Falhou: Brann–SC Braga (1-0) · 2 certas, 1 por jogar",
+    "d": "Falhou: Brann–SC Braga (1-0) · 3 certas",
     "legs": [
      {
       "h": "17:45",
@@ -78,7 +178,9 @@
       "j": "Salzburgo–Sparta Praga",
       "m": "Dupla hipótese: Salzburgo ou empate",
       "o": "1,26",
-      "comp": "Liga Europa"
+      "comp": "Liga Europa",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "17:45",
@@ -104,8 +206,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,50",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "15:15",
