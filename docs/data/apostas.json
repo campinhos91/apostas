@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T23:27:05+00:00",
+ "atualizado": "2026-12-10T23:55:02+00:00",
  "dia": "2026-12-11",
  "rotulo": "Sexta-feira · 11 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -13,23 +13,23 @@
  "ontem": [
   {
    "t": "Aposta simples segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Riga FC–Atalanta (1-6)"
+   "e": "perdido",
+   "d": "Falhou: Liverpool–FC Porto (1-2) · 0 certas"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Friburgo–Panathinaikos (2-1); Marselha–Celta Vigo (1-1); Copenhaga–Lugano (1-1)"
+   "e": "perdido",
+   "d": "Falhou: Arsenal–Real Madrid (2-4) · 2 certas"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Brann–SC Braga (1-0) · 3 certas"
+   "d": "Falhou: Arsenal–Real Madrid (2-4); Estugarda–Lille (0-1) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Atalanta vence o Riga FC (6-1); Salzburg vence o Sparta Praga (1-0)"
   }
  ],
  "hoje": [
@@ -414,8 +414,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,50",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Atalanta vence o Riga FC (6-1); Salzburg vence o Sparta Praga (1-0)",
      "legs": [
       {
        "h": "15:15",
@@ -544,8 +544,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "3,01",
-     "e": "nao verificado",
-     "d": "1 de 2 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Atalanta vence o Riga FC (6-1); Salzburg vence o Sparta Praga (1-0)",
      "legs": [
       {
        "h": "17:45",
@@ -563,7 +563,9 @@
        "j": "Salzburg vence o Sparta Praga",
        "m": "Resultado final",
        "o": "1,97",
-       "comp": "Liga Europa"
+       "comp": "Liga Europa",
+       "r": "ok",
+       "x": "1-0"
       }
      ]
     }
@@ -11086,10 +11088,10 @@
   }
  ],
  "estatisticas": {
-  "decididos": 296,
-  "ganhos": 152,
-  "pernas": 546,
-  "pernas_ok": 390,
+  "decididos": 298,
+  "ganhos": 154,
+  "pernas": 547,
+  "pernas_ok": 391,
   "dias": 79,
   "odd_media": "1,37",
   "tipos": [
@@ -11115,17 +11117,17 @@
     "pend": 1
    },
    {
-    "ok": 23,
-    "dec": 74,
-    "pct": 31,
+    "ok": 25,
+    "dec": 76,
+    "pct": 33,
     "nome": "Múltipla dos próximos dias",
-    "pend": 4
+    "pend": 2
    }
   ],
   "mercados": [
    {
-    "ok": 189,
-    "dec": 297,
+    "ok": 190,
+    "dec": 298,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -12038,8 +12040,8 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 81,
-    "dec": 159,
+    "ok": 82,
+    "dec": 160,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
@@ -12053,18 +12055,18 @@
     "pend": 4
    },
    {
-    "ok": 2,
-    "dec": 3,
-    "pct": 67,
+    "ok": 3,
+    "dec": 4,
+    "pct": 75,
     "nome": "Quinta-feira, 10 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
-    "ok": 0,
-    "dec": 3,
-    "pct": 0,
+    "ok": 1,
+    "dec": 4,
+    "pct": 25,
     "nome": "Quarta-feira, 9 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 0,

@@ -206,8 +206,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,50",
-    "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Atalanta vence o Riga FC (6-1); Salzburg vence o Sparta Praga (1-0)",
     "legs": [
      {
       "h": "15:15",
@@ -336,8 +336,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "3,01",
-    "e": "nao verificado",
-    "d": "1 de 2 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Atalanta vence o Riga FC (6-1); Salzburg vence o Sparta Praga (1-0)",
     "legs": [
      {
       "h": "17:45",
@@ -355,7 +355,9 @@
       "j": "Salzburg vence o Sparta Praga",
       "m": "Resultado final",
       "o": "1,97",
-      "comp": "Liga Europa"
+      "comp": "Liga Europa",
+      "r": "ok",
+      "x": "1-0"
      }
     ]
    }

@@ -5,23 +5,23 @@
  "ontem": [
   {
    "t": "Aposta simples segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Riga FC–Atalanta (1-6)"
+   "e": "perdido",
+   "d": "Falhou: Liverpool–FC Porto (1-2) · 0 certas"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Friburgo–Panathinaikos (2-1); Marselha–Celta Vigo (1-1); Copenhaga–Lugano (1-1)"
+   "e": "perdido",
+   "d": "Falhou: Arsenal–Real Madrid (2-4) · 2 certas"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Brann–SC Braga (1-0) · 3 certas"
+   "d": "Falhou: Arsenal–Real Madrid (2-4); Estugarda–Lille (0-1) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Atalanta vence o Riga FC (6-1); Salzburg vence o Sparta Praga (1-0)"
   }
  ],
  "hoje": [
