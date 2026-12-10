@@ -3,47 +3,197 @@
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "ontem": [
-  {"t": "Aposta simples segura", "e": "perdido", "d": "Falhou: Liverpool–FC Porto (1-2) · 0 certas"},
-  {"t": "Múltipla segura", "e": "perdido", "d": "Falhou: Arsenal–Real Madrid (2-4) · 2 certas"},
-  {"t": "Múltipla arriscada", "e": "perdido", "d": "Falhou: Arsenal–Real Madrid (2-4); Estugarda–Lille (0-1) · 2 certas"},
-  {"t": "Múltipla dos próximos dias", "e": "nao verificado", "d": "Ainda sem resultados dos jogos"}
+  {
+   "t": "Aposta simples segura",
+   "e": "perdido",
+   "d": "Falhou: Liverpool–FC Porto (1-2) · 0 certas"
+  },
+  {
+   "t": "Múltipla segura",
+   "e": "perdido",
+   "d": "Falhou: Arsenal–Real Madrid (2-4) · 2 certas"
+  },
+  {
+   "t": "Múltipla arriscada",
+   "e": "perdido",
+   "d": "Falhou: Arsenal–Real Madrid (2-4); Estugarda–Lille (0-1) · 2 certas"
+  },
+  {
+   "t": "Múltipla dos próximos dias",
+   "e": "nao verificado",
+   "d": "1 de 2 pernas certas até agora"
+  }
  ],
  "hoje": [
-  {"c": "t1", "t": "Aposta simples segura", "risco": "baixo", "legs": [
-    {"h": "17:45", "j": "Riga FC–Atalanta", "m": "Dupla hipótese: Atalanta ou empate", "o": "1,14", "comp": "Liga Conferência"}
-  ]},
-  {"c": "t2", "t": "Múltipla segura", "risco": "médio", "legs": [
-    {"h": "17:45", "j": "Friburgo–Panathinaikos", "m": "Dupla hipótese: Friburgo ou empate", "o": "1,19", "comp": "Liga Conferência"},
-    {"h": "17:45", "j": "Marselha–Celta Vigo", "m": "Dupla hipótese: Marselha ou empate", "o": "1,36", "comp": "Liga Europa"},
-    {"h": "17:45", "j": "Copenhaga–Lugano", "m": "Dupla hipótese: Copenhaga ou empate", "o": "1,22", "comp": "Liga Conferência"}
-  ]},
-  {"c": "t3", "t": "Múltipla arriscada", "risco": "alto", "extra": "falhar uma perde tudo", "legs": [
-    {"h": "17:45", "j": "AZ vence o Sturm Graz", "m": "Resultado final", "o": "1,39", "comp": "Liga Europa"},
-    {"h": "20:00", "j": "Salzburgo–Sparta Praga", "m": "Dupla hipótese: Salzburgo ou empate", "o": "1,26", "comp": "Liga Europa"},
-    {"h": "17:45", "j": "Brann–SC Braga", "m": "Dupla hipótese: SC Braga ou empate", "o": "1,20", "comp": "Liga Conferência"},
-    {"h": "17:45", "j": "Lincoln Red Imps–Midtjylland", "m": "Dupla hipótese: Midtjylland ou empate", "o": "1,06", "comp": "Liga Conferência"}
-  ]}
+  {
+   "c": "t1",
+   "t": "Aposta simples segura",
+   "risco": "baixo",
+   "legs": [
+    {
+     "h": "17:45",
+     "j": "Riga FC–Atalanta",
+     "m": "Dupla hipótese: Atalanta ou empate",
+     "o": "1,14",
+     "comp": "Liga Conferência"
+    }
+   ]
+  },
+  {
+   "c": "t2",
+   "t": "Múltipla segura",
+   "risco": "médio",
+   "legs": [
+    {
+     "h": "17:45",
+     "j": "Friburgo–Panathinaikos",
+     "m": "Dupla hipótese: Friburgo ou empate",
+     "o": "1,19",
+     "comp": "Liga Conferência"
+    },
+    {
+     "h": "17:45",
+     "j": "Marselha–Celta Vigo",
+     "m": "Dupla hipótese: Marselha ou empate",
+     "o": "1,36",
+     "comp": "Liga Europa"
+    },
+    {
+     "h": "17:45",
+     "j": "Copenhaga–Lugano",
+     "m": "Dupla hipótese: Copenhaga ou empate",
+     "o": "1,22",
+     "comp": "Liga Conferência"
+    }
+   ]
+  },
+  {
+   "c": "t3",
+   "t": "Múltipla arriscada",
+   "risco": "alto",
+   "extra": "falhar uma perde tudo",
+   "legs": [
+    {
+     "h": "17:45",
+     "j": "AZ vence o Sturm Graz",
+     "m": "Resultado final",
+     "o": "1,39",
+     "comp": "Liga Europa"
+    },
+    {
+     "h": "20:00",
+     "j": "Salzburgo–Sparta Praga",
+     "m": "Dupla hipótese: Salzburgo ou empate",
+     "o": "1,26",
+     "comp": "Liga Europa"
+    },
+    {
+     "h": "17:45",
+     "j": "Brann–SC Braga",
+     "m": "Dupla hipótese: SC Braga ou empate",
+     "o": "1,20",
+     "comp": "Liga Conferência"
+    },
+    {
+     "h": "17:45",
+     "j": "Lincoln Red Imps–Midtjylland",
+     "m": "Dupla hipótese: Midtjylland ou empate",
+     "o": "1,06",
+     "comp": "Liga Conferência"
+    }
+   ]
+  }
  ],
  "proximos": [
-  {"c": "t4", "t": "Múltipla dos próximos dias", "risco": "médio", "legs": [
-    {"h": "15:15", "d": "SÁB", "j": "Villarreal vence o Rayo Vallecano", "m": "Resultado final", "o": "1,60", "comp": "La Liga"},
-    {"h": "16:30", "d": "DOM", "j": "Bayern Munique vence o Hoffenheim", "m": "Resultado final", "o": "1,56", "comp": "Bundesliga"}
-  ]}
+  {
+   "c": "t4",
+   "t": "Múltipla dos próximos dias",
+   "risco": "médio",
+   "legs": [
+    {
+     "h": "15:15",
+     "d": "SÁB",
+     "j": "Villarreal vence o Rayo Vallecano",
+     "m": "Resultado final",
+     "o": "1,60",
+     "comp": "La Liga"
+    },
+    {
+     "h": "16:30",
+     "d": "DOM",
+     "j": "Bayern Munique vence o Hoffenheim",
+     "m": "Resultado final",
+     "o": "1,56",
+     "comp": "Bundesliga"
+    }
+   ]
+  }
  ],
  "amanha": [
-  {"h": "19:30", "d": "SEX", "j": "Hamburgo vence o Schalke 04", "m": "Resultado final", "o": "2,20", "comp": "Bundesliga", "n": "Modelo dá 51% ao Hamburgo em casa (odd justa 1,96), ligeiro favorito sem grande margem sobre o Schalke 04 (37% fora, forma irregular)."},
-  {"h": "19:45", "d": "SEX", "j": "Frosinone vence o Udinese", "m": "Resultado final", "o": "2,05", "comp": "Superliga (Itália)", "n": "Modelo dá 45% ao Frosinone fora, perto da odd (49%): o Udinese só venceu 10 de 38 jogos em casa nas últimas 2 épocas (19 derrotas)."},
-  {"h": "20:00", "d": "SEX", "j": "Bolton vence o Wrexham", "m": "Resultado final", "o": "2,43", "comp": "Championship", "n": "Bolton favorito em casa (38% o modelo, perto dos 41% da odd), mas com amostra pequena (10 jogos em casa) por ter subido de divisão recentemente."}
+  {
+   "h": "19:30",
+   "d": "SEX",
+   "j": "Hamburgo vence o Schalke 04",
+   "m": "Resultado final",
+   "o": "2,20",
+   "comp": "Bundesliga",
+   "n": "Modelo dá 51% ao Hamburgo em casa (odd justa 1,96), ligeiro favorito sem grande margem sobre o Schalke 04 (37% fora, forma irregular)."
+  },
+  {
+   "h": "19:45",
+   "d": "SEX",
+   "j": "Frosinone vence o Udinese",
+   "m": "Resultado final",
+   "o": "2,05",
+   "comp": "Superliga (Itália)",
+   "n": "Modelo dá 45% ao Frosinone fora, perto da odd (49%): o Udinese só venceu 10 de 38 jogos em casa nas últimas 2 épocas (19 derrotas)."
+  },
+  {
+   "h": "20:00",
+   "d": "SEX",
+   "j": "Bolton vence o Wrexham",
+   "m": "Resultado final",
+   "o": "2,43",
+   "comp": "Championship",
+   "n": "Bolton favorito em casa (38% o modelo, perto dos 41% da odd), mas com amostra pequena (10 jogos em casa) por ter subido de divisão recentemente."
+  }
  ],
  "fora": [
-  ["Hapoel Beer Sheva–Juventus (1,25 Juventus)", "modelo dá só 64% à Juventus fora, bem menos do que a odd implica (80%): seleção duvidosa"],
-  ["Getafe–Inter Club de Escaldes (1,16 Getafe)", "modelo dá só 52% ao Getafe em casa, muito menos do que a odd implica (86%): seleção duvidosa apesar da odd muito baixa"],
-  ["Trabzonspor–FK Jablonec (1,36 Trabzonspor)", "modelo dá só 35% ao Trabzonspor, com aviso de poucos jogos recentes do Jablonec: dados fracos"],
-  ["Jagiellonia–Crystal Palace (1,62 Crystal Palace)", "modelo dá só 49% ao Crystal Palace fora, menos do que a odd implica (62%): seleção duvidosa"],
-  ["Ararat-Armenia–NEC Nijmegen (1,43 NEC Nijmegen)", "modelo dá 56% ao NEC fora, menos do que a odd implica (70%), e o Ararat-Armenia só tem 8 jogos em casa nos dados"],
-  ["Anderlecht–Hoffenheim (2,48 Anderlecht)", "modelo dá 55% ao Anderlecht, mais do que a odd implica (40%): não se escolhe só porque o modelo vê valor"],
-  ["Omonia Nicósia–Celtic", "sem dados fiáveis: o Omonia Nicósia não está na base de dados do modelo"],
-  ["NK Celje–Olympiacos", "sem dados fiáveis: o Celje não está na base de dados do modelo"],
-  ["Cobertura da Betclic", "a Liga dos Campeões não tem jogos hoje (jogaram ontem) e a página da Taça de Portugal não listou jogos; Liga das Nações e amistosos de seleções sem jogos em dezembro; todas as odds usadas (1X2, dupla hipótese, golos, ambas marcam) foram lidas no betclic.pt nesta execução, sem bloqueio"]
+  [
+   "Hapoel Beer Sheva–Juventus (1,25 Juventus)",
+   "modelo dá só 64% à Juventus fora, bem menos do que a odd implica (80%): seleção duvidosa"
+  ],
+  [
+   "Getafe–Inter Club de Escaldes (1,16 Getafe)",
+   "modelo dá só 52% ao Getafe em casa, muito menos do que a odd implica (86%): seleção duvidosa apesar da odd muito baixa"
+  ],
+  [
+   "Trabzonspor–FK Jablonec (1,36 Trabzonspor)",
+   "modelo dá só 35% ao Trabzonspor, com aviso de poucos jogos recentes do Jablonec: dados fracos"
+  ],
+  [
+   "Jagiellonia–Crystal Palace (1,62 Crystal Palace)",
+   "modelo dá só 49% ao Crystal Palace fora, menos do que a odd implica (62%): seleção duvidosa"
+  ],
+  [
+   "Ararat-Armenia–NEC Nijmegen (1,43 NEC Nijmegen)",
+   "modelo dá 56% ao NEC fora, menos do que a odd implica (70%), e o Ararat-Armenia só tem 8 jogos em casa nos dados"
+  ],
+  [
+   "Anderlecht–Hoffenheim (2,48 Anderlecht)",
+   "modelo dá 55% ao Anderlecht, mais do que a odd implica (40%): não se escolhe só porque o modelo vê valor"
+  ],
+  [
+   "Omonia Nicósia–Celtic",
+   "sem dados fiáveis: o Omonia Nicósia não está na base de dados do modelo"
+  ],
+  [
+   "NK Celje–Olympiacos",
+   "sem dados fiáveis: o Celje não está na base de dados do modelo"
+  ],
+  [
+   "Cobertura da Betclic",
+   "a Liga dos Campeões não tem jogos hoje (jogaram ontem) e a página da Taça de Portugal não listou jogos; Liga das Nações e amistosos de seleções sem jogos em dezembro; todas as odds usadas (1X2, dupla hipótese, golos, ambas marcam) foram lidas no betclic.pt nesta execução, sem bloqueio"
+  ]
  ]
 }

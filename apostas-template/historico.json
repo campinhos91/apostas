@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,14",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Riga FC–Atalanta (1-6)",
     "legs": [
      {
       "h": "17:45",
       "j": "Riga FC–Atalanta",
       "m": "Dupla hipótese: Atalanta ou empate",
       "o": "1,14",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "ok",
+      "x": "1-6"
      }
     ]
    },
@@ -23,29 +25,35 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,97",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Friburgo–Panathinaikos (2-1); Marselha–Celta Vigo (1-1); Copenhaga–Lugano (1-1)",
     "legs": [
      {
       "h": "17:45",
       "j": "Friburgo–Panathinaikos",
       "m": "Dupla hipótese: Friburgo ou empate",
       "o": "1,19",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "ok",
+      "x": "2-1"
      },
      {
       "h": "17:45",
       "j": "Marselha–Celta Vigo",
       "m": "Dupla hipótese: Marselha ou empate",
       "o": "1,36",
-      "comp": "Liga Europa"
+      "comp": "Liga Europa",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "17:45",
       "j": "Copenhaga–Lugano",
       "m": "Dupla hipótese: Copenhaga ou empate",
       "o": "1,22",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "ok",
+      "x": "1-1"
      }
     ]
    },
@@ -53,15 +61,17 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,23",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Brann–SC Braga (1-0) · 2 certas, 1 por jogar",
     "legs": [
      {
       "h": "17:45",
       "j": "AZ vence o Sturm Graz",
       "m": "Resultado final",
       "o": "1,39",
-      "comp": "Liga Europa"
+      "comp": "Liga Europa",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "20:00",
@@ -75,14 +85,18 @@
       "j": "Brann–SC Braga",
       "m": "Dupla hipótese: SC Braga ou empate",
       "o": "1,20",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "no",
+      "x": "1-0"
      },
      {
       "h": "17:45",
       "j": "Lincoln Red Imps–Midtjylland",
       "m": "Dupla hipótese: Midtjylland ou empate",
       "o": "1,06",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "ok",
+      "x": "0-4"
      }
     ]
    },
@@ -221,7 +235,7 @@
     "c": "t4",
     "total": "3,01",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 2 pernas certas até agora",
     "legs": [
      {
       "h": "17:45",
@@ -229,7 +243,9 @@
       "j": "Atalanta vence o Riga FC",
       "m": "Resultado final",
       "o": "1,53",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "ok",
+      "x": "6-1"
      },
      {
       "h": "20:00",
@@ -332,8 +348,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,85",
-    "e": "nao verificado",
-    "d": "1 de 2 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: FC Copenhaga vence o Lugano (1-1) · 1 certa",
     "legs": [
      {
       "h": "17:45",
@@ -351,7 +367,9 @@
       "j": "FC Copenhaga vence o Lugano",
       "m": "Resultado final",
       "o": "1,78",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "no",
+      "x": "1-1"
      }
     ]
    }
@@ -581,7 +599,7 @@
     "c": "t4",
     "total": "3,04",
     "e": "perdido",
-    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 1 certa, 1 por jogar",
+    "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 2 certas",
     "legs": [
      {
       "h": "20:00",
@@ -619,7 +637,9 @@
       "j": "Midtjylland vence o Lincoln Red Imps",
       "m": "Resultado final",
       "o": "1,25",
-      "comp": "Liga Conferência"
+      "comp": "Liga Conferência",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    }

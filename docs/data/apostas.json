@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:23:45+00:00",
+ "atualizado": "2026-12-10T19:55:18+00:00",
  "dia": "2026-12-10",
  "rotulo": "Quinta-feira · 10 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -29,7 +29,7 @@
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 2 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -220,15 +220,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,14",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Riga FC–Atalanta (1-6)",
      "legs": [
       {
        "h": "17:45",
        "j": "Riga FC–Atalanta",
        "m": "Dupla hipótese: Atalanta ou empate",
        "o": "1,14",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "1-6"
       }
      ]
     },
@@ -236,29 +238,35 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "1,97",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Friburgo–Panathinaikos (2-1); Marselha–Celta Vigo (1-1); Copenhaga–Lugano (1-1)",
      "legs": [
       {
        "h": "17:45",
        "j": "Friburgo–Panathinaikos",
        "m": "Dupla hipótese: Friburgo ou empate",
        "o": "1,19",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "17:45",
        "j": "Marselha–Celta Vigo",
        "m": "Dupla hipótese: Marselha ou empate",
        "o": "1,36",
-       "comp": "Liga Europa"
+       "comp": "Liga Europa",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "17:45",
        "j": "Copenhaga–Lugano",
        "m": "Dupla hipótese: Copenhaga ou empate",
        "o": "1,22",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "1-1"
       }
      ]
     },
@@ -266,15 +274,17 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,23",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Brann–SC Braga (1-0) · 2 certas, 1 por jogar",
      "legs": [
       {
        "h": "17:45",
        "j": "AZ vence o Sturm Graz",
        "m": "Resultado final",
        "o": "1,39",
-       "comp": "Liga Europa"
+       "comp": "Liga Europa",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "20:00",
@@ -288,14 +298,18 @@
        "j": "Brann–SC Braga",
        "m": "Dupla hipótese: SC Braga ou empate",
        "o": "1,20",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "no",
+       "x": "1-0"
       },
       {
        "h": "17:45",
        "j": "Lincoln Red Imps–Midtjylland",
        "m": "Dupla hipótese: Midtjylland ou empate",
        "o": "1,06",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "0-4"
       }
      ]
     },
@@ -434,7 +448,7 @@
      "c": "t4",
      "total": "3,01",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 2 pernas certas até agora",
      "legs": [
       {
        "h": "17:45",
@@ -442,7 +456,9 @@
        "j": "Atalanta vence o Riga FC",
        "m": "Resultado final",
        "o": "1,53",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "6-1"
       },
       {
        "h": "20:00",
@@ -545,8 +561,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,85",
-     "e": "nao verificado",
-     "d": "1 de 2 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: FC Copenhaga vence o Lugano (1-1) · 1 certa",
      "legs": [
       {
        "h": "17:45",
@@ -564,7 +580,9 @@
        "j": "FC Copenhaga vence o Lugano",
        "m": "Resultado final",
        "o": "1,78",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "no",
+       "x": "1-1"
       }
      ]
     }
@@ -794,7 +812,7 @@
      "c": "t4",
      "total": "3,04",
      "e": "perdido",
-     "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 1 certa, 1 por jogar",
+     "d": "Falhou: Bayern Munique vence o Slavia Praga (3-5); Manchester United vence o RB Leipzig (1-1) · 2 certas",
      "legs": [
       {
        "h": "20:00",
@@ -832,7 +850,9 @@
        "j": "Midtjylland vence o Lincoln Red Imps",
        "m": "Resultado final",
        "o": "1,25",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "4-0"
       }
      ]
     }
@@ -10969,47 +10989,47 @@
   }
  ],
  "estatisticas": {
-  "decididos": 292,
-  "ganhos": 150,
-  "pernas": 535,
-  "pernas_ok": 381,
+  "decididos": 296,
+  "ganhos": 152,
+  "pernas": 545,
+  "pernas_ok": 389,
   "dias": 78,
-  "odd_media": "1,38",
+  "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 61,
-    "dec": 74,
-    "pct": 82,
+    "ok": 62,
+    "dec": 75,
+    "pct": 83,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
-    "ok": 38,
-    "dec": 73,
-    "pct": 52,
+    "ok": 39,
+    "dec": 74,
+    "pct": 53,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 28,
-    "dec": 72,
-    "pct": 39,
+    "dec": 73,
+    "pct": 38,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 23,
-    "dec": 73,
-    "pct": 32,
+    "dec": 74,
+    "pct": 31,
     "nome": "Múltipla dos próximos dias",
-    "pend": 4
+    "pend": 3
    }
   ],
   "mercados": [
    {
-    "ok": 186,
-    "dec": 293,
-    "pct": 63,
+    "ok": 189,
+    "dec": 297,
+    "pct": 64,
     "nome": "Resultado final"
    },
    {
@@ -11040,6 +11060,12 @@
     "ok": 3,
     "dec": 4,
     "pct": 75,
+    "nome": "Dupla hipótese: Atalanta ou empate"
+   },
+   {
+    "ok": 3,
+    "dec": 4,
+    "pct": 75,
     "nome": "Dupla hipótese: Roma ou empate"
    },
    {
@@ -11065,12 +11091,6 @@
     "dec": 3,
     "pct": 33,
     "nome": "Dupla hipótese: Estugarda ou empate"
-   },
-   {
-    "ok": 2,
-    "dec": 3,
-    "pct": 67,
-    "nome": "Dupla hipótese: Atalanta ou empate"
    },
    {
     "ok": 2,
@@ -11107,6 +11127,24 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Benfica ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Marselha ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
+    "nome": "Dupla hipótese: SC Braga ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
+    "nome": "Dupla hipótese: Midtjylland ou empate"
    },
    {
     "ok": 2,
@@ -11215,6 +11253,18 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Friburgo ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Copenhaga ou empate"
    },
    {
     "ok": 1,
@@ -11685,12 +11735,6 @@
     "nome": "Dupla hipótese: Brighton ou empate"
    },
    {
-    "ok": 0,
-    "dec": 1,
-    "pct": 0,
-    "nome": "Dupla hipótese: Midtjylland ou empate"
-   },
-   {
     "ok": 1,
     "dec": 1,
     "pct": 100,
@@ -11731,12 +11775,6 @@
     "dec": 1,
     "pct": 100,
     "nome": "Dupla hipótese: Lyon ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
-    "nome": "Dupla hipótese: SC Braga ou empate"
    },
    {
     "ok": 1,
@@ -11838,12 +11876,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: Marselha ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Porto ou empate"
    },
    {
@@ -11891,31 +11923,31 @@
   ],
   "faixas": [
    {
-    "ok": 203,
-    "dec": 248,
+    "ok": 208,
+    "dec": 254,
     "pct": 82,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 98,
-    "dec": 130,
-    "pct": 75,
+    "ok": 100,
+    "dec": 132,
+    "pct": 76,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 80,
-    "dec": 157,
+    "ok": 81,
+    "dec": 159,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
-    "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
     "nome": "Quinta-feira, 10 de dezembro",
-    "pend": 4
+    "pend": 1
    },
    {
     "ok": 0,
@@ -11926,10 +11958,10 @@
    },
    {
     "ok": 0,
-    "dec": 3,
+    "dec": 4,
     "pct": 0,
     "nome": "Terça-feira, 8 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,
