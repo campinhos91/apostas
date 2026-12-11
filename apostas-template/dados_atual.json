@@ -1,27 +1,27 @@
 {
- "data": "Sexta-feira · 11 de dezembro de 2026",
+ "data": "Sábado · 12 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "ontem": [
   {
    "t": "Aposta simples segura",
-   "e": "perdido",
-   "d": "Falhou: Liverpool–FC Porto (1-2) · 0 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Académico Viseu–Arouca (1-1)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: Arsenal–Real Madrid (2-4) · 2 certas"
+   "d": "Falhou: Hamburgo–Schalke 04 (1-3) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Arsenal–Real Madrid (2-4); Estugarda–Lille (0-1) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Udinese–Frosinone (2-3); Auxerre–Toulouse (1-1); Académico Viseu–Arouca (1-1)"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Atalanta vence o Riga FC (6-1); Salzburg vence o Sparta Praga (1-0)"
+   "e": "nao verificado",
+   "d": "Ainda sem resultados dos jogos"
   }
  ],
  "hoje": [
@@ -31,11 +31,11 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "20:15",
-     "j": "Académico Viseu–Arouca",
-     "m": "Dupla hipótese: Académico Viseu ou empate",
-     "o": "1,41",
-     "comp": "Liga Portugal Betclic"
+     "h": "14:30",
+     "j": "Dortmund–Augsburgo",
+     "m": "Dupla hipótese: Dortmund ou empate",
+     "o": "1,15",
+     "comp": "Bundesliga"
     }
    ]
   },
@@ -45,18 +45,25 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "19:30",
-     "j": "Hamburgo–Schalke 04",
-     "m": "Dupla hipótese: Hamburgo ou empate",
-     "o": "1,33",
-     "comp": "Bundesliga"
+     "h": "15:15",
+     "j": "Villarreal–Rayo Vallecano",
+     "m": "Dupla hipótese: Villarreal ou empate",
+     "o": "1,16",
+     "comp": "La Liga"
     },
     {
-     "h": "19:45",
-     "j": "Udinese–Frosinone",
-     "m": "Dupla hipótese: Frosinone ou empate",
-     "o": "1,32",
-     "comp": "Superliga (Itália)"
+     "h": "17:30",
+     "j": "Manchester City–Chelsea",
+     "m": "Dupla hipótese: Manchester City ou empate",
+     "o": "1,17",
+     "comp": "Premier League"
+    },
+    {
+     "h": "20:30",
+     "j": "Gil Vicente–Sporting",
+     "m": "Dupla hipótese: Sporting ou empate",
+     "o": "1,16",
+     "comp": "Liga Portugal Betclic"
     }
    ]
   },
@@ -67,24 +74,24 @@
    "extra": "falhar uma perde tudo",
    "legs": [
     {
-     "h": "19:45",
-     "j": "Udinese–Frosinone",
-     "m": "Dupla hipótese: Frosinone ou empate",
-     "o": "1,32",
-     "comp": "Superliga (Itália)"
+     "h": "14:30",
+     "j": "Dortmund vence o Augsburgo",
+     "m": "Resultado final",
+     "o": "1,51",
+     "comp": "Bundesliga"
     },
     {
-     "h": "19:45",
-     "j": "Auxerre–Toulouse",
-     "m": "Dupla hipótese: Auxerre ou empate",
-     "o": "1,77",
-     "comp": "Ligue 1"
+     "h": "20:00",
+     "j": "Betis–Racing Santander",
+     "m": "Dupla hipótese: Betis ou empate",
+     "o": "1,14",
+     "comp": "La Liga"
     },
     {
-     "h": "20:15",
-     "j": "Académico Viseu–Arouca",
-     "m": "Dupla hipótese: Académico Viseu ou empate",
-     "o": "1,41",
+     "h": "20:30",
+     "j": "Sporting vence o Gil Vicente",
+     "m": "Resultado final",
+     "o": "1,71",
      "comp": "Liga Portugal Betclic"
     }
    ]
@@ -97,98 +104,110 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "15:15",
-     "d": "SÁB",
-     "j": "Villarreal vence o Rayo Vallecano",
-     "m": "Resultado final",
-     "o": "1,59",
-     "comp": "La Liga"
+     "h": "14:00",
+     "d": "DOM",
+     "j": "Arsenal–Bournemouth",
+     "m": "Dupla hipótese: Arsenal ou empate",
+     "o": "1,15",
+     "comp": "Premier League"
     },
     {
      "h": "16:30",
      "d": "DOM",
-     "j": "Bayern Munique vence o Hoffenheim",
-     "m": "Resultado final",
-     "o": "1,61",
+     "j": "Hoffenheim–Bayern Munique",
+     "m": "Dupla hipótese: Bayern Munique ou empate",
+     "o": "1,20",
      "comp": "Bundesliga"
+    },
+    {
+     "h": "20:30",
+     "d": "DOM",
+     "j": "FC Porto–Estrela Amadora",
+     "m": "Dupla hipótese: FC Porto ou empate",
+     "o": "1,08",
+     "comp": "Liga Portugal Betclic"
+    },
+    {
+     "h": "17:30",
+     "d": "SEG",
+     "j": "Atalanta–Genoa",
+     "m": "Dupla hipótese: Atalanta ou empate",
+     "o": "1,21",
+     "comp": "Superliga (Itália)"
     }
    ]
   }
  ],
  "amanha": [
   {
-   "h": "14:30",
-   "d": "SÁB",
-   "j": "Dortmund vence o Augsburgo",
+   "h": "11:30",
+   "d": "DOM",
+   "j": "Roma vence o Lazio",
    "m": "Resultado final",
-   "o": "1,48",
+   "o": "1,98",
+   "comp": "Superliga (Itália)",
+   "n": "Roma favorita fora (21V 6E 11D em 2 épocas, forma VVVVVD) mas o modelo só dá 43% quando a odd implica 51%: seleção moderadamente duvidosa; Lazio defensivamente sólida em casa (14V 16E 8D)."
+  },
+  {
+   "h": "14:00",
+   "d": "DOM",
+   "j": "Inter vence o Torino",
+   "m": "Resultado final",
+   "o": "1,22",
+   "comp": "Superliga (Itália)",
+   "n": "Inter sólido em casa (29V 5E 3D) e venceu 7 dos últimos 8 confrontos com o Torino, mas o modelo só dá 71% quando a odd implica 82%: seleção um pouco duvidosa apesar do favoritismo."
+  },
+  {
+   "h": "16:30",
+   "d": "DOM",
+   "j": "Bayern Munique vence o Hoffenheim",
+   "m": "Resultado final",
+   "o": "1,78",
    "comp": "Bundesliga",
-   "n": "Modelo dá 64% ao Dortmund em casa (odd justa 1,56), alinhado com os 68% implícitos na odd: favorito consistente, sem surpresas (forma VEVVDV)."
+   "n": "Modelo dá 65% ao Bayern fora (odd justa 1,55), mais confiante do que o mercado (56% implícitos na odd de 1,78): forma dominante fora (23V 9E 1D em 2 épocas, golos 2,6–0,9)."
   },
   {
    "h": "20:30",
-   "d": "SÁB",
-   "j": "Sporting CP vence o Gil Vicente",
+   "d": "DOM",
+   "j": "FC Porto vence o Estrela Amadora",
    "m": "Resultado final",
-   "o": "1,66",
+   "o": "1,15",
    "comp": "Liga Portugal Betclic",
-   "n": "Modelo dá 57% ao Sporting fora (fair 1,76), perto dos 60% implícitos na odd; confronto direto também pende para o Sporting (0V 3E 5D do Gil Vicente nos últimos 8)."
-  },
-  {
-   "h": "20:00",
-   "d": "SÁB",
-   "j": "Betis vence o Racing Santander",
-   "m": "Resultado final",
-   "o": "1,36",
-   "comp": "La Liga",
-   "n": "Betis favorito claro em casa (63% o modelo), mas o Racing só tem 7 jogos fora nos dados por ter subido de divisão: amostra pequena, confiança reduzida."
-  },
-  {
-   "h": "17:30",
-   "d": "SÁB",
-   "j": "Barcelona vence o Málaga",
-   "m": "Resultado final",
-   "o": "1,09",
-   "comp": "La Liga",
-   "n": "Barcelona arrasador fora (26V 2E 6D em 2 épocas), mas o modelo só dá 80% quando a odd implica 92% e o Málaga tem só 7 jogos em casa nos dados: favoritismo claro com reservas."
+   "n": "No resultado seco o modelo dá só 76% ao FC Porto quando a odd implica 87% (reservas), mas na dupla hipótese bate quase certo com o mercado (93% vs 93%, forma VVVVVE e confronto direto 5V 1E 0D)."
   }
  ],
  "fora": [
   [
-   "Elche–Sevilha (1,87 Sevilha)",
-   "modelo dá só 32% ao Sevilha fora, bem menos do que a odd implica (53%): seleção duvidosa"
-  ],
-  [
-   "Bolton–Wrexham",
-   "dados fracos: o Bolton só tem 10 jogos em casa nos dados (subiu de divisão recentemente)"
-  ],
-  [
-   "A. Lustenau–Hartberg (1,92 Hartberg)",
-   "dados fracos: o A. Lustenau só tem 7 jogos em casa nos dados, e o modelo dá só 44% ao Hartberg quando a odd implica 52%"
-  ],
-  [
-   "Universitatea Cluj–CFR Cluj (1,33 Cluj)",
-   "sem dados fiáveis: a Superliga romena não está na base do modelo e as notícias sobre a forma atual são insuficientes"
-  ],
-  [
-   "Arábia Saudita: Al Qadsiah–Al Fateh, Al Kholood–Al Hilal, Al Ittihad–Al Ahli",
-   "sem dados fiáveis: a liga saudita não está na base do modelo"
+   "Malaga–Barcelona (1,10 Barcelona)",
+   "modelo dá só 80% ao Barcelona fora quando a odd implica 92%: seleção duvidosa apesar do favoritismo claro"
   ],
   [
    "Real Madrid–Osasuna (1,11 Real Madrid)",
    "modelo dá só 72% ao Real Madrid, bem menos do que a odd implica (90%): seleção duvidosa apesar do favoritismo claro"
   ],
   [
-   "Atlético de Madrid–Valencia (1,29 Atlético)",
-   "modelo dá só 63% ao Atlético, menos do que a odd implica (78%): seleção duvidosa"
+   "PSV Eindhoven–Telstar (1,09 PSV)",
+   "modelo dá só 77% ao PSV quando a odd implica 92%: seleção duvidosa apesar do favoritismo"
   ],
   [
-   "PSV Eindhoven–Telstar (1,08 PSV)",
-   "modelo dá só 77% ao PSV, menos do que a odd implica (93%): seleção duvidosa apesar do favoritismo"
+   "West Ham–Bristol City (1,42 West Ham)",
+   "dados fracos: o West Ham só tem 10 jogos em casa nos dados, e o modelo dá só 58% quando a odd implica 70%"
+  ],
+  [
+   "Wolverhampton–Millwall (1,45 Wolverhampton)",
+   "dados fracos: o Wolverhampton só tem 10 jogos em casa nos dados, e o modelo dá só 55% quando a odd implica 69%"
+  ],
+  [
+   "Benfica–Braga (1,09 Benfica ou empate)",
+   "modelo dá 83% ao Benfica ou empate quando a odd implica 92%: seleção um pouco duvidosa apesar da forma (VVVVVV)"
+  ],
+  [
+   "Napoli–Milan; Stoke–West Bromwich",
+   "sem favorito claro: o modelo reparte as probabilidades quase a 1/3 entre as três hipóteses nos dois jogos"
   ],
   [
    "Cobertura da Betclic",
-   "odds (1X2, dupla hipótese, golos, ambas marcam) lidas no betclic.pt nesta execução, sem bloqueio; a Taça de Portugal, a FA Cup e a Taça dos Países Baixos só mostraram o mercado de vencedor da competição, sem jogos individuais; Dinamarca, Suécia, Noruega, Finlândia, Bulgária, Geórgia e Brasil não foram consultadas"
+   "odds (1X2, dupla hipótese, golos, ambas marcam) lidas no betclic.pt (Liga Portugal Betclic, sem bloqueio) e, por bloqueio 403 nas outras competições, no betclic.com (Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie); a Taça de Portugal não mostrou jogos nesta ronda; Liga dos Campeões, Liga Europa e Liga Conferência não têm jornada este fim de semana; Escócia, Bélgica, Turquia, Suíça, Áustria, países nórdicos, Brasil, Argentina, MLS, Liga MX, Japão, Austrália, Sérvia, Roménia e as séries B/C italianas não foram consultadas"
   ]
  ]
 }
