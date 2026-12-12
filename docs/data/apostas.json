@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T23:23:41+00:00",
+ "atualizado": "2026-12-12T16:54:59+00:00",
  "dia": "2026-12-12",
  "rotulo": "Sábado · 12 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -234,15 +234,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,15",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Dortmund–Augsburgo (4-2)",
      "legs": [
       {
        "h": "14:30",
        "j": "Dortmund–Augsburgo",
        "m": "Dupla hipótese: Dortmund ou empate",
        "o": "1,15",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "4-2"
       }
      ]
     },
@@ -281,14 +283,16 @@
      "c": "t3",
      "total": "2,94",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "14:30",
        "j": "Dortmund vence o Augsburgo",
        "m": "Resultado final",
        "o": "1,51",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "4-2"
       },
       {
        "h": "20:00",
@@ -11242,19 +11246,19 @@
   }
  ],
  "estatisticas": {
-  "decididos": 301,
-  "ganhos": 156,
-  "pernas": 551,
-  "pernas_ok": 394,
+  "decididos": 302,
+  "ganhos": 157,
+  "pernas": 553,
+  "pernas_ok": 396,
   "dias": 80,
   "odd_media": "1,38",
   "tipos": [
    {
-    "ok": 63,
-    "dec": 76,
+    "ok": 64,
+    "dec": 77,
     "pct": 83,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 39,
@@ -11280,8 +11284,8 @@
   ],
   "mercados": [
    {
-    "ok": 190,
-    "dec": 298,
+    "ok": 191,
+    "dec": 299,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -11326,6 +11330,12 @@
     "dec": 4,
     "pct": 100,
     "nome": "Dupla hipótese: Inter ou empate"
+   },
+   {
+    "ok": 3,
+    "dec": 3,
+    "pct": 100,
+    "nome": "Dupla hipótese: Dortmund ou empate"
    },
    {
     "ok": 2,
@@ -11404,12 +11414,6 @@
     "dec": 2,
     "pct": 50,
     "nome": "Dupla hipótese: Midtjylland ou empate"
-   },
-   {
-    "ok": 2,
-    "dec": 2,
-    "pct": 100,
-    "nome": "Dupla hipótese: Dortmund ou empate"
    },
    {
     "ok": 1,
@@ -12200,8 +12204,8 @@
   ],
   "faixas": [
    {
-    "ok": 208,
-    "dec": 254,
+    "ok": 209,
+    "dec": 255,
     "pct": 82,
     "nome": "Odd até 1,25"
    },
@@ -12212,19 +12216,19 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 83,
-    "dec": 161,
+    "ok": 84,
+    "dec": 162,
     "pct": 52,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
-    "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
     "nome": "Sábado, 12 de dezembro",
-    "pend": 4
+    "pend": 3
    },
    {
     "ok": 2,

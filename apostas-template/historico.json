@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,15",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Dortmund–Augsburgo (4-2)",
     "legs": [
      {
       "h": "14:30",
       "j": "Dortmund–Augsburgo",
       "m": "Dupla hipótese: Dortmund ou empate",
       "o": "1,15",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "4-2"
      }
     ]
    },
@@ -54,14 +56,16 @@
     "c": "t3",
     "total": "2,94",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
       "j": "Dortmund vence o Augsburgo",
       "m": "Resultado final",
       "o": "1,51",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "4-2"
      },
      {
       "h": "20:00",
