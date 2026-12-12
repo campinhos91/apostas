@@ -1,5 +1,127 @@
 [
  {
+  "dia": "2026-12-13",
+  "rotulo": "Domingo · 13 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,24",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "16:30",
+      "j": "Hoffenheim–Bayern Munique",
+      "m": "Dupla hipótese: Bayern Munique ou empate",
+      "o": "1,24",
+      "comp": "Bundesliga"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,11",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "14:00",
+      "j": "Arsenal vence o Bournemouth",
+      "m": "Resultado final",
+      "o": "1,59",
+      "comp": "Premier League"
+     },
+     {
+      "h": "14:00",
+      "j": "Inter vence o Torino",
+      "m": "Resultado final",
+      "o": "1,23",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "19:00",
+      "j": "Ajax–Cambuur",
+      "m": "Dupla hipótese: Ajax ou empate",
+      "o": "1,08",
+      "comp": "Eredivisie"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,02",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "13:00",
+      "j": "Atlético Madrid vence o Valência",
+      "m": "Resultado final",
+      "o": "1,33",
+      "comp": "La Liga"
+     },
+     {
+      "h": "15:00",
+      "j": "Hearts–Motherwell",
+      "m": "Dupla hipótese: Hearts ou empate",
+      "o": "1,13",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "16:30",
+      "j": "Bayern Munique vence o Hoffenheim",
+      "m": "Resultado final",
+      "o": "1,76",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "20:30",
+      "j": "FC Porto vence o Estrela Amadora",
+      "m": "Resultado final",
+      "o": "1,14",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,86",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "17:30",
+      "d": "SEG",
+      "j": "Atalanta vence o Génova",
+      "m": "Resultado final",
+      "o": "1,75",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "19:45",
+      "d": "SEG",
+      "j": "Juventus vence o Monza",
+      "m": "Resultado final",
+      "o": "1,36",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:00",
+      "d": "QUI",
+      "j": "Braga vence o Egnatia",
+      "m": "Resultado final",
+      "o": "1,20",
+      "comp": "Liga Conferência"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-12",
   "rotulo": "Sábado · 12 de dezembro de 2026",
   "boletins": [
@@ -25,8 +147,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,57",
-    "e": "pendente",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Villarreal–Rayo Vallecano (2-0); Manchester City–Chelsea (3-3); Gil Vicente–Sporting (0-4)",
     "legs": [
      {
       "h": "15:15",
@@ -51,7 +173,9 @@
       "j": "Gil Vicente–Sporting",
       "m": "Dupla hipótese: Sporting ou empate",
       "o": "1,16",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "0-4"
      }
     ]
    },
@@ -59,8 +183,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,94",
-    "e": "pendente",
-    "d": "1 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Dortmund vence o Augsburgo (4-2); Betis–Racing Santander (1-1); Sporting vence o Gil Vicente (0-4)",
     "legs": [
      {
       "h": "14:30",
@@ -76,14 +200,18 @@
       "j": "Betis–Racing Santander",
       "m": "Dupla hipótese: Betis ou empate",
       "o": "1,14",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "20:30",
       "j": "Sporting vence o Gil Vicente",
       "m": "Resultado final",
       "o": "1,71",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "0-4"
      }
     ]
    },
@@ -91,8 +219,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,80",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "14:00",
