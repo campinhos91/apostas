@@ -26,21 +26,25 @@
     "c": "t2",
     "total": "1,57",
     "e": "pendente",
-    "d": "",
+    "d": "2 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "15:15",
       "j": "Villarreal–Rayo Vallecano",
       "m": "Dupla hipótese: Villarreal ou empate",
       "o": "1,16",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "2-0"
      },
      {
       "h": "17:30",
       "j": "Manchester City–Chelsea",
       "m": "Dupla hipótese: Manchester City ou empate",
       "o": "1,17",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "3-3"
      },
      {
       "h": "20:30",
@@ -216,7 +220,7 @@
     "c": "t4",
     "total": "2,56",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 2 pernas certas até agora",
     "legs": [
      {
       "h": "15:15",
@@ -224,7 +228,9 @@
       "j": "Villarreal vence o Rayo Vallecano",
       "m": "Resultado final",
       "o": "1,59",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "2-0"
      },
      {
       "h": "16:30",
@@ -354,7 +360,9 @@
       "j": "Villarreal vence o Rayo Vallecano",
       "m": "Resultado final",
       "o": "1,60",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "2-0"
      },
      {
       "h": "16:30",

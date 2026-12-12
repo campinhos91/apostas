@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T16:54:59+00:00",
+ "atualizado": "2026-12-12T19:55:03+00:00",
  "dia": "2026-12-12",
  "rotulo": "Sábado · 12 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -29,7 +29,7 @@
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 2 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -253,21 +253,25 @@
      "c": "t2",
      "total": "1,57",
      "e": "pendente",
-     "d": "",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "15:15",
        "j": "Villarreal–Rayo Vallecano",
        "m": "Dupla hipótese: Villarreal ou empate",
        "o": "1,16",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "2-0"
       },
       {
        "h": "17:30",
        "j": "Manchester City–Chelsea",
        "m": "Dupla hipótese: Manchester City ou empate",
        "o": "1,17",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "3-3"
       },
       {
        "h": "20:30",
@@ -443,7 +447,7 @@
      "c": "t4",
      "total": "2,56",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 2 pernas certas até agora",
      "legs": [
       {
        "h": "15:15",
@@ -451,7 +455,9 @@
        "j": "Villarreal vence o Rayo Vallecano",
        "m": "Resultado final",
        "o": "1,59",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "2-0"
       },
       {
        "h": "16:30",
@@ -581,7 +587,9 @@
        "j": "Villarreal vence o Rayo Vallecano",
        "m": "Resultado final",
        "o": "1,60",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "2-0"
       },
       {
        "h": "16:30",
@@ -11248,8 +11256,8 @@
  "estatisticas": {
   "decididos": 302,
   "ganhos": 157,
-  "pernas": 553,
-  "pernas_ok": 396,
+  "pernas": 556,
+  "pernas_ok": 399,
   "dias": 80,
   "odd_media": "1,38",
   "tipos": [
@@ -11284,8 +11292,8 @@
   ],
   "mercados": [
    {
-    "ok": 191,
-    "dec": 299,
+    "ok": 192,
+    "dec": 300,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -11341,6 +11349,12 @@
     "ok": 2,
     "dec": 3,
     "pct": 67,
+    "nome": "Dupla hipótese: Manchester City ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
     "nome": "Dupla hipótese: Liverpool ou empate"
    },
    {
@@ -11390,6 +11404,12 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Benfica ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
+    "nome": "Dupla hipótese: Villarreal ou empate"
    },
    {
     "ok": 1,
@@ -11450,12 +11470,6 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Atlético de Madrid ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 2,
-    "pct": 50,
-    "nome": "Dupla hipótese: Manchester City ou empate"
    },
    {
     "ok": 1,
@@ -12070,12 +12084,6 @@
     "nome": "Dupla hipótese: West Ham ou empate"
    },
    {
-    "ok": 0,
-    "dec": 1,
-    "pct": 0,
-    "nome": "Dupla hipótese: Villarreal ou empate"
-   },
-   {
     "ok": 1,
     "dec": 1,
     "pct": 100,
@@ -12204,8 +12212,8 @@
   ],
   "faixas": [
    {
-    "ok": 209,
-    "dec": 255,
+    "ok": 211,
+    "dec": 257,
     "pct": 82,
     "nome": "Odd até 1,25"
    },
@@ -12216,8 +12224,8 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 84,
-    "dec": 162,
+    "ok": 85,
+    "dec": 163,
     "pct": 52,
     "nome": "Odd acima de 1,45"
    }
