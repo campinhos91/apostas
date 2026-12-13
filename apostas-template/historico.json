@@ -23,22 +23,26 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,11",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Inter vence o Torino (3-3) · 1 certa, 1 por jogar",
     "legs": [
      {
       "h": "14:00",
       "j": "Arsenal vence o Bournemouth",
       "m": "Resultado final",
       "o": "1,59",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "4-1"
      },
      {
       "h": "14:00",
       "j": "Inter vence o Torino",
       "m": "Resultado final",
       "o": "1,23",
-      "comp": "Superliga (Itália)"
+      "comp": "Superliga (Itália)",
+      "r": "no",
+      "x": "3-3"
      },
      {
       "h": "19:00",
@@ -53,22 +57,26 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,02",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Atlético Madrid vence o Valência (2-2) · 1 certa, 2 por jogar",
     "legs": [
      {
       "h": "13:00",
       "j": "Atlético Madrid vence o Valência",
       "m": "Resultado final",
       "o": "1,33",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "no",
+      "x": "2-2"
      },
      {
       "h": "15:00",
       "j": "Hearts–Motherwell",
       "m": "Dupla hipótese: Hearts ou empate",
       "o": "1,13",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "16:30",
@@ -220,7 +228,7 @@
     "c": "t4",
     "total": "1,80",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "14:00",
@@ -228,7 +236,9 @@
       "j": "Arsenal–Bournemouth",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,15",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "4-1"
      },
      {
       "h": "16:30",

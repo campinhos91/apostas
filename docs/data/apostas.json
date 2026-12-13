@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T23:21:55+00:00",
+ "atualizado": "2026-12-13T16:55:02+00:00",
  "dia": "2026-12-13",
  "rotulo": "Domingo · 13 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -29,7 +29,7 @@
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 4 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -240,22 +240,26 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,11",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Inter vence o Torino (3-3) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "14:00",
        "j": "Arsenal vence o Bournemouth",
        "m": "Resultado final",
        "o": "1,59",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "4-1"
       },
       {
        "h": "14:00",
        "j": "Inter vence o Torino",
        "m": "Resultado final",
        "o": "1,23",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "3-3"
       },
       {
        "h": "19:00",
@@ -270,22 +274,26 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,02",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Atlético Madrid vence o Valência (2-2) · 1 certa, 2 por jogar",
      "legs": [
       {
        "h": "13:00",
        "j": "Atlético Madrid vence o Valência",
        "m": "Resultado final",
        "o": "1,33",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "no",
+       "x": "2-2"
       },
       {
        "h": "15:00",
        "j": "Hearts–Motherwell",
        "m": "Dupla hipótese: Hearts ou empate",
        "o": "1,13",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "ok",
+       "x": "3-0"
       },
       {
        "h": "16:30",
@@ -437,7 +445,7 @@
      "c": "t4",
      "total": "1,80",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "14:00",
@@ -445,7 +453,9 @@
        "j": "Arsenal–Bournemouth",
        "m": "Dupla hipótese: Arsenal ou empate",
        "o": "1,15",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "4-1"
       },
       {
        "h": "16:30",
@@ -11372,10 +11382,10 @@
   }
  ],
  "estatisticas": {
-  "decididos": 304,
+  "decididos": 306,
   "ganhos": 159,
-  "pernas": 559,
-  "pernas_ok": 402,
+  "pernas": 564,
+  "pernas_ok": 405,
   "dias": 81,
   "odd_media": "1,37",
   "tipos": [
@@ -11388,17 +11398,17 @@
    },
    {
     "ok": 40,
-    "dec": 76,
-    "pct": 53,
+    "dec": 77,
+    "pct": 52,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 30,
-    "dec": 75,
-    "pct": 40,
+    "dec": 76,
+    "pct": 39,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 25,
@@ -11410,8 +11420,8 @@
   ],
   "mercados": [
    {
-    "ok": 193,
-    "dec": 301,
+    "ok": 194,
+    "dec": 304,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -11431,13 +11441,13 @@
     "ok": 5,
     "dec": 6,
     "pct": 83,
-    "nome": "Dupla hipótese: Juventus ou empate"
+    "nome": "Dupla hipótese: Arsenal ou empate"
    },
    {
-    "ok": 4,
-    "dec": 5,
-    "pct": 80,
-    "nome": "Dupla hipótese: Arsenal ou empate"
+    "ok": 5,
+    "dec": 6,
+    "pct": 83,
+    "nome": "Dupla hipótese: Juventus ou empate"
    },
    {
     "ok": 3,
@@ -11522,6 +11532,12 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Benfica ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Hearts ou empate"
    },
    {
     "ok": 1,
@@ -11720,12 +11736,6 @@
     "dec": 1,
     "pct": 0,
     "nome": "Dupla hipótese: Empate ou Houston Dynamo"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
-    "nome": "Dupla hipótese: Hearts ou empate"
    },
    {
     "ok": 0,
@@ -12330,31 +12340,31 @@
   ],
   "faixas": [
    {
-    "ok": 213,
-    "dec": 259,
+    "ok": 215,
+    "dec": 262,
     "pct": 82,
     "nome": "Odd até 1,25"
    },
    {
     "ok": 103,
-    "dec": 136,
-    "pct": 76,
+    "dec": 137,
+    "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 86,
-    "dec": 164,
-    "pct": 52,
+    "ok": 87,
+    "dec": 165,
+    "pct": 53,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
     "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "dec": 2,
+    "pct": 0,
     "nome": "Domingo, 13 de dezembro",
-    "pend": 4
+    "pend": 2
    },
    {
     "ok": 3,
