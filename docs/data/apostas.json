@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T23:23:37+00:00",
+ "atualizado": "2026-12-13T23:55:13+00:00",
  "dia": "2026-12-14",
  "rotulo": "Segunda-feira · 14 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -13,23 +13,23 @@
  "ontem": [
   {
    "t": "Aposta simples segura",
-   "e": "perdido",
-   "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 0 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Dortmund–Augsburgo (4-2)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: Inter vence o Torino (3-3) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Villarreal–Rayo Vallecano (2-0); Manchester City–Chelsea (3-3); Gil Vicente–Sporting (0-4)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Atlético Madrid vence o Valência (2-2); Bayern Munique vence o Hoffenheim (1-3) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Dortmund vence o Augsburgo (4-2); Betis–Racing Santander (1-1); Sporting vence o Gil Vicente (0-4)"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "perdido",
+   "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 2 certas, 1 por jogar"
   }
  ],
  "hoje": [
@@ -294,8 +294,8 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,24",
-     "e": "perdido",
-     "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 0 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Dortmund–Augsburgo (4-2)",
      "legs": [
       {
        "h": "16:30",
@@ -312,8 +312,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,11",
-     "e": "perdido",
-     "d": "Falhou: Inter vence o Torino (3-3) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Villarreal–Rayo Vallecano (2-0); Manchester City–Chelsea (3-3); Gil Vicente–Sporting (0-4)",
      "legs": [
       {
        "h": "14:00",
@@ -348,8 +348,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,02",
-     "e": "perdido",
-     "d": "Falhou: Atlético Madrid vence o Valência (2-2); Bayern Munique vence o Hoffenheim (1-3) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Dortmund vence o Augsburgo (4-2); Betis–Racing Santander (1-1); Sporting vence o Gil Vicente (0-4)",
      "legs": [
       {
        "h": "13:00",
@@ -393,8 +393,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,86",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "perdido",
+     "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 2 certas, 1 por jogar",
      "legs": [
       {
        "h": "17:30",
@@ -523,7 +523,7 @@
      "c": "t4",
      "total": "1,80",
      "e": "perdido",
-     "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 1 certa, 2 por jogar",
+     "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 2 certas, 1 por jogar",
      "legs": [
       {
        "h": "14:00",
@@ -551,7 +551,9 @@
        "j": "FC Porto–Estrela Amadora",
        "m": "Dupla hipótese: FC Porto ou empate",
        "o": "1,08",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       },
       {
        "h": "17:30",
@@ -11466,40 +11468,40 @@
   }
  ],
  "estatisticas": {
-  "decididos": 309,
-  "ganhos": 159,
-  "pernas": 568,
-  "pernas_ok": 407,
+  "decididos": 310,
+  "ganhos": 162,
+  "pernas": 569,
+  "pernas_ok": 408,
   "dias": 82,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 64,
+    "ok": 65,
     "dec": 78,
-    "pct": 82,
+    "pct": 83,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
-    "ok": 40,
+    "ok": 41,
     "dec": 77,
-    "pct": 52,
+    "pct": 53,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
-    "ok": 30,
+    "ok": 31,
     "dec": 76,
-    "pct": 39,
+    "pct": 41,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
    {
     "ok": 25,
-    "dec": 78,
+    "dec": 79,
     "pct": 32,
     "nome": "Múltipla dos próximos dias",
-    "pend": 3
+    "pend": 2
    }
   ],
   "mercados": [
@@ -11640,6 +11642,12 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Betis ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: FC Porto ou empate"
    },
    {
     "ok": 1,
@@ -12173,12 +12181,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: FC Porto ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Bielorrússia ou empate"
    },
    {
@@ -12430,8 +12432,8 @@
   ],
   "faixas": [
    {
-    "ok": 217,
-    "dec": 265,
+    "ok": 218,
+    "dec": 266,
     "pct": 82,
     "nome": "Odd até 1,25"
    },
@@ -12457,11 +12459,11 @@
     "pend": 4
    },
    {
-    "ok": 0,
-    "dec": 3,
-    "pct": 0,
+    "ok": 3,
+    "dec": 4,
+    "pct": 75,
     "nome": "Domingo, 13 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,
