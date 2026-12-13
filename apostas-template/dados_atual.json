@@ -1,203 +1,48 @@
 {
- "data": "Domingo · 13 de dezembro de 2026",
+ "data": "Segunda-feira · 14 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "ontem": [
-  {
-   "t": "Aposta simples segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Dortmund–Augsburgo (4-2)"
-  },
-  {
-   "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Villarreal–Rayo Vallecano (2-0); Manchester City–Chelsea (3-3); Gil Vicente–Sporting (0-4)"
-  },
-  {
-   "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Dortmund vence o Augsburgo (4-2); Betis–Racing Santander (1-1); Sporting vence o Gil Vicente (0-4)"
-  },
-  {
-   "t": "Múltipla dos próximos dias",
-   "e": "perdido",
-   "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 1 certa, 2 por jogar"
-  }
+  {"t": "Aposta simples segura", "e": "perdido", "d": "Falhou: Hoffenheim–Bayern Munique (3-1) · 0 certas"},
+  {"t": "Múltipla segura", "e": "perdido", "d": "Falhou: Inter vence o Torino (3-3) · 2 certas"},
+  {"t": "Múltipla arriscada", "e": "perdido", "d": "Falhou: Atlético Madrid vence o Valência (2-2); Bayern Munique vence o Hoffenheim (1-3) · 2 certas"},
+  {"t": "Múltipla dos próximos dias", "e": "nao verificado", "d": "Ainda sem resultados dos jogos"}
  ],
  "hoje": [
-  {
-   "c": "t1",
-   "t": "Aposta simples segura",
-   "risco": "baixo",
+  {"c": "t1", "t": "Aposta simples segura", "risco": "baixo",
    "legs": [
-    {
-     "h": "16:30",
-     "j": "Hoffenheim–Bayern Munique",
-     "m": "Dupla hipótese: Bayern Munique ou empate",
-     "o": "1,24",
-     "comp": "Bundesliga"
-    }
-   ]
-  },
-  {
-   "c": "t2",
-   "t": "Múltipla segura",
-   "risco": "médio",
+    {"h": "20:15", "j": "Benfica vence o Braga", "m": "Resultado final", "o": "1,45", "comp": "Liga Portugal Betclic"}
+   ]},
+  {"c": "t2", "t": "Múltipla segura", "risco": "baixo",
    "legs": [
-    {
-     "h": "14:00",
-     "j": "Arsenal vence o Bournemouth",
-     "m": "Resultado final",
-     "o": "1,59",
-     "comp": "Premier League"
-    },
-    {
-     "h": "14:00",
-     "j": "Inter vence o Torino",
-     "m": "Resultado final",
-     "o": "1,23",
-     "comp": "Superliga (Itália)"
-    },
-    {
-     "h": "19:00",
-     "j": "Ajax–Cambuur",
-     "m": "Dupla hipótese: Ajax ou empate",
-     "o": "1,08",
-     "comp": "Eredivisie"
-    }
-   ]
-  },
-  {
-   "c": "t3",
-   "t": "Múltipla arriscada",
-   "risco": "alto",
-   "extra": "falhar uma perde tudo",
+    {"h": "17:30", "j": "Atalanta vence o Génova", "m": "Resultado final", "o": "1,76", "comp": "Superliga (Itália)"},
+    {"h": "19:45", "j": "Juventus vence o Monza", "m": "Resultado final", "o": "1,34", "comp": "Superliga (Itália)"}
+   ]},
+  {"c": "t3", "t": "Múltipla arriscada", "risco": "alto", "extra": "falhar uma perde tudo",
    "legs": [
-    {
-     "h": "13:00",
-     "j": "Atlético Madrid vence o Valência",
-     "m": "Resultado final",
-     "o": "1,33",
-     "comp": "La Liga"
-    },
-    {
-     "h": "15:00",
-     "j": "Hearts–Motherwell",
-     "m": "Dupla hipótese: Hearts ou empate",
-     "o": "1,13",
-     "comp": "Primeira Liga (Escócia)"
-    },
-    {
-     "h": "16:30",
-     "j": "Bayern Munique vence o Hoffenheim",
-     "m": "Resultado final",
-     "o": "1,76",
-     "comp": "Bundesliga"
-    },
-    {
-     "h": "20:30",
-     "j": "FC Porto vence o Estrela Amadora",
-     "m": "Resultado final",
-     "o": "1,14",
-     "comp": "Liga Portugal Betclic"
-    }
-   ]
-  }
+    {"h": "17:30", "j": "Atalanta vence o Génova", "m": "Resultado final", "o": "1,76", "comp": "Superliga (Itália)"},
+    {"h": "19:45", "j": "Juventus vence o Monza", "m": "Resultado final", "o": "1,34", "comp": "Superliga (Itália)"},
+    {"h": "20:15", "j": "Benfica vence o Braga", "m": "Resultado final", "o": "1,45", "comp": "Liga Portugal Betclic"}
+   ]}
  ],
  "proximos": [
-  {
-   "c": "t4",
-   "t": "Múltipla dos próximos dias",
-   "risco": "médio",
+  {"c": "t4", "t": "Múltipla dos próximos dias", "risco": "médio",
    "legs": [
-    {
-     "h": "17:30",
-     "d": "SEG",
-     "j": "Atalanta vence o Génova",
-     "m": "Resultado final",
-     "o": "1,75",
-     "comp": "Superliga (Itália)"
-    },
-    {
-     "h": "19:45",
-     "d": "SEG",
-     "j": "Juventus vence o Monza",
-     "m": "Resultado final",
-     "o": "1,36",
-     "comp": "Superliga (Itália)"
-    },
-    {
-     "h": "20:00",
-     "d": "QUI",
-     "j": "Braga vence o Egnatia",
-     "m": "Resultado final",
-     "o": "1,20",
-     "comp": "Liga Conferência"
-    }
-   ]
-  }
+    {"h": "20:00", "d": "QUA", "j": "Liverpool–Bournemouth", "m": "Resultado final", "o": "1,76", "comp": "Taça da EFL"},
+    {"h": "20:00", "d": "QUI", "j": "Braga–Egnatia", "m": "Resultado final", "o": "1,14", "comp": "Liga Conferência"},
+    {"h": "19:30", "d": "SEX", "j": "Bayern Munique–Werder Bremen", "m": "Resultado final", "o": "1,30", "comp": "Bundesliga"}
+   ]}
  ],
- "amanha": [
-  {
-   "h": "20:15",
-   "d": "SEG",
-   "j": "Benfica vence o Braga",
-   "m": "Resultado final",
-   "o": "1,43",
-   "comp": "Liga Portugal Betclic",
-   "n": "Benfica imparável em casa (23V 9E 1D em 2 épocas, forma VVVVVV, +2,5 golos em 76%); Braga só moderadamente forte fora (16V 11E 8D) e confronto direto equilibrado (3V 3E 2D nos últimos 8); modelo dá 61% ao Benfica quando a odd implica 70%: seleção moderadamente duvidosa apesar do favoritismo claro."
-  },
-  {
-   "h": "17:30",
-   "d": "SEG",
-   "j": "Atalanta vence o Génova",
-   "m": "Resultado final",
-   "o": "1,75",
-   "comp": "Superliga (Itália)",
-   "n": "Modelo dá 54% à Atalanta em casa, bem alinhado com a odd implícita (57%); confronto direto muito favorável (5V 1E 0D nas últimas 2 épocas) e forma em casa razoável (15V 13E 10D)."
-  },
-  {
-   "h": "19:45",
-   "d": "SEG",
-   "j": "Juventus vence o Monza",
-   "m": "Resultado final",
-   "o": "1,36",
-   "comp": "Superliga (Itália)",
-   "n": "Juventus dominante em casa (23V 10E 4D, forma DVEVDV) frente a um Monza muito frágil fora (1V 1E 17D em 19 jogos); confronto direto 4V 0E 2D a favor; modelo dá 65% quando a odd implica 74%: seleção um pouco duvidosa mas favoritismo sólido."
-  }
- ],
+ "amanha": [],
  "fora": [
-  [
-   "Real Madrid–Osasuna (1,09 Real Madrid)",
-   "modelo dá só 72% ao Real Madrid quando a odd implica 92%: seleção bastante duvidosa apesar do favoritismo claro"
-  ],
-  [
-   "PSV Eindhoven–Telstar (1,11 PSV)",
-   "modelo dá 77% ao PSV quando a odd implica 90%: seleção duvidosa apesar do favoritismo"
-  ],
-  [
-   "Hull–Tottenham (1,75 Tottenham)",
-   "dados fracos: o Hull só tem 7 jogos em casa nos dados (recém-promovido) e o modelo diverge do mercado"
-  ],
-  [
-   "Werder Bremen–Bayer Leverkusen (1,78 Leverkusen)",
-   "modelo dá só 46% ao Leverkusen fora quando a odd implica 56%: seleção duvidosa"
-  ],
-  [
-   "Lazio–Roma (1,98 Roma)",
-   "modelo dá 43% à Roma fora quando a odd implica 50%: seleção moderadamente duvidosa, preferimos favoritos mais sólidos"
-  ],
-  [
-   "Napoli–Milan; Crystal Palace–Manchester United",
-   "sem favorito claro: o modelo reparte as probabilidades quase a 1/3 entre as três hipóteses nos dois jogos"
-  ],
-  [
-   "Lincoln–Norwich City (2,11 Norwich dupla hipótese)",
-   "dados fracos: o Lincoln só tem 10 jogos em casa nos dados"
-  ],
-  [
-   "Cobertura da Betclic",
-   "odds (1X2, dupla hipótese, golos, ambas marcam) lidas sem bloqueio no betclic.pt em todas as competições consultadas: Liga Portugal Betclic, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga (Escócia), Liga Conferência; Liga dos Campeões e Liga Europa não têm jogos nesta janela; Taça de Portugal, Taça da Inglaterra, Taça da Alemanha, Taça do Rei de Espanha, Bélgica, Turquia, Suíça, Áustria, países nórdicos, Brasil, Argentina, MLS, Liga MX, Japão, Austrália, Sérvia e Roménia não foram consultadas"
-  ]
+  ["Hull–Tottenham (1,76)", "modelo dá só 24% ao Tottenham, bem abaixo do que a odd implica (57%): seleção duvidosa"],
+  ["Crystal Palace–Sunderland (1,96)", "forma do Palace em casa muito fraca (1 vitória em 6 jogos); modelo (42%) fica aquém da odd (51%)"],
+  ["Lecce–Inter (1,24)", "modelo dá 69% ao Inter, a odd implica 81%: diferença grande para confiar"],
+  ["Espanhol–Celta Vigo (2,43/3,07/2,75)", "sem favorito claro no modelo (38%/29%/33%), nenhum mercado com vantagem segura"],
+  ["Manchester City–Bradford City (1,09)", "Bradford City sem dados históricos (divisão não coberta pelos dados)"],
+  ["Fleetwood–Everton (1,22)", "Fleetwood sem dados históricos (divisão não coberta pelos dados)"],
+  ["Otelul–Petrolul Ploiești (1,92)", "Liga romena fora das competições com modelo próprio nos dados"],
+  ["Frosinone–Lazio (2,05)", "favoritismo moderado da Lazio fora, sem vantagem clara (Frosinone só 8 jogos em casa nos dados)"],
+  ["Cobertura da Betclic", "odds 1X2 lidas em betclic.pt (liga das nações, taça de Portugal, Brasil Série A, Argentina Primera e Áustria/Sérvia sem jogos listados ou 403); mercados extra (dupla hipótese/golos/ambas marcam) lidos em betclic.com, que deu 403 para Juventus–Monza e Hull–Tottenham na primeira tentativa (Juventus–Monza repetido com sucesso); Liga dos Campeões e Liga Europa só mostraram mercados de vencedor da competição, sem jogos nesta semana"]
  ]
 }
