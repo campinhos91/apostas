@@ -1055,21 +1055,6 @@ UCL,2026-2027,2026-12-09,Liverpool,Porto,1,2,0,Liverpool,FC Porto
 UCL,2026-2027,2026-12-09,PSV Eindhoven,Ath Madrid,1,1,0,PSV,Atl. Madrid
 UCL,2026-2027,2026-12-09,Slovan Bratislava,Shakhtar Donetsk,0,3,0,Slovan Bratislava,Shakhtar Donetsk
 UCL,2026-2027,2026-12-09,Stuttgart,Lille,0,1,0,Stuttgart,Lille
-UECL,2022-2023,2022-08-25,AIK,Slovacko,0,1,0,AIK (Swe),Slovacko (Cze)
-UECL,2022-2023,2022-08-25,Antwerp,Buyuksehyr,1,3,0,Antwerp (Bel),Basaksehir (Tur)
-UECL,2022-2023,2022-08-25,Basel,CSKA Sofia,2,0,0,Basel (Sui),CSKA Sofia (Bul)
-UECL,2022-2023,2022-08-25,CFR Cluj,Maribor,1,0,0,CFR Cluj (Rou),Maribor (Slo)
-UECL,2022-2023,2022-08-25,Dudelange,Lech Poznan,1,1,0,Dudelange (Lux),Lech Poznan (Pol)
-UECL,2022-2023,2022-08-25,FC Ballkani,Shkupi,1,0,1,FC Ballkani (Kos),Shkupi (Mkd)
-UECL,2022-2023,2022-08-25,Gil Vicente,AZ Alkmaar,1,2,0,Gil Vicente (Por),AZ Alkmaar (Ned)
-UECL,2022-2023,2022-08-25,Hajduk Split,Villarreal,0,2,0,Hajduk Split (Cro),Villarreal (Esp)
-UECL,2022-2023,2022-08-25,Hamrun,Partizan,3,3,0,Hamrun (Mlt),Partizan (Srb)
-UECL,2022-2023,2022-08-25,SK Rapid,Vaduz,0,1,0,SK Rapid (Aut),Vaduz (Lie)
-UECL,2022-2023,2022-08-25,Twente,Fiorentina,0,0,0,Twente (Ned),Fiorentina (Ita)
-UECL,2022-2023,2022-08-25,Viborg,West Ham,0,3,0,Viborg (Den),West Ham (Eng)
-UECL,2022-2023,2022-08-25,Videoton,FC Koln,0,3,0,Videoton (Hun),FC Koln (Ger)
-UECL,2022-2023,2022-08-25,Viking,FCSB,1,3,0,Viking (Nor),FCSB (Rou)
-UECL,2022-2023,2022-08-25,Wolfsberger AC,Molde,0,4,0,Wolfsberger AC (Aut),Molde (Nor)
 UECL,2022-2023,2022-09-08,Anderlecht,Silkeborg,1,0,0,Anderlecht,Silkeborg
 UECL,2022-2023,2022-09-08,Austria Vienna,H. Beer Sheva,0,0,0,Austria Vienna,H. Beer Sheva
 UECL,2022-2023,2022-09-08,Basel,Pyunik Yerevan,3,1,0,Basel,Pyunik Yerevan
@@ -2668,13 +2653,6 @@ UECL,2026-2027,2026-12-10,Riga FC,Atalanta,1,6,0,Riga FC,Atalanta
 UECL,2026-2027,2026-12-10,St Truiden,Ajax,2,0,0,St. Truiden,Ajax
 UECL,2026-2027,2026-12-10,Thun,Gent,2,3,0,Thun,Gent
 UECL,2026-2027,2026-12-10,Trabzonspor,Jablonec,2,0,0,Trabzonspor,Jablonec
-UEL,2022-2023,2022-08-25,AEK Larnaca,Dnipro-1,3,0,0,AEK Larnaca (Cyp),Dnipro-1 (Ukr)
-UEL,2022-2023,2022-08-25,Fenerbahce,Austria Vienna,4,1,0,Fenerbahce (Tur),Austria Vienna (Aut)
-UEL,2022-2023,2022-08-25,Hearts,Zurich,0,1,0,Hearts (Sco),Zurich (Sui)
-UEL,2022-2023,2022-08-25,Omonia,Gent,2,0,0,Omonia (Cyp),Gent (Bel)
-UEL,2022-2023,2022-08-25,Shamrock Rovers,Ferencvaros,1,0,0,Shamrock Rovers (Irl),Ferencvaros (Hun)
-UEL,2022-2023,2022-08-25,Silkeborg,HJK,1,1,0,Silkeborg (Den),HJK (Fin)
-UEL,2022-2023,2022-08-25,Sivasspor,Malmo FF,0,2,0,Sivasspor (Tur),Malmo FF (Swe)
 UEL,2022-2023,2022-09-08,AEK Larnaca,Rennes,1,2,0,AEK Larnaca,Rennes
 UEL,2022-2023,2022-09-08,Crvena zvezda,Monaco,0,1,0,Crvena zvezda,Monaco
 UEL,2022-2023,2022-09-08,Fenerbahce,Dyn. Kyiv,2,1,0,Fenerbahce,Dyn. Kyiv

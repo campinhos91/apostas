@@ -1,5 +1,83 @@
 [
  {
+  "dia": "2026-12-15",
+  "rotulo": "Terça-feira · 15 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,07",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Barcelona vence o Zaragoza",
+      "m": "Resultado final",
+      "o": "1,07",
+      "comp": "Taça de Rei de Espanha"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,55",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Barcelona vence o Zaragoza",
+      "m": "Resultado final",
+      "o": "1,07",
+      "comp": "Taça de Rei de Espanha"
+     },
+     {
+      "h": "20:00",
+      "j": "Sevilha vence o Cartagena",
+      "m": "Resultado final",
+      "o": "1,45",
+      "comp": "Taça de Rei de Espanha"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,17",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:00",
+      "d": "QUA",
+      "j": "Castellón vence o Albacete",
+      "m": "Resultado final",
+      "o": "1,45",
+      "comp": "Superliga (Espanha)"
+     },
+     {
+      "h": "20:00",
+      "d": "QUI",
+      "j": "Braga vence o Egnatia",
+      "m": "Resultado final",
+      "o": "1,16",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "19:30",
+      "d": "SEX",
+      "j": "Bayern Munique vence o Werder Bremen",
+      "m": "Resultado final",
+      "o": "1,29",
+      "comp": "Bundesliga"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-14",
   "rotulo": "Segunda-feira · 14 de dezembro de 2026",
   "boletins": [
@@ -88,8 +166,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,61",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "20:00",

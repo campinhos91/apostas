@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-14T19:54:53+00:00",
- "dia": "2026-12-14",
- "rotulo": "Segunda-feira · 14 de dezembro de 2026",
+ "atualizado": "2026-12-14T23:38:42+00:00",
+ "dia": "2026-12-15",
+ "rotulo": "Terça-feira · 15 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Dortmund–Augsburgo (4-2)"
+   "d": "Todas as pernas certas: Benfica vence o Braga (3-2)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Villarreal–Rayo Vallecano (2-0); Manchester City–Chelsea (3-3); Gil Vicente–Sporting (0-4)"
+   "e": "perdido",
+   "d": "Falhou: Juventus vence o Monza (1-2) · 1 certa"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Dortmund vence o Augsburgo (4-2); Betis–Racing Santander (1-1); Sporting vence o Gil Vicente (0-4)"
+   "e": "perdido",
+   "d": "Falhou: Juventus vence o Monza (1-2) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "perdido",
-   "d": "1 de 3 pernas certas até agora"
+   "e": "nao verificado",
+   "d": "Ainda sem resultados dos jogos"
   }
  ],
  "hoje": [
@@ -39,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "20:15",
-     "j": "Benfica vence o Braga",
+     "h": "20:00",
+     "j": "Barcelona vence o Zaragoza",
      "m": "Resultado final",
-     "o": "1,45",
-     "comp": "Liga Portugal Betclic"
+     "o": "1,07",
+     "comp": "Taça de Rei de Espanha"
     }
    ],
-   "total": "1,45",
+   "total": "1,07",
    "rodape": "Uma seleção"
   },
   {
@@ -55,52 +55,22 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "17:30",
-     "j": "Atalanta vence o Génova",
+     "h": "20:00",
+     "j": "Barcelona vence o Zaragoza",
      "m": "Resultado final",
-     "o": "1,76",
-     "comp": "Superliga (Itália)"
+     "o": "1,07",
+     "comp": "Taça de Rei de Espanha"
     },
     {
-     "h": "19:45",
-     "j": "Juventus vence o Monza",
-     "m": "Resultado final",
-     "o": "1,34",
-     "comp": "Superliga (Itália)"
-    }
-   ],
-   "total": "2,36",
-   "rodape": "2 seleções"
-  },
-  {
-   "c": "t3",
-   "t": "Múltipla arriscada",
-   "risco": "alto",
-   "legs": [
-    {
-     "h": "17:30",
-     "j": "Atalanta vence o Génova",
-     "m": "Resultado final",
-     "o": "1,76",
-     "comp": "Superliga (Itália)"
-    },
-    {
-     "h": "19:45",
-     "j": "Juventus vence o Monza",
-     "m": "Resultado final",
-     "o": "1,34",
-     "comp": "Superliga (Itália)"
-    },
-    {
-     "h": "20:15",
-     "j": "Benfica vence o Braga",
+     "h": "20:00",
+     "j": "Sevilha vence o Cartagena",
      "m": "Resultado final",
      "o": "1,45",
-     "comp": "Liga Portugal Betclic"
+     "comp": "Taça de Rei de Espanha"
     }
    ],
-   "total": "3,42",
-   "rodape": "3 seleções · falhar uma perde tudo"
+   "total": "1,55",
+   "rodape": "2 seleções"
   }
  ],
  "proximos": [
@@ -110,74 +80,189 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "20:00",
+     "h": "18:00",
      "d": "QUA",
-     "j": "Liverpool–Bournemouth",
+     "j": "Castellón vence o Albacete",
      "m": "Resultado final",
-     "o": "1,76",
-     "comp": "Taça da EFL"
+     "o": "1,45",
+     "comp": "Superliga (Espanha)"
     },
     {
      "h": "20:00",
      "d": "QUI",
-     "j": "Braga–Egnatia",
+     "j": "Braga vence o Egnatia",
      "m": "Resultado final",
-     "o": "1,14",
+     "o": "1,16",
      "comp": "Liga Conferência"
     },
     {
      "h": "19:30",
      "d": "SEX",
-     "j": "Bayern Munique–Werder Bremen",
+     "j": "Bayern Munique vence o Werder Bremen",
      "m": "Resultado final",
-     "o": "1,30",
+     "o": "1,29",
      "comp": "Bundesliga"
     }
    ],
-   "total": "2,61",
+   "total": "2,17",
    "rodape": "3 seleções · quarta, quinta e sexta"
   }
  ],
- "amanha": [],
+ "amanha": [
+  {
+   "h": "18:00",
+   "d": "QUA",
+   "j": "Castellón vence o Albacete",
+   "m": "Resultado final",
+   "o": "1,45",
+   "comp": "Superliga (Espanha)",
+   "n": "Castellón só perdeu 7 de 41 jogos em casa em 2 épocas (forma VVEVVV); modelo dá 61% ao Castellón, perto dos 69% da odd"
+  },
+  {
+   "h": "17:00",
+   "d": "QUA",
+   "j": "AEK Atenas vence o Atromitos",
+   "m": "Resultado final",
+   "o": "1,42",
+   "comp": "Superliga (Grécia)",
+   "n": "AEK fora tem 14V 10E 6D em 2 épocas (forma VDVVVV); modelo dá só 57% ao AEK, abaixo do que a odd implica (70%): favoritismo não é tão claro como parece"
+  },
+  {
+   "h": "18:00",
+   "d": "QUA",
+   "j": "Girona–Alavés",
+   "m": "Dupla hipótese: Girona ou empate",
+   "o": "1,45",
+   "comp": "La Liga",
+   "n": "sem favorito claro no resultado final (modelo: 42% Girona, 30% Alavés, 28% empate); confronto direto é favorável a Girona (3V-2E-1D em 6 jogos), por isso só a dupla hipótese é segura"
+  },
+  {
+   "h": "20:00",
+   "d": "QUA",
+   "j": "Deportivo vence o Mirandes",
+   "m": "Resultado final",
+   "o": "1,86",
+   "comp": "Superliga (Espanha)",
+   "n": "jogo equilibrado (modelo: 34% Mirandes, 29% empate, 37% Deportivo); confronto direto recente favorece o Deportivo (3 vitórias nos últimos 4 jogos)"
+  }
+ ],
  "fora": [
   [
-   "Hull–Tottenham (1,76)",
-   "modelo dá só 24% ao Tottenham, bem abaixo do que a odd implica (57%): seleção duvidosa"
+   "Manchester City–Bradford City (1,08)",
+   "Bradford City sem dados históricos (divisão não coberta pelos dados), mesma razão que levou à exclusão ontem; sem outro jogo de hoje com dados para fechar a múltipla arriscada"
   ],
   [
-   "Crystal Palace–Sunderland (1,96)",
-   "forma do Palace em casa muito fraca (1 vitória em 6 jogos); modelo (42%) fica aquém da odd (51%)"
+   "CE Europa–Málaga (2,93/3,32/2,00)",
+   "CE Europa é equipa amadora sem dados históricos (divisão não coberta); Málaga só é favorito moderado, sem vantagem clara"
   ],
   [
-   "Lecce–Inter (1,24)",
-   "modelo dá 69% ao Inter, a odd implica 81%: diferença grande para confiar"
+   "Zamora CF–Betis (6,40/4,50/1,31)",
+   "Zamora CF sem dados históricos (divisão não coberta pelos dados); apesar do favoritismo do Betis, não há como confirmar a forma do adversário"
   ],
   [
-   "Espanhol–Celta Vigo (2,43/3,07/2,75)",
-   "sem favorito claro no modelo (38%/29%/33%), nenhum mercado com vantagem segura"
+   "Antequera–Villarreal (5,90/4,40/1,35)",
+   "Antequera CF sem dados históricos (divisão não coberta pelos dados), mesmo caso do Zamora–Betis"
   ],
   [
-   "Manchester City–Bradford City (1,09)",
-   "Bradford City sem dados históricos (divisão não coberta pelos dados)"
+   "Al Ahli Jeddah–Al Ettifaq (1,31/5,25/6,75)",
+   "Arábia Saudita sem dados nos modelos (liga não coberta); pesquisa não encontrou forma ou notícias fiáveis e atuais"
   ],
   [
-   "Fleetwood–Everton (1,22)",
-   "Fleetwood sem dados históricos (divisão não coberta pelos dados)"
+   "USM Alger–ASO Chlef (1,34/3,60/7,25)",
+   "Argélia sem dados nos modelos; pesquisa só encontrou classificações antigas ou contraditórias"
   ],
   [
-   "Otelul–Petrolul Ploiești (1,92)",
-   "Liga romena fora das competições com modelo próprio nos dados"
+   "Doncaster–Oxford Utd, Peterborough–Notts County (League One)",
+   "divisão não coberta pelos dados e sem favorito claro nas odds (1X2 muito equilibrado)"
   ],
   [
-   "Frosinone–Lazio (2,05)",
-   "favoritismo moderado da Lazio fora, sem vantagem clara (Frosinone só 8 jogos em casa nos dados)"
+   "Dunfermline–Greenock Morton (Escócia Championship)",
+   "divisão não coberta pelos dados; sem informação adicional fiável sobre a forma recente"
   ],
   [
    "Cobertura da Betclic",
-   "odds 1X2 lidas em betclic.pt (liga das nações, taça de Portugal, Brasil Série A, Argentina Primera e Áustria/Sérvia sem jogos listados ou 403); mercados extra (dupla hipótese/golos/ambas marcam) lidos em betclic.com, que deu 403 para Juventus–Monza e Hull–Tottenham na primeira tentativa (Juventus–Monza repetido com sucesso); Liga dos Campeões e Liga Europa só mostraram mercados de vencedor da competição, sem jogos nesta semana"
+   "odds 1X2 lidas em betclic.pt, sem 403, para Liga Portugal, Taça de Portugal, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões/Europa/Conferência, Liga das Nações, Escócia, Roménia, Sérvia, Grécia, Arábia Saudita, Argélia, Angola, Países Baixos (Taça/Eerste), Irlanda do Norte, League One, EFL Cup, FA Cup, Dinamarca, Bulgária, Chile, Noruega, Costa Rica, Brasil, Peru, Rep. Checa, Guatemala, Honduras, Liga MX, MLS; mercados extra (dupla hipótese/golos/ambas marcam) deram 403 em 2 páginas de jogo do Taça de Rei de Espanha (Zamora–Betis, Antequera–Villarreal), por isso essas pernas só têm Resultado final disponível; Liga dos Campeões, Liga Europa e FA Cup só mostraram mercados de vencedor da competição, sem jogos desta semana; Angola Girabola não está na lista de competições autorizadas e teve equipa da casa/fora trocada entre a Betclic e o Flashscore, por isso ficou de fora"
   ]
  ],
  "historico": [
+  {
+   "dia": "2026-12-15",
+   "rotulo": "Terça-feira · 15 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,07",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "20:00",
+       "j": "Barcelona vence o Zaragoza",
+       "m": "Resultado final",
+       "o": "1,07",
+       "comp": "Taça de Rei de Espanha"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "1,55",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "20:00",
+       "j": "Barcelona vence o Zaragoza",
+       "m": "Resultado final",
+       "o": "1,07",
+       "comp": "Taça de Rei de Espanha"
+      },
+      {
+       "h": "20:00",
+       "j": "Sevilha vence o Cartagena",
+       "m": "Resultado final",
+       "o": "1,45",
+       "comp": "Taça de Rei de Espanha"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "2,17",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "18:00",
+       "d": "QUA",
+       "j": "Castellón vence o Albacete",
+       "m": "Resultado final",
+       "o": "1,45",
+       "comp": "Superliga (Espanha)"
+      },
+      {
+       "h": "20:00",
+       "d": "QUI",
+       "j": "Braga vence o Egnatia",
+       "m": "Resultado final",
+       "o": "1,16",
+       "comp": "Liga Conferência"
+      },
+      {
+       "h": "19:30",
+       "d": "SEX",
+       "j": "Bayern Munique vence o Werder Bremen",
+       "m": "Resultado final",
+       "o": "1,29",
+       "comp": "Bundesliga"
+      }
+     ]
+    }
+   ]
+  },
   {
    "dia": "2026-12-14",
    "rotulo": "Segunda-feira · 14 de dezembro de 2026",
@@ -186,15 +271,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,45",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Benfica vence o Braga (3-2)",
      "legs": [
       {
        "h": "20:15",
        "j": "Benfica vence o Braga",
        "m": "Resultado final",
        "o": "1,45",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       }
      ]
     },
@@ -202,8 +289,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,36",
-     "e": "pendente",
-     "d": "1 de 2 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Juventus vence o Monza (1-2) · 1 certa",
      "legs": [
       {
        "h": "17:30",
@@ -219,7 +306,9 @@
        "j": "Juventus vence o Monza",
        "m": "Resultado final",
        "o": "1,34",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "1-2"
       }
      ]
     },
@@ -227,8 +316,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,42",
-     "e": "pendente",
-     "d": "1 de 3 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Juventus vence o Monza (1-2) · 2 certas",
      "legs": [
       {
        "h": "17:30",
@@ -244,14 +333,18 @@
        "j": "Juventus vence o Monza",
        "m": "Resultado final",
        "o": "1,34",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "1-2"
       },
       {
        "h": "20:15",
        "j": "Benfica vence o Braga",
        "m": "Resultado final",
        "o": "1,45",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-2"
       }
      ]
     },
@@ -259,8 +352,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,61",
-     "e": "pendente",
-     "d": "",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "20:00",
@@ -416,7 +509,9 @@
        "j": "Juventus vence o Monza",
        "m": "Resultado final",
        "o": "1,36",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "1-2"
       },
       {
        "h": "20:00",
@@ -11476,46 +11571,46 @@
   }
  ],
  "estatisticas": {
-  "decididos": 310,
-  "ganhos": 162,
-  "pernas": 571,
-  "pernas_ok": 410,
-  "dias": 82,
+  "decididos": 313,
+  "ganhos": 163,
+  "pernas": 573,
+  "pernas_ok": 411,
+  "dias": 83,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 65,
-    "dec": 78,
-    "pct": 83,
+    "ok": 66,
+    "dec": 79,
+    "pct": 84,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
     "ok": 41,
-    "dec": 77,
+    "dec": 78,
     "pct": 53,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
     "ok": 31,
-    "dec": 76,
-    "pct": 41,
+    "dec": 77,
+    "pct": 40,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 25,
     "dec": 79,
     "pct": 32,
     "nome": "Múltipla dos próximos dias",
-    "pend": 2
+    "pend": 3
    }
   ],
   "mercados": [
    {
-    "ok": 196,
-    "dec": 307,
+    "ok": 197,
+    "dec": 309,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -12446,8 +12541,8 @@
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 103,
-    "dec": 137,
+    "ok": 104,
+    "dec": 139,
     "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },
@@ -12463,8 +12558,15 @@
     "ok": 0,
     "dec": 0,
     "pct": null,
+    "nome": "Terça-feira, 15 de dezembro",
+    "pend": 3
+   },
+   {
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
     "nome": "Segunda-feira, 14 de dezembro",
-    "pend": 4
+    "pend": 1
    },
    {
     "ok": 3,
