@@ -1,7 +1,8 @@
 [
  {
-  "dia": "2026-12-15",
-  "rotulo": "Terça-feira · 15 de dezembro de 2026",
+  "dia": "2026-12-16",
+  "rotulo": "Quarta-feira · 16 de dezembro de 2026",
+  "casa": "Betclic",
   "boletins": [
    {
     "t": "Aposta simples segura",
@@ -11,11 +12,136 @@
     "d": "",
     "legs": [
      {
+      "h": "20:45",
+      "j": "Sporting CP vence o Atlético CP",
+      "m": "Resultado final",
+      "o": "1,07",
+      "comp": "Taça de Portugal"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,77",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:45",
+      "j": "Sporting CP vence o Atlético CP",
+      "m": "Resultado final",
+      "o": "1,07",
+      "comp": "Taça de Portugal"
+     },
+     {
+      "h": "18:00",
+      "j": "Castellón vence o Albacete",
+      "m": "Resultado final",
+      "o": "1,49",
+      "comp": "Superliga (Espanha)"
+     },
+     {
+      "h": "20:00",
+      "j": "Atlético Madrid vence o Arosa",
+      "m": "Resultado final",
+      "o": "1,11",
+      "comp": "Taça de Rei de Espanha"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,47",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:00",
+      "j": "Castellón vence o Albacete",
+      "m": "Resultado final",
+      "o": "1,49",
+      "comp": "Superliga (Espanha)"
+     },
+     {
+      "h": "18:00",
+      "j": "Girona–Alavés",
+      "m": "Dupla hipótese: Girona ou empate",
+      "o": "1,48",
+      "comp": "La Liga"
+     },
+     {
+      "h": "17:00",
+      "j": "Atromitos–AEK Atenas",
+      "m": "Dupla hipótese: AEK Atenas ou empate",
+      "o": "1,12",
+      "comp": "Superliga (Grécia)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,04",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "d": "QUI",
+      "j": "Braga vence o Egnatia",
+      "m": "Resultado final",
+      "o": "1,20",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "19:30",
+      "d": "SEX",
+      "j": "Bayern Munique vence o Werder Bremen",
+      "m": "Resultado final",
+      "o": "1,28",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "20:00",
+      "d": "SÁB",
+      "j": "Barcelona vence o Real Sociedad",
+      "m": "Resultado final",
+      "o": "1,10",
+      "comp": "La Liga"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Manchester City vence o Hull",
+      "m": "Resultado final",
+      "o": "1,21",
+      "comp": "Premier League"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dia": "2026-12-15",
+  "rotulo": "Terça-feira · 15 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,07",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Barcelona vence o Zaragoza (3-0)",
+    "legs": [
+     {
       "h": "20:00",
       "j": "Barcelona vence o Zaragoza",
       "m": "Resultado final",
       "o": "1,07",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "ok",
+      "x": "3-0"
      }
     ]
    },
@@ -23,22 +149,26 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,55",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Sevilha vence o Cartagena (1-1) · 1 certa",
     "legs": [
      {
       "h": "20:00",
       "j": "Barcelona vence o Zaragoza",
       "m": "Resultado final",
       "o": "1,07",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "20:00",
       "j": "Sevilha vence o Cartagena",
       "m": "Resultado final",
       "o": "1,45",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "no",
+      "x": "1-1"
      }
     ]
    },
@@ -46,8 +176,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,17",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "18:00",

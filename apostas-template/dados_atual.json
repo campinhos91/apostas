@@ -1,22 +1,18 @@
 {
- "data": "Terça-feira · 15 de dezembro de 2026",
+ "data": "Quarta-feira · 16 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
+ "casa": {"nome": "Betclic", "url": "https://www.betclic.pt/futebol-s1"},
  "ontem": [
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Benfica vence o Braga (3-2)"
+   "d": "Todas as pernas certas: Barcelona vence o Zaragoza (3-0)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: Juventus vence o Monza (1-2) · 1 certa"
-  },
-  {
-   "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Juventus vence o Monza (1-2) · 2 certas"
+   "d": "Falhou: Sevilha vence o Cartagena (1-1) · 1 certa"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -30,13 +26,7 @@
    "t": "Aposta simples segura",
    "risco": "baixo",
    "legs": [
-    {
-     "h": "20:00",
-     "j": "Barcelona vence o Zaragoza",
-     "m": "Resultado final",
-     "o": "1,07",
-     "comp": "Taça de Rei de Espanha"
-    }
+    {"h": "20:45", "j": "Sporting CP vence o Atlético CP", "m": "Resultado final", "o": "1,07", "comp": "Taça de Portugal"}
    ]
   },
   {
@@ -44,131 +34,51 @@
    "t": "Múltipla segura",
    "risco": "baixo",
    "legs": [
-    {
-     "h": "20:00",
-     "j": "Barcelona vence o Zaragoza",
-     "m": "Resultado final",
-     "o": "1,07",
-     "comp": "Taça de Rei de Espanha"
-    },
-    {
-     "h": "20:00",
-     "j": "Sevilha vence o Cartagena",
-     "m": "Resultado final",
-     "o": "1,45",
-     "comp": "Taça de Rei de Espanha"
-    }
+    {"h": "20:45", "j": "Sporting CP vence o Atlético CP", "m": "Resultado final", "o": "1,07", "comp": "Taça de Portugal"},
+    {"h": "18:00", "j": "Castellón vence o Albacete", "m": "Resultado final", "o": "1,49", "comp": "Superliga (Espanha)"},
+    {"h": "20:00", "j": "Atlético Madrid vence o Arosa", "m": "Resultado final", "o": "1,11", "comp": "Taça de Rei de Espanha"}
+   ]
+  },
+  {
+   "c": "t3",
+   "t": "Múltipla arriscada",
+   "risco": "alto",
+   "extra": "falhar uma perde tudo",
+   "legs": [
+    {"h": "18:00", "j": "Castellón vence o Albacete", "m": "Resultado final", "o": "1,49", "comp": "Superliga (Espanha)"},
+    {"h": "18:00", "j": "Girona–Alavés", "m": "Dupla hipótese: Girona ou empate", "o": "1,48", "comp": "La Liga"},
+    {"h": "17:00", "j": "Atromitos–AEK Atenas", "m": "Dupla hipótese: AEK Atenas ou empate", "o": "1,12", "comp": "Superliga (Grécia)"}
    ]
   }
  ],
- "sem_boletins_motivo": "Dia muito fraco em jogos (quase todas as ligas principais em pausa); só havia 2 jogos de hoje com dados históricos fiáveis (Taça de Rei: Zaragoza-Barcelona, Cartagena-Sevilha), por isso não foi feita a múltipla arriscada (t3): o único 3º candidato de hoje, Manchester City-Bradford City, não tem dados históricos (divisão não coberta).",
  "proximos": [
   {
    "c": "t4",
    "t": "Múltipla dos próximos dias",
    "risco": "médio",
    "legs": [
-    {
-     "h": "18:00",
-     "d": "QUA",
-     "j": "Castellón vence o Albacete",
-     "m": "Resultado final",
-     "o": "1,45",
-     "comp": "Superliga (Espanha)"
-    },
-    {
-     "h": "20:00",
-     "d": "QUI",
-     "j": "Braga vence o Egnatia",
-     "m": "Resultado final",
-     "o": "1,16",
-     "comp": "Liga Conferência"
-    },
-    {
-     "h": "19:30",
-     "d": "SEX",
-     "j": "Bayern Munique vence o Werder Bremen",
-     "m": "Resultado final",
-     "o": "1,29",
-     "comp": "Bundesliga"
-    }
+    {"h": "20:00", "d": "QUI", "j": "Braga vence o Egnatia", "m": "Resultado final", "o": "1,20", "comp": "Liga Conferência"},
+    {"h": "19:30", "d": "SEX", "j": "Bayern Munique vence o Werder Bremen", "m": "Resultado final", "o": "1,28", "comp": "Bundesliga"},
+    {"h": "20:00", "d": "SÁB", "j": "Barcelona vence o Real Sociedad", "m": "Resultado final", "o": "1,10", "comp": "La Liga"},
+    {"h": "15:00", "d": "SÁB", "j": "Manchester City vence o Hull", "m": "Resultado final", "o": "1,21", "comp": "Premier League"}
    ]
   }
  ],
  "amanha": [
-  {
-   "h": "18:00",
-   "d": "QUA",
-   "j": "Castellón vence o Albacete",
-   "m": "Resultado final",
-   "o": "1,45",
-   "comp": "Superliga (Espanha)",
-   "n": "Castellón só perdeu 7 de 41 jogos em casa em 2 épocas (forma VVEVVV); modelo dá 61% ao Castellón, perto dos 69% da odd"
-  },
-  {
-   "h": "17:00",
-   "d": "QUA",
-   "j": "AEK Atenas vence o Atromitos",
-   "m": "Resultado final",
-   "o": "1,42",
-   "comp": "Superliga (Grécia)",
-   "n": "AEK fora tem 14V 10E 6D em 2 épocas (forma VDVVVV); modelo dá só 57% ao AEK, abaixo do que a odd implica (70%): favoritismo não é tão claro como parece"
-  },
-  {
-   "h": "18:00",
-   "d": "QUA",
-   "j": "Girona–Alavés",
-   "m": "Dupla hipótese: Girona ou empate",
-   "o": "1,45",
-   "comp": "La Liga",
-   "n": "sem favorito claro no resultado final (modelo: 42% Girona, 30% Alavés, 28% empate); confronto direto é favorável a Girona (3V-2E-1D em 6 jogos), por isso só a dupla hipótese é segura"
-  },
-  {
-   "h": "20:00",
-   "d": "QUA",
-   "j": "Deportivo vence o Mirandes",
-   "m": "Resultado final",
-   "o": "1,86",
-   "comp": "Superliga (Espanha)",
-   "n": "jogo equilibrado (modelo: 34% Mirandes, 29% empate, 37% Deportivo); confronto direto recente favorece o Deportivo (3 vitórias nos últimos 4 jogos)"
-  }
+  {"h": "20:00", "d": "QUI", "j": "Braga vence o Egnatia", "m": "Resultado final", "o": "1,20", "comp": "Liga Conferência", "n": "Braga tem 31V-10E-7D em casa em 2 épocas (forma VVEVDD); Egnatia só tem 7 jogos fora nos dados (1V-3E-3D); modelo dá 72% ao Braga, perto dos 83% da odd"},
+  {"h": "20:45", "d": "QUI", "j": "Benfica vence o Tondela", "m": "Resultado final", "o": "1,12", "comp": "Taça de Portugal", "n": "Benfica só perdeu 1 de 34 jogos em casa em 2 épocas (24V-9E-1D); Tondela fraco fora (4V-3E-10D); modelo dá 80% ao Benfica"},
+  {"h": "20:00", "d": "QUI", "j": "Freiburg vence o Zalgiris", "m": "Resultado final", "o": "1,20", "comp": "Liga Conferência", "n": "Freiburg tem 28V-9E-9D em casa em 2 épocas; Zalgiris só tem 4 jogos europeus recentes nos dados (AVISO: poucos jogos, estimativa menos fiável), mas mesmo assim o modelo dá 95% ao Freiburg"},
+  {"h": "20:00", "d": "QUI", "j": "Midtjylland vence o Hajduk Split", "m": "Resultado final", "o": "1,54", "comp": "Liga Conferência", "n": "Midtjylland tem 29V-10E-7D em casa em 2 épocas; Hajduk Split só tem 5 jogos fora nos dados; modelo dá 67% ao Midtjylland, muito próximo dos 65% da odd"},
+  {"h": "20:00", "d": "QUI", "j": "Brighton vence o Panathinaikos", "m": "Resultado final", "o": "1,82", "comp": "Liga Conferência", "n": "Brighton fora tem 14V-12E-15D em 2 épocas; modelo dá 59% ao Brighton, acima dos 55% implícitos pela odd"}
  ],
  "fora": [
-  [
-   "Manchester City–Bradford City (1,08)",
-   "Bradford City sem dados históricos (divisão não coberta pelos dados), mesma razão que levou à exclusão ontem; sem outro jogo de hoje com dados para fechar a múltipla arriscada"
-  ],
-  [
-   "CE Europa–Málaga (2,93/3,32/2,00)",
-   "CE Europa é equipa amadora sem dados históricos (divisão não coberta); Málaga só é favorito moderado, sem vantagem clara"
-  ],
-  [
-   "Zamora CF–Betis (6,40/4,50/1,31)",
-   "Zamora CF sem dados históricos (divisão não coberta pelos dados); apesar do favoritismo do Betis, não há como confirmar a forma do adversário"
-  ],
-  [
-   "Antequera–Villarreal (5,90/4,40/1,35)",
-   "Antequera CF sem dados históricos (divisão não coberta pelos dados), mesmo caso do Zamora–Betis"
-  ],
-  [
-   "Al Ahli Jeddah–Al Ettifaq (1,31/5,25/6,75)",
-   "Arábia Saudita sem dados nos modelos (liga não coberta); pesquisa não encontrou forma ou notícias fiáveis e atuais"
-  ],
-  [
-   "USM Alger–ASO Chlef (1,34/3,60/7,25)",
-   "Argélia sem dados nos modelos; pesquisa só encontrou classificações antigas ou contraditórias"
-  ],
-  [
-   "Doncaster–Oxford Utd, Peterborough–Notts County (League One)",
-   "divisão não coberta pelos dados e sem favorito claro nas odds (1X2 muito equilibrado)"
-  ],
-  [
-   "Dunfermline–Greenock Morton (Escócia Championship)",
-   "divisão não coberta pelos dados; sem informação adicional fiável sobre a forma recente"
-  ],
-  [
-   "Cobertura da Betclic",
-   "odds 1X2 lidas em betclic.pt, sem 403, para Liga Portugal, Taça de Portugal, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões/Europa/Conferência, Liga das Nações, Escócia, Roménia, Sérvia, Grécia, Arábia Saudita, Argélia, Angola, Países Baixos (Taça/Eerste), Irlanda do Norte, League One, EFL Cup, FA Cup, Dinamarca, Bulgária, Chile, Noruega, Costa Rica, Brasil, Peru, Rep. Checa, Guatemala, Honduras, Liga MX, MLS; mercados extra (dupla hipótese/golos/ambas marcam) deram 403 em 2 páginas de jogo do Taça de Rei de Espanha (Zamora–Betis, Antequera–Villarreal), por isso essas pernas só têm Resultado final disponível; Liga dos Campeões, Liga Europa e FA Cup só mostraram mercados de vencedor da competição, sem jogos desta semana; Angola Girabola não está na lista de competições autorizadas e teve equipa da casa/fora trocada entre a Betclic e o Flashscore, por isso ficou de fora"
-  ]
+  ["Maritimo–Lusitania FC (1,93/3,48/3,65)", "Lusitania sem dados históricos (divisão não coberta); Maritimo não é favorito claro o suficiente (odd implica só 52%)"],
+  ["Vianense–Mafra (2,58/3,18/2,63)", "nenhuma das equipas tem dados históricos (Liga 3) e as odds não dão favorito claro"],
+  ["Reus FCR–Real Sociedad (9,00/6,00/1,25)", "Reus é equipa regional sem dados históricos; sem confirmação da forma do adversário apesar do favoritismo da Real Sociedad"],
+  ["Sant Andreu–Valencia (3,83/3,50/1,87)", "Sant Andreu sem dados históricos (divisão regional); Valencia só é favorito moderado"],
+  ["Rayo Majadahonda–Osasuna (3,93/3,65/1,81)", "Rayo Majadahonda sem dados históricos (divisão regional); Osasuna só é favorito moderado"],
+  ["Mirandes–Deportivo (3,50/3,50/1,96; dupla hipótese X2 1,23)", "jogo equilibrado no resultado final (modelo: 34% Mirandes, 29% empate, 37% Deportivo); mesmo a dupla hipótese fica de fora por o modelo dar 66%, bastante menos do que os 81% implícitos pela odd"],
+  ["Loznica–Metalac (2,12/3,20/2,82)", "Primeira Liga (Sérvia) sem dados históricos e sem favorito claro nas odds"],
+  ["Cobertura da Betclic", "betclic.pt deu 403 a partir da nuvem; odds 1X2 lidas em betclic.com sem 403 para Taça de Portugal, Taça de Rei de Espanha, Liga Portugal Betclic (sem jornada esta semana), Premier League, Championship, La Liga, Superliga (Espanha), Serie A, Bundesliga, Eredivisie, Liga dos Campeões (sem jogos esta semana, próxima jornada só a 19-20/01), Liga Europa (sem jogos esta semana, próxima jornada a 21/01), Liga Conferência, Escócia Premiership/Championship, Roménia, Sérvia, Grécia; Ligue 1 em pausa de inverno até 2/01; FA Cup só mostrou o mercado de vencedor da competição, sem jogos desta semana; mercados extra (dupla hipótese/golos/ambas marcam) só foram lidos página a página nos candidatos à múltipla arriscada e à previsão de amanhã; não foram consultadas as ligas da América do Sul, MLS/Liga MX, Arábia Saudita nem Angola nesta execução"]
  ]
 }
