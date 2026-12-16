@@ -1,5 +1,143 @@
 [
  {
+  "dia": "2026-12-17",
+  "rotulo": "Quinta-feira · 17 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,09",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:45",
+      "j": "Benfica vence o Tondela",
+      "m": "Resultado final",
+      "o": "1,09",
+      "comp": "Taça de Portugal"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,97",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Sporting Braga vence o Egnatia",
+      "m": "Resultado final",
+      "o": "1,19",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "20:00",
+      "j": "Midtjylland vence o Hajduk Split",
+      "m": "Resultado final",
+      "o": "1,52",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "20:45",
+      "j": "Benfica vence o Tondela",
+      "m": "Resultado final",
+      "o": "1,09",
+      "comp": "Taça de Portugal"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,56",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:00",
+      "j": "Sporting Braga vence o Egnatia",
+      "m": "Resultado final",
+      "o": "1,19",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "20:00",
+      "j": "Midtjylland–Hajduk Split",
+      "m": "Mais de 2,5 golos",
+      "o": "1,62",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "20:00",
+      "j": "Panathinaikos–Brighton",
+      "m": "Dupla hipótese: Brighton ou empate",
+      "o": "1,22",
+      "comp": "Liga Conferência"
+     },
+     {
+      "h": "20:45",
+      "j": "Benfica vence o Tondela",
+      "m": "Resultado final",
+      "o": "1,09",
+      "comp": "Taça de Portugal"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,08",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:30",
+      "d": "SEX",
+      "j": "Bayern Munique vence o Werder Bremen",
+      "m": "Resultado final",
+      "o": "1,29",
+      "comp": "Bundesliga"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Manchester City vence o Hull",
+      "m": "Resultado final",
+      "o": "1,21",
+      "comp": "Premier League"
+     },
+     {
+      "h": "20:00",
+      "d": "SÁB",
+      "j": "Barcelona vence o Real Sociedad",
+      "m": "Resultado final",
+      "o": "1,09",
+      "comp": "La Liga"
+     },
+     {
+      "h": "19:00",
+      "d": "DOM",
+      "j": "PSV Eindhoven vence o Zwolle",
+      "m": "Resultado final",
+      "o": "1,10",
+      "comp": "Eredivisie"
+     },
+     {
+      "h": "18:45",
+      "d": "SEG",
+      "j": "Benfica vence o Rio Ave",
+      "m": "Resultado final",
+      "o": "1,11",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-16",
   "rotulo": "Quarta-feira · 16 de dezembro de 2026",
   "casa": "Betclic",
@@ -8,15 +146,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,07",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sporting CP vence o Atlético CP (7-1)",
     "legs": [
      {
       "h": "20:45",
       "j": "Sporting CP vence o Atlético CP",
       "m": "Resultado final",
       "o": "1,07",
-      "comp": "Taça de Portugal"
+      "comp": "Taça de Portugal",
+      "r": "ok",
+      "x": "7-1"
      }
     ]
    },
@@ -24,29 +164,35 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,77",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sporting CP vence o Atlético CP (7-1); Castellón vence o Albacete (3-1); Atlético Madrid vence o Arosa (5-0)",
     "legs": [
      {
       "h": "20:45",
       "j": "Sporting CP vence o Atlético CP",
       "m": "Resultado final",
       "o": "1,07",
-      "comp": "Taça de Portugal"
+      "comp": "Taça de Portugal",
+      "r": "ok",
+      "x": "7-1"
      },
      {
       "h": "18:00",
       "j": "Castellón vence o Albacete",
       "m": "Resultado final",
       "o": "1,49",
-      "comp": "Superliga (Espanha)"
+      "comp": "Superliga (Espanha)",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "20:00",
       "j": "Atlético Madrid vence o Arosa",
       "m": "Resultado final",
       "o": "1,11",
-      "comp": "Taça de Rei de Espanha"
+      "comp": "Taça de Rei de Espanha",
+      "r": "ok",
+      "x": "5-0"
      }
     ]
    },
@@ -54,29 +200,35 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,47",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Girona–Alavés (0-3) · 2 certas",
     "legs": [
      {
       "h": "18:00",
       "j": "Castellón vence o Albacete",
       "m": "Resultado final",
       "o": "1,49",
-      "comp": "Superliga (Espanha)"
+      "comp": "Superliga (Espanha)",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "18:00",
       "j": "Girona–Alavés",
       "m": "Dupla hipótese: Girona ou empate",
       "o": "1,48",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "no",
+      "x": "0-3"
      },
      {
       "h": "17:00",
       "j": "Atromitos–AEK Atenas",
       "m": "Dupla hipótese: AEK Atenas ou empate",
       "o": "1,12",
-      "comp": "Superliga (Grécia)"
+      "comp": "Superliga (Grécia)",
+      "r": "ok",
+      "x": "0-3"
      }
     ]
    },
@@ -84,8 +236,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,04",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "20:00",
@@ -177,7 +329,7 @@
     "c": "t4",
     "total": "2,17",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "18:00",
@@ -185,7 +337,9 @@
       "j": "Castellón vence o Albacete",
       "m": "Resultado final",
       "o": "1,45",
-      "comp": "Superliga (Espanha)"
+      "comp": "Superliga (Espanha)",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "20:00",
