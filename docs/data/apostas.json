@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T23:22:02+00:00",
+ "atualizado": "2026-12-16T23:57:01+00:00",
  "dia": "2026-12-17",
  "rotulo": "Quinta-feira · 17 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Sporting CP vence o Atlético CP (7-1)"
+   "d": "Todas as pernas certas: Barcelona vence o Zaragoza (3-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Sporting CP vence o Atlético CP (7-1); Castellón vence o Albacete (3-1); Atlético Madrid vence o Arosa (5-0)"
-  },
-  {
-   "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Girona–Alavés (0-3) · 2 certas"
+   "d": "Falhou: Sevilha vence o Cartagena (1-1) · 1 certa"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 3 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -380,7 +375,7 @@
      "c": "t1",
      "total": "1,07",
      "e": "ganho",
-     "d": "Todas as pernas certas: Sporting CP vence o Atlético CP (7-1)",
+     "d": "Todas as pernas certas: Barcelona vence o Zaragoza (3-0)",
      "legs": [
       {
        "h": "20:45",
@@ -470,7 +465,7 @@
      "c": "t4",
      "total": "2,04",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "20:00",
@@ -684,7 +679,7 @@
      "c": "t4",
      "total": "2,61",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "20:00",
@@ -692,7 +687,9 @@
        "j": "Liverpool–Bournemouth",
        "m": "Resultado final",
        "o": "1,76",
-       "comp": "Taça da EFL"
+       "comp": "Taça da EFL",
+       "r": "ok",
+       "x": "4-2"
       },
       {
        "h": "20:00",
@@ -11904,8 +11901,8 @@
  "estatisticas": {
   "decididos": 318,
   "ganhos": 166,
-  "pernas": 580,
-  "pernas_ok": 416,
+  "pernas": 581,
+  "pernas_ok": 417,
   "dias": 85,
   "odd_media": "1,37",
   "tipos": [
@@ -11940,8 +11937,8 @@
   ],
   "mercados": [
    {
-    "ok": 201,
-    "dec": 314,
+    "ok": 202,
+    "dec": 315,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -12884,9 +12881,9 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 88,
-    "dec": 168,
-    "pct": 52,
+    "ok": 89,
+    "dec": 169,
+    "pct": 53,
     "nome": "Odd acima de 1,45"
    }
   ],

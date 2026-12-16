@@ -147,7 +147,7 @@
     "c": "t1",
     "total": "1,07",
     "e": "ganho",
-    "d": "Todas as pernas certas: Sporting CP vence o Atlético CP (7-1)",
+    "d": "Todas as pernas certas: Barcelona vence o Zaragoza (3-0)",
     "legs": [
      {
       "h": "20:45",
@@ -237,7 +237,7 @@
     "c": "t4",
     "total": "2,04",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "20:00",
@@ -451,7 +451,7 @@
     "c": "t4",
     "total": "2,61",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "20:00",
@@ -459,7 +459,9 @@
       "j": "Liverpool–Bournemouth",
       "m": "Resultado final",
       "o": "1,76",
-      "comp": "Taça da EFL"
+      "comp": "Taça da EFL",
+      "r": "ok",
+      "x": "4-2"
      },
      {
       "h": "20:00",
