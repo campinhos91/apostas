@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-16T23:57:01+00:00",
- "dia": "2026-12-17",
- "rotulo": "Quinta-feira · 17 de dezembro de 2026",
+ "atualizado": "2026-12-17T23:27:39+00:00",
+ "dia": "2026-12-18",
+ "rotulo": "Sexta-feira · 18 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,17 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Barcelona vence o Zaragoza (3-0)"
+   "d": "Todas as pernas certas: Benfica vence o Tondela (3-1)"
   },
   {
    "t": "Múltipla segura",
    "e": "perdido",
-   "d": "Falhou: Sevilha vence o Cartagena (1-1) · 1 certa"
+   "d": "Falhou: Midtjylland vence o Hajduk Split (0-0) · 2 certas"
+  },
+  {
+   "t": "Múltipla arriscada",
+   "e": "perdido",
+   "d": "Falhou: Midtjylland–Hajduk Split (0-0) · 3 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "1 de 3 pernas certas até agora"
+   "d": "Ainda sem resultados dos jogos"
   }
  ],
  "hoje": [
@@ -34,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "20:45",
-     "j": "Benfica vence o Tondela",
+     "h": "19:30",
+     "j": "Bayern Munique vence o Werder Bremen",
      "m": "Resultado final",
-     "o": "1,09",
-     "comp": "Taça de Portugal"
+     "o": "1,33",
+     "comp": "Bundesliga"
     }
    ],
-   "total": "1,09",
+   "total": "1,33",
    "rodape": "Uma seleção"
   },
   {
@@ -50,28 +55,28 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "20:00",
-     "j": "Sporting Braga vence o Egnatia",
-     "m": "Resultado final",
-     "o": "1,19",
-     "comp": "Liga Conferência"
+     "h": "19:00",
+     "j": "Telstar–Willem II",
+     "m": "Dupla hipótese: Telstar ou empate",
+     "o": "1,20",
+     "comp": "Eredivisie"
     },
     {
-     "h": "20:00",
-     "j": "Midtjylland vence o Hajduk Split",
+     "h": "19:30",
+     "j": "Bayern Munique vence o Werder Bremen",
      "m": "Resultado final",
-     "o": "1,52",
-     "comp": "Liga Conferência"
+     "o": "1,33",
+     "comp": "Bundesliga"
     },
     {
-     "h": "20:45",
-     "j": "Benfica vence o Tondela",
-     "m": "Resultado final",
-     "o": "1,09",
-     "comp": "Taça de Portugal"
+     "h": "19:45",
+     "j": "Lecce–Inter",
+     "m": "Dupla hipótese: Inter ou empate",
+     "o": "1,07",
+     "comp": "Superliga (Itália)"
     }
    ],
-   "total": "1,97",
+   "total": "1,71",
    "rodape": "3 seleções"
   },
   {
@@ -80,35 +85,35 @@
    "risco": "alto",
    "legs": [
     {
-     "h": "20:00",
-     "j": "Sporting Braga vence o Egnatia",
+     "h": "19:00",
+     "j": "Telstar–Willem II",
+     "m": "Mais de 1,5 golos",
+     "o": "1,17",
+     "comp": "Eredivisie"
+    },
+    {
+     "h": "19:30",
+     "j": "Bayern Munique vence o Werder Bremen",
      "m": "Resultado final",
-     "o": "1,19",
-     "comp": "Liga Conferência"
+     "o": "1,33",
+     "comp": "Bundesliga"
     },
     {
-     "h": "20:00",
-     "j": "Midtjylland–Hajduk Split",
-     "m": "Mais de 2,5 golos",
-     "o": "1,62",
-     "comp": "Liga Conferência"
-    },
-    {
-     "h": "20:00",
-     "j": "Panathinaikos–Brighton",
-     "m": "Dupla hipótese: Brighton ou empate",
-     "o": "1,22",
-     "comp": "Liga Conferência"
-    },
-    {
-     "h": "20:45",
-     "j": "Benfica vence o Tondela",
+     "h": "19:45",
+     "j": "Inter vence o Lecce",
      "m": "Resultado final",
-     "o": "1,09",
-     "comp": "Taça de Portugal"
+     "o": "1,28",
+     "comp": "Superliga (Itália)"
+    },
+    {
+     "h": "20:00",
+     "j": "West Bromwich Albion–Sheffield United",
+     "m": "Mais de 1,5 golos",
+     "o": "1,29",
+     "comp": "Championship"
     }
    ],
-   "total": "2,56",
+   "total": "2,57",
    "rodape": "4 seleções · falhar uma perde tudo"
   }
  ],
@@ -119,114 +124,216 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "19:30",
-     "d": "SEX",
-     "j": "Bayern Munique vence o Werder Bremen",
-     "m": "Resultado final",
-     "o": "1,29",
-     "comp": "Bundesliga"
-    },
-    {
-     "h": "15:00",
+     "h": "19:45",
      "d": "SÁB",
-     "j": "Manchester City vence o Hull",
+     "j": "Roma vence a Juventus",
      "m": "Resultado final",
-     "o": "1,21",
-     "comp": "Premier League"
-    },
-    {
-     "h": "20:00",
-     "d": "SÁB",
-     "j": "Barcelona vence o Real Sociedad",
-     "m": "Resultado final",
-     "o": "1,09",
-     "comp": "La Liga"
-    },
-    {
-     "h": "19:00",
-     "d": "DOM",
-     "j": "PSV Eindhoven vence o Zwolle",
-     "m": "Resultado final",
-     "o": "1,10",
-     "comp": "Eredivisie"
+     "o": "1,88",
+     "comp": "Superliga (Itália)"
     },
     {
      "h": "18:45",
      "d": "SEG",
      "j": "Benfica vence o Rio Ave",
      "m": "Resultado final",
-     "o": "1,11",
+     "o": "1,10",
+     "comp": "Liga Portugal Betclic"
+    },
+    {
+     "h": "20:45",
+     "d": "TER",
+     "j": "Sporting Lisboa vence o Estoril Praia",
+     "m": "Resultado final",
+     "o": "1,16",
      "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "2,08",
-   "rodape": "5 seleções · sexta, sábado, domingo e segunda"
+   "total": "2,40",
+   "rodape": "3 seleções · sábado, segunda e terça"
   }
  ],
  "amanha": [
   {
-   "h": "19:00",
-   "d": "SEX",
-   "j": "Telstar vence o Willem II",
+   "h": "15:00",
+   "d": "SÁB",
+   "j": "Manchester City vence o Hull",
    "m": "Resultado final",
-   "o": "1,71",
-   "comp": "Eredivisie",
-   "n": "Telstar tem só 6V-8E-11D em casa em 2 épocas, mas o Willem II é ainda mais fraco fora (0V-5E-12D, sem vitórias fora em 2 épocas); modelo dá 62% ao Telstar, perto dos 58% implícitos pela odd"
-  },
-  {
-   "h": "19:30",
-   "d": "SEX",
-   "j": "Bayern Munique vence o Werder Bremen",
-   "m": "Resultado final",
-   "o": "1,29",
-   "comp": "Bundesliga",
-   "n": "Bayern só perdeu 2 de 34 jogos em casa em 2 épocas (27V-5E-2D) e venceu 7 dos últimos 8 confrontos diretos; modelo dá 78% ao Bayern, praticamente igual aos 78% implícitos pela odd"
+   "o": "1,23",
+   "comp": "Premier League",
+   "n": "modelo dá só 52% ao City, bem abaixo dos 81% implícitos pela odd; Hull tem 3V-1E-3D fora em só 7 jogos (amostra pequena), seleção duvidosa apesar da odd curta"
   },
   {
    "h": "19:45",
-   "d": "SEX",
-   "j": "Inter Milão vence o Lecce",
+   "d": "SÁB",
+   "j": "Roma vence a Juventus",
    "m": "Resultado final",
-   "o": "1,27",
+   "o": "1,88",
    "comp": "Superliga (Itália)",
-   "n": "Inter nunca perdeu nos últimos 7 confrontos diretos com o Lecce e tem 23V-9E-7D fora em 2 épocas; modelo dá 69% ao Inter (abaixo dos 79% da odd), mas o histórico direto é claramente a favor do Inter"
+   "n": "Roma tem 28V-6E-3D em casa em 2 épocas (forma VVVVDD); modelo dá 48%, bem alinhado com os 53% implícitos pela odd"
+  },
+  {
+   "h": "20:00",
+   "d": "SÁB",
+   "j": "Barcelona vence o Real Sociedad",
+   "m": "Resultado final",
+   "o": "1,10",
+   "comp": "La Liga",
+   "n": "Barcelona tem 36V-1E-3D em casa em 2 épocas (forma VVVVVV) e ganhou 4 dos últimos 7 confrontos diretos; modelo dá 80%, abaixo dos 91% implícitos pela odd"
   }
  ],
  "fora": [
   [
-   "Pafos–Heart of Midlothian (2,23/3,68/2,77)",
-   "Heart of Midlothian sem dados históricos nesta execução; sem favorito claro nas odds"
+   "Queens Park FC–Raith (4,70/3,48/1,61)",
+   "clubes da 2ª divisão escocesa fora da base de dados (sem histórico fiável)"
   ],
   [
-   "Nordsjaelland–Kuopio (1,11/8,50/17,25)",
-   "Kuopio sem dados históricos (clube finlandês fora da base); apesar do odd favorável ao Nordsjaelland, só entram jogos com os dois lados confirmados"
+   "Frosinone–Lazio (3,02/3,90/2,03)",
+   "Frosinone só tem 8 jogos em casa nos dados (recém-promovido, AVISO poucos jogos); confronto direto sem vencedor claro (2 jogos, 2 derrotas para o Frosinone) e modelo sem favorito nítido"
   ],
   [
-   "Zalgiris Kaunas–Freiburg (11,50/6,25/1,20)",
-   "Zalgiris Kaunas sem dados históricos (clube lituano fora da base)"
+   "Famalicão–Porto (6,75/4,40/1,38)",
+   "modelo dá só 53% ao Porto fora, bem abaixo dos 72% implícitos pela odd; confronto direto equilibrado nos últimos 8 jogos (3E, 5D para o Famalicão, sem vitórias)"
   ],
   [
-   "Gent–Brann (2,36/3,55/3,39; dupla hipótese 1X 1,18)",
-   "jogo equilibrado no modelo (42% Gent, 28% empate, 29% Brann); a dupla hipótese fica de fora por o modelo dar só 71%, bem abaixo dos 85% implícitos pela odd"
+   "Deportivo La Coruña–Real Madrid (9,75/6,40/1,19)",
+   "Deportivo só tem 8 jogos em casa nos dados (equipa recém-subida, AVISO poucos jogos); modelo dá só 59% ao Real Madrid fora, bem abaixo dos 84% implícitos pela odd"
   ],
   [
-   "CSKA Sofia–Thun (1,66/4,00/4,40)",
-   "Thun só tem 10 jogos recentes nos dados (AVISO: poucos jogos), estimativa pouco fiável"
+   "Milan–Como (2,45/3,45/2,63)",
+   "jogo equilibrado no modelo (38% Milan, 29% empate, 34% Como); sem seleção de risco baixo que cumpra os critérios"
   ],
   [
-   "Inter Club Escaldes–AGF Aarhus (5,60/4,50/1,47)",
-   "modelo dá só 49% ao Aarhus fora, bem abaixo dos 68% implícitos pela odd; seleção duvidosa"
-  ],
-  [
-   "União de Leiria–Porto (9,25/5,60/1,26)",
-   "União de Leiria sem dados históricos (divisão inferior); Benfica-Tondela é a opção mais segura do dia"
+   "PSV Eindhoven–Zwolle (1,10/8,50/13,50)",
+   "odd já demasiado curta para acrescentar valor a uma múltipla (dupla hipótese também a 1,02); modelo dá 81%, abaixo dos 91% implícitos pela odd"
   ],
   [
    "Cobertura da Betclic",
-   "betclic.pt deu 403 a partir da nuvem; odds 1X2 lidas em betclic.com para Taça de Portugal, Liga Conferência, Liga Portugal Betclic (sem jornada em 17-18/12), Premier League, La Liga, Serie A, Bundesliga, Eredivisie, Escócia Premiership, Superliga (Grécia); mercados extra (dupla hipótese/golos/ambas marcam) só foram lidos página a página nos candidatos à múltipla arriscada; Liga dos Campeões e Liga Europa sem jogos esta semana e Ligue 1 em pausa de inverno (confirmado); não foi possível consultar as restantes ligas (Dinamarca, Roménia, Sérvia, Brasil, Argentina, MLS, Arábia Saudita, Angola, amigáveis de seleções, entre outras) por 403 repetidos a partir da nuvem nesta execução"
+   "betclic.pt e betclic.com deram 403 de forma intermitente a partir da nuvem; com repetição e espaçamento entre pedidos foi possível ler odds 1X2 em Liga Portugal Betclic, Taça de Portugal (sem jogos esta semana), Premier League, Championship, La Liga, Serie A, Bundesliga, Eredivisie, Primeira Liga/Championship (Escócia), Primeira Liga (Dinamarca, em pausa de inverno até fevereiro), Primeira Liga (Brasil e Argentina, sem jogos) e Particular de Seleções (sem jogos); mercados extra (dupla hipótese/golos/ambas marcam) só foram lidos página a página nos candidatos às múltiplas de hoje e nalguns jogos de amanhã; Ligue 1 confirmado em pausa de inverno até janeiro; Liga dos Campeões, Liga Europa e Liga Conferência sem jogos nesta janela (jornada da Liga Conferência de hoje já contabilizada em 'ontem'); não foi possível consultar as restantes ligas (Países Nórdicos, Áustria, MLS, Liga MX, Japão, Austrália, Arábia Saudita, Angola, entre outras) por limitações de tempo nesta execução"
   ]
  ],
  "historico": [
+  {
+   "dia": "2026-12-18",
+   "rotulo": "Sexta-feira · 18 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,33",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:30",
+       "j": "Bayern Munique vence o Werder Bremen",
+       "m": "Resultado final",
+       "o": "1,33",
+       "comp": "Bundesliga"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "1,71",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:00",
+       "j": "Telstar–Willem II",
+       "m": "Dupla hipótese: Telstar ou empate",
+       "o": "1,20",
+       "comp": "Eredivisie"
+      },
+      {
+       "h": "19:30",
+       "j": "Bayern Munique vence o Werder Bremen",
+       "m": "Resultado final",
+       "o": "1,33",
+       "comp": "Bundesliga"
+      },
+      {
+       "h": "19:45",
+       "j": "Lecce–Inter",
+       "m": "Dupla hipótese: Inter ou empate",
+       "o": "1,07",
+       "comp": "Superliga (Itália)"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla arriscada",
+     "c": "t3",
+     "total": "2,57",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:00",
+       "j": "Telstar–Willem II",
+       "m": "Mais de 1,5 golos",
+       "o": "1,17",
+       "comp": "Eredivisie"
+      },
+      {
+       "h": "19:30",
+       "j": "Bayern Munique vence o Werder Bremen",
+       "m": "Resultado final",
+       "o": "1,33",
+       "comp": "Bundesliga"
+      },
+      {
+       "h": "19:45",
+       "j": "Inter vence o Lecce",
+       "m": "Resultado final",
+       "o": "1,28",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "20:00",
+       "j": "West Bromwich Albion–Sheffield United",
+       "m": "Mais de 1,5 golos",
+       "o": "1,29",
+       "comp": "Championship"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "2,40",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:45",
+       "d": "SÁB",
+       "j": "Roma vence a Juventus",
+       "m": "Resultado final",
+       "o": "1,88",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "18:45",
+       "d": "SEG",
+       "j": "Benfica vence o Rio Ave",
+       "m": "Resultado final",
+       "o": "1,10",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "20:45",
+       "d": "TER",
+       "j": "Sporting Lisboa vence o Estoril Praia",
+       "m": "Resultado final",
+       "o": "1,16",
+       "comp": "Liga Portugal Betclic"
+      }
+     ]
+    }
+   ]
+  },
   {
    "dia": "2026-12-17",
    "rotulo": "Quinta-feira · 17 de dezembro de 2026",
@@ -235,15 +342,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,09",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Benfica vence o Tondela (3-1)",
      "legs": [
       {
        "h": "20:45",
        "j": "Benfica vence o Tondela",
        "m": "Resultado final",
        "o": "1,09",
-       "comp": "Taça de Portugal"
+       "comp": "Taça de Portugal",
+       "r": "ok",
+       "x": "3-1"
       }
      ]
     },
@@ -251,29 +360,35 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "1,97",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Midtjylland vence o Hajduk Split (0-0) · 2 certas",
      "legs": [
       {
        "h": "20:00",
        "j": "Sporting Braga vence o Egnatia",
        "m": "Resultado final",
        "o": "1,19",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "4-2"
       },
       {
        "h": "20:00",
        "j": "Midtjylland vence o Hajduk Split",
        "m": "Resultado final",
        "o": "1,52",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "no",
+       "x": "0-0"
       },
       {
        "h": "20:45",
        "j": "Benfica vence o Tondela",
        "m": "Resultado final",
        "o": "1,09",
-       "comp": "Taça de Portugal"
+       "comp": "Taça de Portugal",
+       "r": "ok",
+       "x": "3-1"
       }
      ]
     },
@@ -281,36 +396,44 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,56",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Midtjylland–Hajduk Split (0-0) · 3 certas",
      "legs": [
       {
        "h": "20:00",
        "j": "Sporting Braga vence o Egnatia",
        "m": "Resultado final",
        "o": "1,19",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "4-2"
       },
       {
        "h": "20:00",
        "j": "Midtjylland–Hajduk Split",
        "m": "Mais de 2,5 golos",
        "o": "1,62",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "no",
+       "x": "0-0"
       },
       {
        "h": "20:00",
        "j": "Panathinaikos–Brighton",
        "m": "Dupla hipótese: Brighton ou empate",
        "o": "1,22",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "20:45",
        "j": "Benfica vence o Tondela",
        "m": "Resultado final",
        "o": "1,09",
-       "comp": "Taça de Portugal"
+       "comp": "Taça de Portugal",
+       "r": "ok",
+       "x": "3-1"
       }
      ]
     },
@@ -318,8 +441,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,08",
-     "e": "pendente",
-     "d": "",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "19:30",
@@ -465,7 +588,7 @@
      "c": "t4",
      "total": "2,04",
      "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "20:00",
@@ -473,7 +596,9 @@
        "j": "Braga vence o Egnatia",
        "m": "Resultado final",
        "o": "1,20",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "4-2"
       },
       {
        "h": "19:30",
@@ -557,7 +682,7 @@
      "c": "t4",
      "total": "2,17",
      "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:00",
@@ -575,7 +700,9 @@
        "j": "Braga vence o Egnatia",
        "m": "Resultado final",
        "o": "1,16",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "4-2"
       },
       {
        "h": "19:30",
@@ -679,7 +806,7 @@
      "c": "t4",
      "total": "2,61",
      "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "20:00",
@@ -697,7 +824,9 @@
        "j": "Braga–Egnatia",
        "m": "Resultado final",
        "o": "1,14",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "4-2"
       },
       {
        "h": "19:30",
@@ -847,7 +976,9 @@
        "j": "Braga vence o Egnatia",
        "m": "Resultado final",
        "o": "1,20",
-       "comp": "Liga Conferência"
+       "comp": "Liga Conferência",
+       "r": "ok",
+       "x": "4-2"
       }
      ]
     }
@@ -11899,31 +12030,31 @@
   }
  ],
  "estatisticas": {
-  "decididos": 318,
-  "ganhos": 166,
-  "pernas": 581,
-  "pernas_ok": 417,
-  "dias": 85,
+  "decididos": 321,
+  "ganhos": 167,
+  "pernas": 588,
+  "pernas_ok": 422,
+  "dias": 86,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 68,
-    "dec": 81,
+    "ok": 69,
+    "dec": 82,
     "pct": 84,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
     "ok": 42,
-    "dec": 80,
+    "dec": 81,
     "pct": 52,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
     "ok": 31,
-    "dec": 78,
-    "pct": 40,
+    "dec": 79,
+    "pct": 39,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
@@ -11932,13 +12063,13 @@
     "dec": 79,
     "pct": 32,
     "nome": "Múltipla dos próximos dias",
-    "pend": 5
+    "pend": 6
    }
   ],
   "mercados": [
    {
-    "ok": 202,
-    "dec": 315,
+    "ok": 206,
+    "dec": 320,
     "pct": 64,
     "nome": "Resultado final"
    },
@@ -11971,6 +12102,12 @@
     "dec": 5,
     "pct": 80,
     "nome": "Dupla hipótese: Atalanta ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 4,
+    "pct": 50,
+    "nome": "Mais de 2,5 golos"
    },
    {
     "ok": 3,
@@ -12045,16 +12182,16 @@
     "nome": "Dupla hipótese: Flamengo ou empate"
    },
    {
-    "ok": 2,
-    "dec": 3,
-    "pct": 67,
-    "nome": "Mais de 2,5 golos"
-   },
-   {
     "ok": 3,
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Benfica ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Brighton ou empate"
    },
    {
     "ok": 1,
@@ -12684,12 +12821,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: Brighton ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Real Sociedad ou empate"
    },
    {
@@ -12869,9 +13000,9 @@
   ],
   "faixas": [
    {
-    "ok": 223,
-    "dec": 271,
-    "pct": 82,
+    "ok": 228,
+    "dec": 276,
+    "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
@@ -12882,8 +13013,8 @@
    },
    {
     "ok": 89,
-    "dec": 169,
-    "pct": 53,
+    "dec": 171,
+    "pct": 52,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -12892,8 +13023,15 @@
     "ok": 0,
     "dec": 0,
     "pct": null,
-    "nome": "Quinta-feira, 17 de dezembro",
+    "nome": "Sexta-feira, 18 de dezembro",
     "pend": 4
+   },
+   {
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
+    "nome": "Quinta-feira, 17 de dezembro",
+    "pend": 1
    },
    {
     "ok": 2,
