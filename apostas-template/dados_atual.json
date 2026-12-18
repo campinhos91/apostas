@@ -1,22 +1,21 @@
 {
- "data": "Sexta-feira · 18 de dezembro de 2026",
+ "data": "Sábado · 19 de dezembro de 2026",
  "titulo": "Apostas de hoje",
- "provisorio": false,
  "ontem": [
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Benfica vence o Tondela (3-1)"
+   "d": "Todas as pernas certas: Bayern Munique vence o Werder Bremen (2-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: Midtjylland vence o Hajduk Split (0-0) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Lecce–Inter (1-5)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Midtjylland–Hajduk Split (0-0) · 3 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Inter vence o Lecce (1-5); West Bromwich Albion–Sheffield United (2-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -30,17 +29,41 @@
    "t": "Aposta simples segura",
    "risco": "baixo",
    "legs": [
-    {"h": "19:30", "j": "Bayern Munique vence o Werder Bremen", "m": "Resultado final", "o": "1,33", "comp": "Bundesliga"}
+    {
+     "h": "20:00",
+     "j": "Barcelona vence o Real Sociedad",
+     "m": "Resultado final",
+     "o": "1,10",
+     "comp": "La Liga"
+    }
    ]
   },
   {
    "c": "t2",
    "t": "Múltipla segura",
-   "risco": "baixo",
+   "risco": "médio",
    "legs": [
-    {"h": "19:00", "j": "Telstar–Willem II", "m": "Dupla hipótese: Telstar ou empate", "o": "1,20", "comp": "Eredivisie"},
-    {"h": "19:30", "j": "Bayern Munique vence o Werder Bremen", "m": "Resultado final", "o": "1,33", "comp": "Bundesliga"},
-    {"h": "19:45", "j": "Lecce–Inter", "m": "Dupla hipótese: Inter ou empate", "o": "1,07", "comp": "Superliga (Itália)"}
+    {
+     "h": "14:30",
+     "j": "Bayer Leverkusen–Eintracht Frankfurt",
+     "m": "Dupla hipótese: Bayer Leverkusen ou empate",
+     "o": "1,12",
+     "comp": "Bundesliga"
+    },
+    {
+     "h": "20:00",
+     "j": "Barcelona vence o Real Sociedad",
+     "m": "Resultado final",
+     "o": "1,10",
+     "comp": "La Liga"
+    },
+    {
+     "h": "20:30",
+     "j": "Arouca vence o Casa Pia",
+     "m": "Resultado final",
+     "o": "1,89",
+     "comp": "Liga Portugal Betclic"
+    }
    ]
   },
   {
@@ -49,10 +72,34 @@
    "risco": "alto",
    "extra": "falhar uma perde tudo",
    "legs": [
-    {"h": "19:00", "j": "Telstar–Willem II", "m": "Mais de 1,5 golos", "o": "1,17", "comp": "Eredivisie"},
-    {"h": "19:30", "j": "Bayern Munique vence o Werder Bremen", "m": "Resultado final", "o": "1,33", "comp": "Bundesliga"},
-    {"h": "19:45", "j": "Inter vence o Lecce", "m": "Resultado final", "o": "1,28", "comp": "Superliga (Itália)"},
-    {"h": "20:00", "j": "West Bromwich Albion–Sheffield United", "m": "Mais de 1,5 golos", "o": "1,29", "comp": "Championship"}
+    {
+     "h": "14:30",
+     "j": "Mainz–Colónia",
+     "m": "Dupla hipótese: Mainz ou empate",
+     "o": "1,28",
+     "comp": "Bundesliga"
+    },
+    {
+     "h": "17:30",
+     "j": "Osasuna–Villarreal",
+     "m": "Dupla hipótese: Villarreal ou empate",
+     "o": "1,31",
+     "comp": "La Liga"
+    },
+    {
+     "h": "19:45",
+     "j": "Roma–Juventus",
+     "m": "Dupla hipótese: Roma ou empate",
+     "o": "1,23",
+     "comp": "Superliga (Itália)"
+    },
+    {
+     "h": "20:30",
+     "j": "Arouca–Casa Pia",
+     "m": "Mais de 1,5 golos",
+     "o": "1,30",
+     "comp": "Liga Portugal Betclic"
+    }
    ]
   }
  ],
@@ -62,24 +109,103 @@
    "t": "Múltipla dos próximos dias",
    "risco": "médio",
    "legs": [
-    {"h": "19:45", "d": "SÁB", "j": "Roma vence a Juventus", "m": "Resultado final", "o": "1,88", "comp": "Superliga (Itália)"},
-    {"h": "18:45", "d": "SEG", "j": "Benfica vence o Rio Ave", "m": "Resultado final", "o": "1,10", "comp": "Liga Portugal Betclic"},
-    {"h": "20:45", "d": "TER", "j": "Sporting Lisboa vence o Estoril Praia", "m": "Resultado final", "o": "1,16", "comp": "Liga Portugal Betclic"}
+    {
+     "h": "18:45",
+     "d": "SEG",
+     "j": "Rio Ave–Benfica",
+     "m": "Mais de 1,5 golos",
+     "o": "1,04",
+     "comp": "Liga Portugal Betclic"
+    },
+    {
+     "h": "20:00",
+     "d": "SEG",
+     "j": "Chelsea vence o Aston Villa",
+     "m": "Resultado final",
+     "o": "1,92",
+     "comp": "Premier League"
+    },
+    {
+     "h": "20:45",
+     "d": "TER",
+     "j": "Sporting vence o Estoril",
+     "m": "Resultado final",
+     "o": "1,18",
+     "comp": "Liga Portugal Betclic"
+    }
    ]
   }
  ],
  "amanha": [
-  {"h": "15:00", "d": "SÁB", "j": "Manchester City vence o Hull", "m": "Resultado final", "o": "1,23", "comp": "Premier League", "n": "modelo dá só 52% ao City, bem abaixo dos 81% implícitos pela odd; Hull tem 3V-1E-3D fora em só 7 jogos (amostra pequena), seleção duvidosa apesar da odd curta"},
-  {"h": "19:45", "d": "SÁB", "j": "Roma vence a Juventus", "m": "Resultado final", "o": "1,88", "comp": "Superliga (Itália)", "n": "Roma tem 28V-6E-3D em casa em 2 épocas (forma VVVVDD); modelo dá 48%, bem alinhado com os 53% implícitos pela odd"},
-  {"h": "20:00", "d": "SÁB", "j": "Barcelona vence o Real Sociedad", "m": "Resultado final", "o": "1,10", "comp": "La Liga", "n": "Barcelona tem 36V-1E-3D em casa em 2 épocas (forma VVVVVV) e ganhou 4 dos últimos 7 confrontos diretos; modelo dá 80%, abaixo dos 91% implícitos pela odd"}
+  {
+   "h": "14:00",
+   "d": "DOM",
+   "j": "Brighton vence o Ipswich",
+   "m": "Resultado final",
+   "o": "1,26",
+   "n": "Brighton venceu 19 dos 37 jogos em casa (68% no modelo); Ipswich só venceu 2 dos 19 fora, com 12 derrotas",
+   "comp": "Premier League"
+  },
+  {
+   "h": "15:45",
+   "d": "DOM",
+   "j": "Ajax vence o Go Ahead Eagles",
+   "m": "Resultado final",
+   "o": "1,56",
+   "n": "Ajax venceu 17 dos 33 jogos fora (54% no modelo) e só perdeu 2 dos últimos 8 confrontos diretos",
+   "comp": "Eredivisie"
+  },
+  {
+   "h": "16:30",
+   "d": "DOM",
+   "j": "Arsenal vence o Manchester United",
+   "m": "Resultado final",
+   "o": "1,34",
+   "n": "Arsenal só perdeu 4 dos 37 jogos em casa (66% no modelo) e venceu 5 dos últimos 8 confrontos diretos",
+   "comp": "Premier League"
+  },
+  {
+   "h": "19:00",
+   "d": "DOM",
+   "j": "PSV Eindhoven vence o Zwolle",
+   "m": "Resultado final",
+   "o": "1,10",
+   "n": "PSV venceu 25 dos 35 jogos em casa com 3,2 golos marcados em média; Zwolle só venceu 6 dos 34 fora",
+   "comp": "Eredivisie"
+  }
  ],
  "fora": [
-  ["Queens Park FC–Raith (4,70/3,48/1,61)", "clubes da 2ª divisão escocesa fora da base de dados (sem histórico fiável)"],
-  ["Frosinone–Lazio (3,02/3,90/2,03)", "Frosinone só tem 8 jogos em casa nos dados (recém-promovido, AVISO poucos jogos); confronto direto sem vencedor claro (2 jogos, 2 derrotas para o Frosinone) e modelo sem favorito nítido"],
-  ["Famalicão–Porto (6,75/4,40/1,38)", "modelo dá só 53% ao Porto fora, bem abaixo dos 72% implícitos pela odd; confronto direto equilibrado nos últimos 8 jogos (3E, 5D para o Famalicão, sem vitórias)"],
-  ["Deportivo La Coruña–Real Madrid (9,75/6,40/1,19)", "Deportivo só tem 8 jogos em casa nos dados (equipa recém-subida, AVISO poucos jogos); modelo dá só 59% ao Real Madrid fora, bem abaixo dos 84% implícitos pela odd"],
-  ["Milan–Como (2,45/3,45/2,63)", "jogo equilibrado no modelo (38% Milan, 29% empate, 34% Como); sem seleção de risco baixo que cumpra os critérios"],
-  ["PSV Eindhoven–Zwolle (1,10/8,50/13,50)", "odd já demasiado curta para acrescentar valor a uma múltipla (dupla hipótese também a 1,02); modelo dá 81%, abaixo dos 91% implícitos pela odd"],
-  ["Cobertura da Betclic", "betclic.pt e betclic.com deram 403 de forma intermitente a partir da nuvem; com repetição e espaçamento entre pedidos foi possível ler odds 1X2 em Liga Portugal Betclic, Taça de Portugal (sem jogos esta semana), Premier League, Championship, La Liga, Serie A, Bundesliga, Eredivisie, Primeira Liga/Championship (Escócia), Primeira Liga (Dinamarca, em pausa de inverno até fevereiro), Primeira Liga (Brasil e Argentina, sem jogos) e Particular de Seleções (sem jogos); mercados extra (dupla hipótese/golos/ambas marcam) só foram lidos página a página nos candidatos às múltiplas de hoje e nalguns jogos de amanhã; Ligue 1 confirmado em pausa de inverno até janeiro; Liga dos Campeões, Liga Europa e Liga Conferência sem jogos nesta janela (jornada da Liga Conferência de hoje já contabilizada em 'ontem'); não foi possível consultar as restantes ligas (Países Nórdicos, Áustria, MLS, Liga MX, Japão, Austrália, Arábia Saudita, Angola, entre outras) por limitações de tempo nesta execução"]
+  [
+   "Manchester City vence o Hull (1,20)",
+   "modelo dá só 52% (odd implica cerca de 83%); Hull tem apenas 7 jogos fora na amostra, por ser recém-promovido"
+  ],
+  [
+   "Bournemouth vence o Coventry (1,34)",
+   "Coventry tem só 7 jogos fora na amostra (recém-promovido); modelo dá 63% ante os cerca de 75% implícitos pela odd"
+  ],
+  [
+   "RB Leipzig vence o Dortmund (1,85)",
+   "modelo dá só 37% (Dortmund forte fora, 19V em 34 jogos); a odd implica cerca de 54%"
+  ],
+  [
+   "Real Madrid vence o Deportivo (1,18)",
+   "Deportivo só tem 8 jogos em casa na amostra (subiu de divisão); modelo dá 59% ante os cerca de 85% implícitos"
+  ],
+  [
+   "Braga vence o Académico de Viseu (1,41)",
+   "Académico de Viseu só tem 7 jogos na amostra; dados fracos para confiar no favoritismo"
+  ],
+  [
+   "Augsburgo vence o Paderborn (1,51)",
+   "Paderborn só tem 6 jogos fora na amostra; dados fracos"
+  ],
+  [
+   "Rio Ave vence o Benfica, dia 21 (1,12)",
+   "modelo dá 73% (menos que os cerca de 89% implícitos pela odd); preferida a dupla hipótese na múltipla dos próximos dias"
+  ],
+  [
+   "Cobertura da Betclic",
+   "betclic.pt respondeu normalmente (sem 403); não foram consultadas as ligas da Bélgica, Turquia, Suíça, Áustria, países nórdicos, Brasil, Argentina, MLS, Liga MX, Japão, Austrália, Sérvia, Roménia e Itália Série B, nem a Taça de Portugal, a Liga Conferência (sem jogos nestas datas) ou a maior parte do Championship e da Escócia"
+  ]
  ]
 }
