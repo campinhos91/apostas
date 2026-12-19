@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T16:54:59+00:00",
+ "atualizado": "2026-12-19T19:55:00+00:00",
  "dia": "2026-12-19",
  "rotulo": "Sábado · 19 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -282,7 +282,7 @@
      "c": "t3",
      "total": "2,68",
      "e": "pendente",
-     "d": "1 de 4 pernas certas até agora",
+     "d": "2 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "14:30",
@@ -298,7 +298,9 @@
        "j": "Osasuna–Villarreal",
        "m": "Dupla hipótese: Villarreal ou empate",
        "o": "1,31",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "1-3"
       },
       {
        "h": "19:45",
@@ -597,7 +599,7 @@
      "c": "t4",
      "total": "2,08",
      "e": "nao verificado",
-     "d": "1 de 5 pernas certas até agora",
+     "d": "2 de 5 pernas certas até agora",
      "legs": [
       {
        "h": "19:30",
@@ -615,7 +617,9 @@
        "j": "Manchester City vence o Hull",
        "m": "Resultado final",
        "o": "1,21",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "20:00",
@@ -745,7 +749,7 @@
      "c": "t4",
      "total": "2,04",
      "e": "nao verificado",
-     "d": "2 de 4 pernas certas até agora",
+     "d": "3 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "20:00",
@@ -781,7 +785,9 @@
        "j": "Manchester City vence o Hull",
        "m": "Resultado final",
        "o": "1,21",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-1"
       }
      ]
     }
@@ -12195,8 +12201,8 @@
  "estatisticas": {
   "decididos": 326,
   "ganhos": 172,
-  "pernas": 597,
-  "pernas_ok": 431,
+  "pernas": 599,
+  "pernas_ok": 433,
   "dias": 87,
   "odd_media": "1,37",
   "tipos": [
@@ -12231,8 +12237,8 @@
   ],
   "mercados": [
    {
-    "ok": 209,
-    "dec": 323,
+    "ok": 210,
+    "dec": 324,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -12289,6 +12295,12 @@
     "dec": 4,
     "pct": 75,
     "nome": "Dupla hipótese: Roma ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
+    "nome": "Dupla hipótese: Villarreal ou empate"
    },
    {
     "ok": 2,
@@ -12373,12 +12385,6 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Hearts ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 2,
-    "pct": 50,
-    "nome": "Dupla hipótese: Villarreal ou empate"
    },
    {
     "ok": 2,
@@ -13175,15 +13181,15 @@
   ],
   "faixas": [
    {
-    "ok": 232,
-    "dec": 280,
+    "ok": 233,
+    "dec": 281,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 110,
-    "dec": 146,
-    "pct": 75,
+    "ok": 111,
+    "dec": 147,
+    "pct": 76,
     "nome": "Odd de 1,26 a 1,45"
    },
    {

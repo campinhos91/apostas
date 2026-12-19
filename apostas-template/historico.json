@@ -56,7 +56,7 @@
     "c": "t3",
     "total": "2,68",
     "e": "pendente",
-    "d": "1 de 4 pernas certas até agora",
+    "d": "2 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
@@ -72,7 +72,9 @@
       "j": "Osasuna–Villarreal",
       "m": "Dupla hipótese: Villarreal ou empate",
       "o": "1,31",
-      "comp": "La Liga"
+      "comp": "La Liga",
+      "r": "ok",
+      "x": "1-3"
      },
      {
       "h": "19:45",
@@ -371,7 +373,7 @@
     "c": "t4",
     "total": "2,08",
     "e": "nao verificado",
-    "d": "1 de 5 pernas certas até agora",
+    "d": "2 de 5 pernas certas até agora",
     "legs": [
      {
       "h": "19:30",
@@ -389,7 +391,9 @@
       "j": "Manchester City vence o Hull",
       "m": "Resultado final",
       "o": "1,21",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-1"
      },
      {
       "h": "20:00",
@@ -519,7 +523,7 @@
     "c": "t4",
     "total": "2,04",
     "e": "nao verificado",
-    "d": "2 de 4 pernas certas até agora",
+    "d": "3 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "20:00",
@@ -555,7 +559,9 @@
       "j": "Manchester City vence o Hull",
       "m": "Resultado final",
       "o": "1,21",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-1"
      }
     ]
    }
