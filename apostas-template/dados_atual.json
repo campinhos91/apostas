@@ -5,22 +5,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Barcelona vence o Real Sociedad (3-0)"
+   "d": "Todas as pernas certas: Bayern Munique vence o Werder Bremen (2-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: Arouca vence o Casa Pia (1-1) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Lecce–Inter (1-5)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Roma–Juventus (0-3) · 3 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Inter vence o Lecce (1-5); West Bromwich Albion–Sheffield United (2-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "perdido",
+   "d": "Falhou: Roma vence a Juventus (0-3) · 0 certas, 2 por jogar"
   }
  ],
  "hoje": [

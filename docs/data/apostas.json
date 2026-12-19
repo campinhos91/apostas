@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T23:19:28+00:00",
+ "atualizado": "2026-12-19T23:55:00+00:00",
  "dia": "2026-12-20",
  "rotulo": "Domingo · 20 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Barcelona vence o Real Sociedad (3-0)"
+   "d": "Todas as pernas certas: Bayern Munique vence o Werder Bremen (2-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: Arouca vence o Casa Pia (1-1) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Lecce–Inter (1-5)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Roma–Juventus (0-3) · 3 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Inter vence o Lecce (1-5); West Bromwich Albion–Sheffield United (2-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "perdido",
+   "d": "Falhou: Roma vence a Juventus (0-3) · 0 certas, 2 por jogar"
   }
  ],
  "hoje": [
@@ -356,7 +356,7 @@
      "c": "t1",
      "total": "1,10",
      "e": "ganho",
-     "d": "Todas as pernas certas: Barcelona vence o Real Sociedad (3-0)",
+     "d": "Todas as pernas certas: Bayern Munique vence o Werder Bremen (2-0)",
      "legs": [
       {
        "h": "20:00",
@@ -373,8 +373,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,33",
-     "e": "perdido",
-     "d": "Falhou: Arouca vence o Casa Pia (1-1) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Lecce–Inter (1-5)",
      "legs": [
       {
        "h": "14:30",
@@ -409,8 +409,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,68",
-     "e": "perdido",
-     "d": "Falhou: Roma–Juventus (0-3) · 3 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Telstar–Willem II (2-0); Bayern Munique vence o Werder Bremen (2-0); Inter vence o Lecce (1-5); West Bromwich Albion–Sheffield United (2-0)",
      "legs": [
       {
        "h": "14:30",
@@ -454,8 +454,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,36",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "perdido",
+     "d": "Falhou: Roma vence a Juventus (0-3) · 0 certas, 2 por jogar",
      "legs": [
       {
        "h": "18:45",
@@ -592,8 +592,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,40",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "perdido",
+     "d": "Falhou: Roma vence a Juventus (0-3) · 0 certas, 2 por jogar",
      "legs": [
       {
        "h": "19:45",
@@ -601,7 +601,9 @@
        "j": "Roma vence a Juventus",
        "m": "Resultado final",
        "o": "1,88",
-       "comp": "Superliga (Itália)"
+       "comp": "Superliga (Itália)",
+       "r": "no",
+       "x": "0-3"
       },
       {
        "h": "18:45",
@@ -12335,9 +12337,9 @@
   }
  ],
  "estatisticas": {
-  "decididos": 330,
-  "ganhos": 174,
-  "pernas": 603,
+  "decididos": 332,
+  "ganhos": 176,
+  "pernas": 604,
   "pernas_ok": 435,
   "dias": 88,
   "odd_media": "1,37",
@@ -12350,31 +12352,31 @@
     "pend": 1
    },
    {
-    "ok": 43,
+    "ok": 44,
     "dec": 83,
-    "pct": 52,
+    "pct": 53,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
-    "ok": 32,
+    "ok": 33,
     "dec": 81,
-    "pct": 40,
+    "pct": 41,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
    {
     "ok": 28,
-    "dec": 82,
-    "pct": 34,
+    "dec": 84,
+    "pct": 33,
     "nome": "Múltipla dos próximos dias",
-    "pend": 5
+    "pend": 3
    }
   ],
   "mercados": [
    {
     "ok": 211,
-    "dec": 326,
+    "dec": 327,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -13330,8 +13332,8 @@
    },
    {
     "ok": 89,
-    "dec": 172,
-    "pct": 52,
+    "dec": 173,
+    "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -13344,18 +13346,18 @@
     "pend": 4
    },
    {
-    "ok": 1,
-    "dec": 3,
-    "pct": 33,
+    "ok": 3,
+    "dec": 4,
+    "pct": 75,
     "nome": "Sábado, 19 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,
-    "dec": 3,
-    "pct": 100,
+    "dec": 4,
+    "pct": 75,
     "nome": "Sexta-feira, 18 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 1,
