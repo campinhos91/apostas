@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:19:23+00:00",
+ "atualizado": "2026-12-19T16:54:59+00:00",
  "dia": "2026-12-19",
  "rotulo": "Sábado · 19 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -250,14 +250,16 @@
      "c": "t2",
      "total": "2,33",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "14:30",
        "j": "Bayer Leverkusen–Eintracht Frankfurt",
        "m": "Dupla hipótese: Bayer Leverkusen ou empate",
        "o": "1,12",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "4-1"
       },
       {
        "h": "20:00",
@@ -280,14 +282,16 @@
      "c": "t3",
      "total": "2,68",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "14:30",
        "j": "Mainz–Colónia",
        "m": "Dupla hipótese: Mainz ou empate",
        "o": "1,28",
-       "comp": "Bundesliga"
+       "comp": "Bundesliga",
+       "r": "ok",
+       "x": "2-2"
       },
       {
        "h": "17:30",
@@ -12191,8 +12195,8 @@
  "estatisticas": {
   "decididos": 326,
   "ganhos": 172,
-  "pernas": 595,
-  "pernas_ok": 429,
+  "pernas": 597,
+  "pernas_ok": 431,
   "dias": 87,
   "odd_media": "1,37",
   "tipos": [
@@ -12350,6 +12354,12 @@
     "ok": 2,
     "dec": 2,
     "pct": 100,
+    "nome": "Dupla hipótese: Bayer Leverkusen ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
     "nome": "Dupla hipótese: Brighton ou empate"
    },
    {
@@ -12495,6 +12505,12 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Mainz ou empate"
    },
    {
     "ok": 1,
@@ -12663,12 +12679,6 @@
     "dec": 1,
     "pct": 100,
     "nome": "Dupla hipótese: Monaco ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
-    "nome": "Dupla hipótese: Bayer Leverkusen ou empate"
    },
    {
     "ok": 1,
@@ -13165,14 +13175,14 @@
   ],
   "faixas": [
    {
-    "ok": 231,
-    "dec": 279,
+    "ok": 232,
+    "dec": 280,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 109,
-    "dec": 145,
+    "ok": 110,
+    "dec": 146,
     "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },

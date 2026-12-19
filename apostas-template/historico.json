@@ -24,14 +24,16 @@
     "c": "t2",
     "total": "2,33",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
       "j": "Bayer Leverkusen–Eintracht Frankfurt",
       "m": "Dupla hipótese: Bayer Leverkusen ou empate",
       "o": "1,12",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "4-1"
      },
      {
       "h": "20:00",
@@ -54,14 +56,16 @@
     "c": "t3",
     "total": "2,68",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "14:30",
       "j": "Mainz–Colónia",
       "m": "Dupla hipótese: Mainz ou empate",
       "o": "1,28",
-      "comp": "Bundesliga"
+      "comp": "Bundesliga",
+      "r": "ok",
+      "x": "2-2"
      },
      {
       "h": "17:30",
