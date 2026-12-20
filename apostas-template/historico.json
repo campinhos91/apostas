@@ -1,5 +1,120 @@
 [
  {
+  "dia": "2026-12-21",
+  "rotulo": "Segunda-feira · 21 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,12",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:45",
+      "j": "Benfica vence o Rio Ave",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,02",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:45",
+      "j": "Benfica vence o Rio Ave",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "20:00",
+      "j": "Chelsea–Aston Villa",
+      "m": "Dupla hipótese: Chelsea ou empate",
+      "o": "1,29",
+      "comp": "Premier League"
+     },
+     {
+      "h": "20:45",
+      "j": "Porto vence o Famalicão",
+      "m": "Resultado final",
+      "o": "1,40",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,10",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:45",
+      "j": "Benfica vence o Rio Ave",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "20:00",
+      "j": "Chelsea vence o Aston Villa",
+      "m": "Resultado final",
+      "o": "1,98",
+      "comp": "Premier League"
+     },
+     {
+      "h": "20:45",
+      "j": "Porto vence o Famalicão",
+      "m": "Resultado final",
+      "o": "1,40",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,03",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:45",
+      "d": "TER",
+      "j": "Braga vence o Académico Viseu",
+      "m": "Resultado final",
+      "o": "1,40",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "20:45",
+      "d": "TER",
+      "j": "Sporting vence o Estoril",
+      "m": "Resultado final",
+      "o": "1,18",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "18:00",
+      "d": "QUA",
+      "j": "Olympiacos–AEK Atenas",
+      "m": "Dupla hipótese: Olympiacos ou empate",
+      "o": "1,23",
+      "comp": "Superliga (Grécia)"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-20",
   "rotulo": "Domingo · 20 de dezembro de 2026",
   "boletins": [
@@ -7,15 +122,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,11",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)",
     "legs": [
      {
       "h": "19:00",
       "j": "PSV Eindhoven vence o Zwolle",
       "m": "Resultado final",
       "o": "1,11",
-      "comp": "Eredivisie"
+      "comp": "Eredivisie",
+      "r": "ok",
+      "x": "1-0"
      }
     ]
    },
@@ -23,8 +140,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,98",
-    "e": "pendente",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
     "legs": [
      {
       "h": "14:00",
@@ -49,7 +166,9 @@
       "j": "PSV Eindhoven vence o Zwolle",
       "m": "Resultado final",
       "o": "1,11",
-      "comp": "Eredivisie"
+      "comp": "Eredivisie",
+      "r": "ok",
+      "x": "1-0"
      }
     ]
    },
@@ -57,8 +176,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,89",
-    "e": "pendente",
-    "d": "3 de 4 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
     "legs": [
      {
       "h": "11:15",
@@ -92,7 +211,9 @@
       "j": "PSV Eindhoven vence o Zwolle",
       "m": "Resultado final",
       "o": "1,11",
-      "comp": "Eredivisie"
+      "comp": "Eredivisie",
+      "r": "ok",
+      "x": "1-0"
      }
     ]
    },
@@ -100,8 +221,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,41",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "18:45",
@@ -517,7 +638,7 @@
     "c": "t4",
     "total": "2,08",
     "e": "nao verificado",
-    "d": "3 de 5 pernas certas até agora",
+    "d": "4 de 5 pernas certas até agora",
     "legs": [
      {
       "h": "19:30",
@@ -555,7 +676,9 @@
       "j": "PSV Eindhoven vence o Zwolle",
       "m": "Resultado final",
       "o": "1,10",
-      "comp": "Eredivisie"
+      "comp": "Eredivisie",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "18:45",
