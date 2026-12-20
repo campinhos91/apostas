@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T13:54:50+00:00",
+ "atualizado": "2026-12-20T16:55:14+00:00",
  "dia": "2026-12-20",
  "rotulo": "Domingo · 20 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -250,14 +250,16 @@
      "c": "t2",
      "total": "1,98",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "14:00",
        "j": "Brighton vence o Ipswich",
        "m": "Resultado final",
        "o": "1,30",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "16:30",
@@ -280,7 +282,7 @@
      "c": "t3",
      "total": "2,89",
      "e": "pendente",
-     "d": "1 de 4 pernas certas até agora",
+     "d": "2 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "11:15",
@@ -296,7 +298,9 @@
        "j": "Brighton vence o Ipswich",
        "m": "Resultado final",
        "o": "1,30",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "16:30",
@@ -12341,8 +12345,8 @@
  "estatisticas": {
   "decididos": 332,
   "ganhos": 176,
-  "pernas": 605,
-  "pernas_ok": 436,
+  "pernas": 606,
+  "pernas_ok": 437,
   "dias": 88,
   "odd_media": "1,37",
   "tipos": [
@@ -12377,8 +12381,8 @@
   ],
   "mercados": [
    {
-    "ok": 212,
-    "dec": 328,
+    "ok": 213,
+    "dec": 329,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -13327,8 +13331,8 @@
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 112,
-    "dec": 148,
+    "ok": 113,
+    "dec": 149,
     "pct": 76,
     "nome": "Odd de 1,26 a 1,45"
    },
