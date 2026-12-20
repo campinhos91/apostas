@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T23:55:00+00:00",
+ "atualizado": "2026-12-20T13:54:50+00:00",
  "dia": "2026-12-20",
  "rotulo": "Domingo · 20 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -280,14 +280,16 @@
      "c": "t3",
      "total": "2,89",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "11:15",
        "j": "NEC Nijmegen vence o ADO Den Haag",
        "m": "Resultado final",
        "o": "1,46",
-       "comp": "Eredivisie"
+       "comp": "Eredivisie",
+       "r": "ok",
+       "x": "3-0"
       },
       {
        "h": "14:00",
@@ -12339,8 +12341,8 @@
  "estatisticas": {
   "decididos": 332,
   "ganhos": 176,
-  "pernas": 604,
-  "pernas_ok": 435,
+  "pernas": 605,
+  "pernas_ok": 436,
   "dias": 88,
   "odd_media": "1,37",
   "tipos": [
@@ -12375,8 +12377,8 @@
   ],
   "mercados": [
    {
-    "ok": 211,
-    "dec": 327,
+    "ok": 212,
+    "dec": 328,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -13331,9 +13333,9 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 89,
-    "dec": 173,
-    "pct": 51,
+    "ok": 90,
+    "dec": 174,
+    "pct": 52,
     "nome": "Odd acima de 1,45"
    }
   ],

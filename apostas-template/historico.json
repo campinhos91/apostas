@@ -54,14 +54,16 @@
     "c": "t3",
     "total": "2,89",
     "e": "pendente",
-    "d": "",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "11:15",
       "j": "NEC Nijmegen vence o ADO Den Haag",
       "m": "Resultado final",
       "o": "1,46",
-      "comp": "Eredivisie"
+      "comp": "Eredivisie",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "14:00",
