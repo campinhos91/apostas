@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T23:22:12+00:00",
+ "atualizado": "2026-12-21T23:56:24+00:00",
  "dia": "2026-12-22",
  "rotulo": "Terça-feira · 22 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Benfica vence o Rio Ave (2-5)"
+   "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: Chelsea–Aston Villa (0-2) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "2 de 3 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -287,7 +287,7 @@
      "c": "t1",
      "total": "1,12",
      "e": "ganho",
-     "d": "Todas as pernas certas: Benfica vence o Rio Ave (2-5)",
+     "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "18:45",
@@ -304,8 +304,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,02",
-     "e": "perdido",
-     "d": "Falhou: Chelsea–Aston Villa (0-2) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "18:45",
@@ -340,8 +340,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,10",
-     "e": "perdido",
-     "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "18:45",
@@ -377,7 +377,7 @@
      "c": "t4",
      "total": "2,03",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:45",
@@ -515,7 +515,7 @@
      "c": "t4",
      "total": "2,41",
      "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:45",
@@ -533,7 +533,9 @@
        "j": "Athletic Bilbao vence o Betis",
        "m": "Resultado final",
        "o": "1,87",
-       "comp": "La Liga"
+       "comp": "La Liga",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "20:45",
@@ -655,7 +657,7 @@
      "c": "t4",
      "total": "2,36",
      "e": "perdido",
-     "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 0 certas, 2 por jogar",
+     "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "18:45",
@@ -663,7 +665,9 @@
        "j": "Rio Ave–Benfica",
        "m": "Mais de 1,5 golos",
        "o": "1,04",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-5"
       },
       {
        "h": "20:00",
@@ -12546,9 +12550,9 @@
  ],
  "estatisticas": {
   "decididos": 339,
-  "ganhos": 181,
-  "pernas": 612,
-  "pernas_ok": 441,
+  "ganhos": 183,
+  "pernas": 614,
+  "pernas_ok": 443,
   "dias": 90,
   "odd_media": "1,37",
   "tipos": [
@@ -12560,16 +12564,16 @@
     "pend": 1
    },
    {
-    "ok": 45,
+    "ok": 46,
     "dec": 85,
-    "pct": 53,
+    "pct": 54,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
-    "ok": 34,
+    "ok": 35,
     "dec": 83,
-    "pct": 41,
+    "pct": 42,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
@@ -12583,15 +12587,15 @@
   ],
   "mercados": [
    {
-    "ok": 217,
-    "dec": 334,
+    "ok": 218,
+    "dec": 335,
     "pct": 65,
     "nome": "Resultado final"
    },
    {
-    "ok": 33,
-    "dec": 41,
-    "pct": 80,
+    "ok": 34,
+    "dec": 42,
+    "pct": 81,
     "nome": "Mais de 1,5 golos"
    },
    {
@@ -13533,8 +13537,8 @@
   ],
   "faixas": [
    {
-    "ok": 236,
-    "dec": 285,
+    "ok": 237,
+    "dec": 286,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -13545,9 +13549,9 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 90,
-    "dec": 175,
-    "pct": 51,
+    "ok": 91,
+    "dec": 176,
+    "pct": 52,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -13560,9 +13564,9 @@
     "pend": 4
    },
    {
-    "ok": 1,
+    "ok": 3,
     "dec": 3,
-    "pct": 33,
+    "pct": 100,
     "nome": "Segunda-feira, 21 de dezembro",
     "pend": 1
    },
