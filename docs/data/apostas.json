@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-20T23:16:51+00:00",
- "dia": "2026-12-21",
- "rotulo": "Segunda-feira · 21 de dezembro de 2026",
+ "atualizado": "2026-12-21T23:22:12+00:00",
+ "dia": "2026-12-22",
+ "rotulo": "Terça-feira · 22 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,17 +14,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)"
+   "d": "Todas as pernas certas: Benfica vence o Rio Ave (2-5)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
+   "e": "perdido",
+   "d": "Falhou: Chelsea–Aston Villa (0-2) · 2 certas"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
+   "e": "perdido",
+   "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -39,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "18:45",
-     "j": "Benfica vence o Rio Ave",
+     "h": "20:45",
+     "j": "Sporting vence o Estoril",
      "m": "Resultado final",
-     "o": "1,12",
+     "o": "1,18",
      "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "1,12",
+   "total": "1,18",
    "rodape": "Uma seleção"
   },
   {
@@ -55,29 +55,22 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "18:45",
-     "j": "Benfica vence o Rio Ave",
+     "h": "20:45",
+     "j": "Sporting vence o Estoril",
      "m": "Resultado final",
-     "o": "1,12",
+     "o": "1,18",
      "comp": "Liga Portugal Betclic"
     },
     {
-     "h": "20:00",
-     "j": "Chelsea–Aston Villa",
-     "m": "Dupla hipótese: Chelsea ou empate",
-     "o": "1,29",
-     "comp": "Premier League"
-    },
-    {
-     "h": "20:45",
-     "j": "Porto vence o Famalicão",
+     "h": "18:45",
+     "j": "Braga vence o Académico Viseu",
      "m": "Resultado final",
      "o": "1,40",
      "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "2,02",
-   "rodape": "3 seleções"
+   "total": "1,65",
+   "rodape": "2 seleções"
   },
   {
    "c": "t3",
@@ -86,27 +79,27 @@
    "legs": [
     {
      "h": "18:45",
-     "j": "Benfica vence o Rio Ave",
-     "m": "Resultado final",
-     "o": "1,12",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "20:00",
-     "j": "Chelsea vence o Aston Villa",
-     "m": "Resultado final",
-     "o": "1,98",
-     "comp": "Premier League"
-    },
-    {
-     "h": "20:45",
-     "j": "Porto vence o Famalicão",
+     "j": "Braga vence o Académico Viseu",
      "m": "Resultado final",
      "o": "1,40",
      "comp": "Liga Portugal Betclic"
+    },
+    {
+     "h": "19:00",
+     "j": "CR Belouizdad vence o JS Kabylie",
+     "m": "Resultado final",
+     "o": "1,70",
+     "comp": "Primeira Liga (Argélia)"
+    },
+    {
+     "h": "20:45",
+     "j": "Sporting vence o Estoril",
+     "m": "Resultado final",
+     "o": "1,18",
+     "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "3,10",
+   "total": "2,81",
    "rodape": "3 seleções · falhar uma perde tudo"
   }
  ],
@@ -117,93 +110,82 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "18:45",
-     "d": "TER",
-     "j": "Braga vence o Académico Viseu",
-     "m": "Resultado final",
-     "o": "1,40",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "20:45",
-     "d": "TER",
-     "j": "Sporting vence o Estoril",
-     "m": "Resultado final",
-     "o": "1,18",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
      "h": "18:00",
      "d": "QUA",
      "j": "Olympiacos–AEK Atenas",
      "m": "Dupla hipótese: Olympiacos ou empate",
-     "o": "1,23",
+     "o": "1,19",
      "comp": "Superliga (Grécia)"
+    },
+    {
+     "h": "16:00",
+     "d": "SÁB",
+     "j": "Celtic vence o Motherwell",
+     "m": "Resultado final",
+     "o": "1,21",
+     "comp": "Primeira Liga (Escócia)"
+    },
+    {
+     "h": "16:00",
+     "d": "SÁB",
+     "j": "West Ham vence o Norwich",
+     "m": "Resultado final",
+     "o": "1,67",
+     "comp": "Championship"
     }
    ],
-   "total": "2,03",
-   "rodape": "3 seleções · terça e quarta"
+   "total": "2,40",
+   "rodape": "3 seleções · quarta e sábado"
   }
  ],
- "amanha": [
-  {
-   "h": "18:45",
-   "d": "TER",
-   "j": "Braga vence o Académico Viseu",
-   "m": "Resultado final",
-   "o": "1,40",
-   "comp": "Liga Portugal Betclic",
-   "n": "Braga venceu 18 de 32 jogos em casa nas últimas 2 épocas (56%, forma DVVEVD); Académico Viseu, recém-promovido, só tem 7 jogos fora na amostra, sem confrontos diretos registados"
-  },
-  {
-   "h": "20:45",
-   "d": "TER",
-   "j": "Sporting vence o Estoril",
-   "m": "Resultado final",
-   "o": "1,18",
-   "comp": "Liga Portugal Betclic",
-   "n": "Sporting venceu os 8 confrontos diretos seguidos com o Estoril e 26 de 34 jogos em casa nas últimas 2 épocas (77% no modelo); Estoril só venceu 9 de 34 jogos fora"
-  }
- ],
+ "amanha": [],
  "fora": [
   [
-   "Al-Ittihad vence o Al Shabab (2,03)",
-   "Arábia Saudita não coberta pelo modelo (epocas.py sem dados); sem forma nem confronto direto confirmados"
+   "Olympiacos vence o AEK Atenas (1,68)",
+   "modelo dá só 42% ante os cerca de 60% implícitos pela odd; preferida a dupla hipótese (mais segura) na múltipla dos próximos dias"
   ],
   [
-   "Al-Hilal vence o Al Riyadh (1,06)",
-   "Arábia Saudita não coberta pelo modelo; apesar da odd muito baixa, sem dados reais que a confirmem"
+   "Manchester City vence o Newcastle (1,78)",
+   "modelo dá só 46% de vitória fora ante os cerca de 56% implícitos; confronto direto recente irregular (1V 1E 5D para o Newcastle nos últimos 7)"
   ],
   [
-   "Universitatea Craiova vence o Otelul Galati (1,17)",
-   "Liga da Roménia não coberta pelo modelo; cobertura fraca, sem confronto direto nem forma fiável"
+   "Liverpool vence o Hull (1,47)",
+   "modelo dá só 34% ante os cerca de 68% implícitos pela odd; maior divergência entre os candidatos analisados, tratado como duvidoso apesar da odd baixa"
   ],
   [
-   "Olympiacos vence o AEK Atenas (1,85)",
-   "modelo dá só 42% ante os cerca de 54% implícitos pela odd; preferida a dupla hipótese (mais segura) no boletim dos próximos dias"
+   "Brighton vence o Fulham (1,83)",
+   "modelo dá só 42% ante os cerca de 55% implícitos; Brighton irregular fora (13V 10E 15D nas últimas 2 épocas)"
+  ],
+  [
+   "Tottenham–Bournemouth (1X2 2,08/3,40/3,05)",
+   "jogo equilibrado sem favorito claro nos dados (36%/27%/36% no modelo); sem seleção segura"
+  ],
+  [
+   "CR Belouizdad vence o JS Kabylie, usado na arriscada apesar disso",
+   "Argélia não coberta pelo modelo de épocas passadas (epocas.py devolve 'sem dados'); inclusão apoiada só na forma atual pesquisada esta execução (4º lugar, 6V 2E 1D, vitórias recentes 6-0 e 4-0 na Taça Confederação CAF) — risco mais alto que o habitual, sinalizado aqui para transparência"
   ],
   [
    "Cobertura da Betclic",
-   "betclic.pt respondeu bem (sem 403): consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Escócia, Taça do Rei de Espanha, Liga dos Campeões, Grécia, Roménia, Sérvia, Arábia Saudita, Dinamarca, Países Baixos (Taça), Áustria, Bulgária, Rep. Checa, Angola, Irlanda, Argentina e Brasil — a maioria sem jogos nos próximos dias (pausa de inverno) ou sem jogos listados; não consultadas Liga Europa, Liga Conferência, Liga das Nações, Taça de Portugal, MLS, Liga MX, Japão, Coreia do Sul, Usbequistão, Argélia e outras ligas menores"
+   "betclic.pt respondeu 403 (habitual na nuvem): usado betclic.com. Hoje e nos próximos dias há apenas 3 jogos cobertos (Liga Portugal Betclic e Argélia) mais 1 amanhã (Grécia) e alguns no fim de semana (Premier League, Championship, Escócia): La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Áustria, Taça do Rei de Espanha e Taça dos Países Baixos estão em pausa de inverno até janeiro; Liga dos Campeões, Europa e Conferência só regressam em janeiro; sem jogos nem odds encontrados em Taça de Portugal, Dinamarca (403), Roménia, Sérvia, Arábia Saudita, Brasil (liga e taças), Argentina, amigáveis de seleções, Angola, Bulgária, Geórgia, Uruguai, Peru, Chile, Honduras, Costa Rica; não consultadas as restantes ligas menores da lista (Ásia, MLS/Liga MX e ligas nórdicas fora de época)."
   ]
  ],
  "historico": [
   {
-   "dia": "2026-12-21",
-   "rotulo": "Segunda-feira · 21 de dezembro de 2026",
+   "dia": "2026-12-22",
+   "rotulo": "Terça-feira · 22 de dezembro de 2026",
    "boletins": [
     {
      "t": "Aposta simples segura",
      "c": "t1",
-     "total": "1,12",
+     "total": "1,18",
      "e": "pendente",
      "d": "",
      "legs": [
       {
-       "h": "18:45",
-       "j": "Benfica vence o Rio Ave",
+       "h": "20:45",
+       "j": "Sporting vence o Estoril",
        "m": "Resultado final",
-       "o": "1,12",
+       "o": "1,18",
        "comp": "Liga Portugal Betclic"
       }
      ]
@@ -211,27 +193,20 @@
     {
      "t": "Múltipla segura",
      "c": "t2",
-     "total": "2,02",
+     "total": "1,65",
      "e": "pendente",
      "d": "",
      "legs": [
       {
-       "h": "18:45",
-       "j": "Benfica vence o Rio Ave",
+       "h": "20:45",
+       "j": "Sporting vence o Estoril",
        "m": "Resultado final",
-       "o": "1,12",
+       "o": "1,18",
        "comp": "Liga Portugal Betclic"
       },
       {
-       "h": "20:00",
-       "j": "Chelsea–Aston Villa",
-       "m": "Dupla hipótese: Chelsea ou empate",
-       "o": "1,29",
-       "comp": "Premier League"
-      },
-      {
-       "h": "20:45",
-       "j": "Porto vence o Famalicão",
+       "h": "18:45",
+       "j": "Braga vence o Académico Viseu",
        "m": "Resultado final",
        "o": "1,40",
        "comp": "Liga Portugal Betclic"
@@ -241,29 +216,29 @@
     {
      "t": "Múltipla arriscada",
      "c": "t3",
-     "total": "3,10",
+     "total": "2,81",
      "e": "pendente",
      "d": "",
      "legs": [
       {
        "h": "18:45",
-       "j": "Benfica vence o Rio Ave",
+       "j": "Braga vence o Académico Viseu",
        "m": "Resultado final",
-       "o": "1,12",
+       "o": "1,40",
        "comp": "Liga Portugal Betclic"
       },
       {
-       "h": "20:00",
-       "j": "Chelsea vence o Aston Villa",
+       "h": "19:00",
+       "j": "CR Belouizdad vence o JS Kabylie",
        "m": "Resultado final",
-       "o": "1,98",
-       "comp": "Premier League"
+       "o": "1,70",
+       "comp": "Primeira Liga (Argélia)"
       },
       {
        "h": "20:45",
-       "j": "Porto vence o Famalicão",
+       "j": "Sporting vence o Estoril",
        "m": "Resultado final",
-       "o": "1,40",
+       "o": "1,18",
        "comp": "Liga Portugal Betclic"
       }
      ]
@@ -271,9 +246,138 @@
     {
      "t": "Múltipla dos próximos dias",
      "c": "t4",
-     "total": "2,03",
+     "total": "2,40",
      "e": "pendente",
      "d": "",
+     "legs": [
+      {
+       "h": "18:00",
+       "d": "QUA",
+       "j": "Olympiacos–AEK Atenas",
+       "m": "Dupla hipótese: Olympiacos ou empate",
+       "o": "1,19",
+       "comp": "Superliga (Grécia)"
+      },
+      {
+       "h": "16:00",
+       "d": "SÁB",
+       "j": "Celtic vence o Motherwell",
+       "m": "Resultado final",
+       "o": "1,21",
+       "comp": "Primeira Liga (Escócia)"
+      },
+      {
+       "h": "16:00",
+       "d": "SÁB",
+       "j": "West Ham vence o Norwich",
+       "m": "Resultado final",
+       "o": "1,67",
+       "comp": "Championship"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dia": "2026-12-21",
+   "rotulo": "Segunda-feira · 21 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,12",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Benfica vence o Rio Ave (2-5)",
+     "legs": [
+      {
+       "h": "18:45",
+       "j": "Benfica vence o Rio Ave",
+       "m": "Resultado final",
+       "o": "1,12",
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-5"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "2,02",
+     "e": "perdido",
+     "d": "Falhou: Chelsea–Aston Villa (0-2) · 2 certas",
+     "legs": [
+      {
+       "h": "18:45",
+       "j": "Benfica vence o Rio Ave",
+       "m": "Resultado final",
+       "o": "1,12",
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-5"
+      },
+      {
+       "h": "20:00",
+       "j": "Chelsea–Aston Villa",
+       "m": "Dupla hipótese: Chelsea ou empate",
+       "o": "1,29",
+       "comp": "Premier League",
+       "r": "no",
+       "x": "0-2"
+      },
+      {
+       "h": "20:45",
+       "j": "Porto vence o Famalicão",
+       "m": "Resultado final",
+       "o": "1,40",
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-4"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla arriscada",
+     "c": "t3",
+     "total": "3,10",
+     "e": "perdido",
+     "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 2 certas",
+     "legs": [
+      {
+       "h": "18:45",
+       "j": "Benfica vence o Rio Ave",
+       "m": "Resultado final",
+       "o": "1,12",
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-5"
+      },
+      {
+       "h": "20:00",
+       "j": "Chelsea vence o Aston Villa",
+       "m": "Resultado final",
+       "o": "1,98",
+       "comp": "Premier League",
+       "r": "no",
+       "x": "0-2"
+      },
+      {
+       "h": "20:45",
+       "j": "Porto vence o Famalicão",
+       "m": "Resultado final",
+       "o": "1,40",
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-4"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "2,03",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "18:45",
@@ -411,7 +515,7 @@
      "c": "t4",
      "total": "2,41",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:45",
@@ -419,7 +523,9 @@
        "j": "Benfica vence o Rio Ave",
        "m": "Resultado final",
        "o": "1,11",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-5"
       },
       {
        "h": "20:00",
@@ -549,7 +655,7 @@
      "c": "t4",
      "total": "2,36",
      "e": "perdido",
-     "d": "Falhou: Roma vence a Juventus (0-3) · 0 certas, 2 por jogar",
+     "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 0 certas, 2 por jogar",
      "legs": [
       {
        "h": "18:45",
@@ -565,7 +671,9 @@
        "j": "Chelsea vence o Aston Villa",
        "m": "Resultado final",
        "o": "1,92",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "0-2"
       },
       {
        "h": "20:45",
@@ -687,7 +795,7 @@
      "c": "t4",
      "total": "2,40",
      "e": "perdido",
-     "d": "Falhou: Roma vence a Juventus (0-3) · 0 certas, 2 por jogar",
+     "d": "Falhou: Roma vence a Juventus (0-3) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "19:45",
@@ -705,7 +813,9 @@
        "j": "Benfica vence o Rio Ave",
        "m": "Resultado final",
        "o": "1,10",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-5"
       },
       {
        "h": "20:45",
@@ -826,8 +936,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,08",
-     "e": "nao verificado",
-     "d": "4 de 5 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Bayern Munique vence o Werder Bremen (2-0); Manchester City vence o Hull (2-1); Barcelona vence o Real Sociedad (3-0); PSV Eindhoven vence o Zwolle (1-0); Benfica vence o Rio Ave (2-5)",
      "legs": [
       {
        "h": "19:30",
@@ -875,7 +985,9 @@
        "j": "Benfica vence o Rio Ave",
        "m": "Resultado final",
        "o": "1,11",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-5"
       }
      ]
     }
@@ -12433,46 +12545,46 @@
   }
  ],
  "estatisticas": {
-  "decididos": 335,
-  "ganhos": 179,
-  "pernas": 608,
-  "pernas_ok": 439,
-  "dias": 89,
+  "decididos": 339,
+  "ganhos": 181,
+  "pernas": 612,
+  "pernas_ok": 441,
+  "dias": 90,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 72,
-    "dec": 85,
+    "ok": 73,
+    "dec": 86,
     "pct": 85,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
     "ok": 45,
-    "dec": 84,
-    "pct": 54,
+    "dec": 85,
+    "pct": 53,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
     "ok": 34,
-    "dec": 82,
+    "dec": 83,
     "pct": 41,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
    {
-    "ok": 28,
-    "dec": 84,
-    "pct": 33,
+    "ok": 29,
+    "dec": 85,
+    "pct": 34,
     "nome": "Múltipla dos próximos dias",
     "pend": 4
    }
   ],
   "mercados": [
    {
-    "ok": 215,
-    "dec": 331,
+    "ok": 217,
+    "dec": 334,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -12745,6 +12857,12 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 0,
+    "dec": 1,
+    "pct": 0,
+    "nome": "Dupla hipótese: Chelsea ou empate"
    },
    {
     "ok": 1,
@@ -13415,21 +13533,21 @@
   ],
   "faixas": [
    {
-    "ok": 235,
-    "dec": 284,
+    "ok": 236,
+    "dec": 285,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 114,
-    "dec": 150,
+    "ok": 115,
+    "dec": 152,
     "pct": 76,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
     "ok": 90,
-    "dec": 174,
-    "pct": 52,
+    "dec": 175,
+    "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
@@ -13438,8 +13556,15 @@
     "ok": 0,
     "dec": 0,
     "pct": null,
-    "nome": "Segunda-feira, 21 de dezembro",
+    "nome": "Terça-feira, 22 de dezembro",
     "pend": 4
+   },
+   {
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
+    "nome": "Segunda-feira, 21 de dezembro",
+    "pend": 1
    },
    {
     "ok": 3,
@@ -13463,11 +13588,11 @@
     "pend": 0
    },
    {
-    "ok": 1,
-    "dec": 3,
-    "pct": 33,
+    "ok": 2,
+    "dec": 4,
+    "pct": 50,
     "nome": "Quinta-feira, 17 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,
