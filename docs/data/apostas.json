@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T23:22:54+00:00",
+ "atualizado": "2026-12-22T23:54:54+00:00",
  "dia": "2026-12-23",
  "rotulo": "Quarta-feira · 23 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Sporting vence o Estoril (3-1)"
+   "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Sporting vence o Estoril (3-1); Braga vence o Académico Viseu (3-2)"
+   "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: CR Belouizdad vence o JS Kabylie (1-1) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "2 de 3 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -291,7 +291,7 @@
      "c": "t1",
      "total": "1,18",
      "e": "ganho",
-     "d": "Todas as pernas certas: Sporting vence o Estoril (3-1)",
+     "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "20:45",
@@ -309,7 +309,7 @@
      "c": "t2",
      "total": "1,65",
      "e": "ganho",
-     "d": "Todas as pernas certas: Sporting vence o Estoril (3-1); Braga vence o Académico Viseu (3-2)",
+     "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "20:45",
@@ -335,8 +335,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,81",
-     "e": "perdido",
-     "d": "Falhou: CR Belouizdad vence o JS Kabylie (1-1) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "18:45",
@@ -372,7 +372,7 @@
      "c": "t4",
      "total": "2,40",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:00",
@@ -931,7 +931,7 @@
      "c": "t4",
      "total": "2,40",
      "e": "perdido",
-     "d": "Falhou: Roma vence a Juventus (0-3) · 1 certa, 1 por jogar",
+     "d": "Falhou: Roma vence a Juventus (0-3) · 2 certas",
      "legs": [
       {
        "h": "19:45",
@@ -959,7 +959,9 @@
        "j": "Sporting Lisboa vence o Estoril Praia",
        "m": "Resultado final",
        "o": "1,16",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-1"
       }
      ]
     }
@@ -12682,9 +12684,9 @@
  ],
  "estatisticas": {
   "decididos": 343,
-  "ganhos": 186,
-  "pernas": 617,
-  "pernas_ok": 445,
+  "ganhos": 187,
+  "pernas": 618,
+  "pernas_ok": 446,
   "dias": 91,
   "odd_media": "1,37",
   "tipos": [
@@ -12703,9 +12705,9 @@
     "pend": 1
    },
    {
-    "ok": 35,
+    "ok": 36,
     "dec": 84,
-    "pct": 42,
+    "pct": 43,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
@@ -12719,8 +12721,8 @@
   ],
   "mercados": [
    {
-    "ok": 220,
-    "dec": 338,
+    "ok": 221,
+    "dec": 339,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -13669,8 +13671,8 @@
   ],
   "faixas": [
    {
-    "ok": 238,
-    "dec": 287,
+    "ok": 239,
+    "dec": 288,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -13696,9 +13698,9 @@
     "pend": 4
    },
    {
-    "ok": 2,
+    "ok": 3,
     "dec": 3,
-    "pct": 67,
+    "pct": 100,
     "nome": "Terça-feira, 22 de dezembro",
     "pend": 1
    },
