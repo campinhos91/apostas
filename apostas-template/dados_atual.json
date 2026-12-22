@@ -1,26 +1,26 @@
 {
- "data": "Terça-feira · 22 de dezembro de 2026",
+ "data": "Quarta-feira · 23 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "ontem": [
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)"
+   "d": "Todas as pernas certas: Sporting vence o Estoril (3-1)"
   },
   {
    "t": "Múltipla segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
+   "d": "Todas as pernas certas: Sporting vence o Estoril (3-1); Braga vence o Académico Viseu (3-2)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
+   "e": "perdido",
+   "d": "Falhou: CR Belouizdad vence o JS Kabylie (1-1) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "2 de 3 pernas certas até agora"
+   "d": "Ainda sem resultados dos jogos"
   }
  ],
  "hoje": [
@@ -29,7 +29,7 @@
    "t": "Aposta simples segura",
    "risco": "baixo",
    "legs": [
-    {"h": "20:45", "j": "Sporting vence o Estoril", "m": "Resultado final", "o": "1,18", "comp": "Liga Portugal Betclic"}
+    {"h": "15:00", "d": "SÁB", "j": "Celtic vence o Motherwell", "m": "Resultado final", "o": "1,18", "comp": "Primeira Liga (Escócia)"}
    ]
   },
   {
@@ -37,8 +37,8 @@
    "t": "Múltipla segura",
    "risco": "médio",
    "legs": [
-    {"h": "20:45", "j": "Sporting vence o Estoril", "m": "Resultado final", "o": "1,18", "comp": "Liga Portugal Betclic"},
-    {"h": "18:45", "j": "Braga vence o Académico Viseu", "m": "Resultado final", "o": "1,40", "comp": "Liga Portugal Betclic"}
+    {"h": "15:00", "d": "SÁB", "j": "Celtic vence o Motherwell", "m": "Resultado final", "o": "1,18", "comp": "Primeira Liga (Escócia)"},
+    {"h": "15:00", "d": "SÁB", "j": "Brentford vence o Ipswich", "m": "Resultado final", "o": "1,63", "comp": "Premier League"}
    ]
   },
   {
@@ -47,9 +47,9 @@
    "risco": "alto",
    "extra": "falhar uma perde tudo",
    "legs": [
-    {"h": "18:45", "j": "Braga vence o Académico Viseu", "m": "Resultado final", "o": "1,40", "comp": "Liga Portugal Betclic"},
-    {"h": "19:00", "j": "CR Belouizdad vence o JS Kabylie", "m": "Resultado final", "o": "1,70", "comp": "Primeira Liga (Argélia)"},
-    {"h": "20:45", "j": "Sporting vence o Estoril", "m": "Resultado final", "o": "1,18", "comp": "Liga Portugal Betclic"}
+    {"h": "15:00", "d": "SÁB", "j": "Celtic vence o Motherwell", "m": "Resultado final", "o": "1,18", "comp": "Primeira Liga (Escócia)"},
+    {"h": "15:00", "d": "SÁB", "j": "West Ham vence o Norwich", "m": "Resultado final", "o": "1,67", "comp": "Championship"},
+    {"h": "15:00", "d": "SÁB", "j": "Brentford vence o Ipswich", "m": "Resultado final", "o": "1,63", "comp": "Premier League"}
    ]
   }
  ],
@@ -59,21 +59,19 @@
    "t": "Múltipla dos próximos dias",
    "risco": "médio",
    "legs": [
-    {"h": "18:00", "d": "QUA", "j": "Olympiacos–AEK Atenas", "m": "Dupla hipótese: Olympiacos ou empate", "o": "1,19", "comp": "Superliga (Grécia)"},
-    {"h": "16:00", "d": "SÁB", "j": "Celtic vence o Motherwell", "m": "Resultado final", "o": "1,21", "comp": "Primeira Liga (Escócia)"},
-    {"h": "16:00", "d": "SÁB", "j": "West Ham vence o Norwich", "m": "Resultado final", "o": "1,67", "comp": "Championship"}
+    {"h": "15:30", "d": "DOM", "j": "Santa Clara vence o Estrela", "m": "Resultado final", "o": "1,95", "comp": "Liga Portugal Betclic"},
+    {"h": "19:00", "d": "DOM", "j": "Arsenal vence o Crystal Palace", "m": "Resultado final", "o": "1,39", "comp": "Premier League"},
+    {"h": "20:45", "d": "SEG", "j": "Porto vence o Nacional", "m": "Resultado final", "o": "1,08", "comp": "Liga Portugal Betclic"}
    ]
   }
  ],
  "amanha": [],
  "fora": [
-  ["Olympiacos vence o AEK Atenas (1,68)", "modelo dá só 42% ante os cerca de 60% implícitos pela odd; preferida a dupla hipótese (mais segura) na múltipla dos próximos dias"],
-  ["Manchester City vence o Newcastle (1,78)", "modelo dá só 46% de vitória fora ante os cerca de 56% implícitos; confronto direto recente irregular (1V 1E 5D para o Newcastle nos últimos 7)"],
-  ["Liverpool vence o Hull (1,47)", "modelo dá só 34% ante os cerca de 68% implícitos pela odd; maior divergência entre os candidatos analisados, tratado como duvidoso apesar da odd baixa"],
-  ["Brighton vence o Fulham (1,83)", "modelo dá só 42% ante os cerca de 55% implícitos; Brighton irregular fora (13V 10E 15D nas últimas 2 épocas)"],
-  ["Tottenham–Bournemouth (1X2 2,08/3,40/3,05)", "jogo equilibrado sem favorito claro nos dados (36%/27%/36% no modelo); sem seleção segura"],
-  ["CR Belouizdad vence o JS Kabylie, usado na arriscada apesar disso", "Argélia não coberta pelo modelo de épocas passadas (epocas.py devolve 'sem dados'); inclusão apoiada só na forma atual pesquisada esta execução (4º lugar, 6V 2E 1D, vitórias recentes 6-0 e 4-0 na Taça Confederação CAF) — risco mais alto que o habitual, sinalizado aqui para transparência"],
-  ["Cobertura da Betclic", "betclic.pt respondeu 403 (habitual na nuvem): usado betclic.com. Hoje e nos próximos dias há apenas 3 jogos cobertos (Liga Portugal Betclic e Argélia) mais 1 amanhã (Grécia) e alguns no fim de semana (Premier League, Championship, Escócia): La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Áustria, Taça do Rei de Espanha e Taça dos Países Baixos estão em pausa de inverno até janeiro; Liga dos Campeões, Europa e Conferência só regressam em janeiro; sem jogos nem odds encontrados em Taça de Portugal, Dinamarca (403), Roménia, Sérvia, Arábia Saudita, Brasil (liga e taças), Argentina, amigáveis de seleções, Angola, Bulgária, Geórgia, Uruguai, Peru, Chile, Honduras, Costa Rica; não consultadas as restantes ligas menores da lista (Ásia, MLS/Liga MX e ligas nórdicas fora de época)."]
+  ["Olympiacos vence o AEK Atenas (1,76)", "modelo dá só 43% ante os ~57% implícitos pela odd; as duas equipas estão em grande forma (Olympiacos VEVVVV, AEK VVVVVE) e já tinham empatado o confronto direto mais recente, por isso tratado como duvidoso apesar de ser o único jogo de hoje; a página do jogo devolveu 403 nesta execução, sem acesso à dupla hipótese"],
+  ["Rangers vence o Kilmarnock (1,30)", "modelo dá só 61% ante os ~77% implícitos pela odd; divergência grande, preferidas seleções mais bem calibradas para os boletins"],
+  ["Wolverhampton vence o Swansea (1,49)", "modelo dá 53% ante os ~67% implícitos; gap considerável face a alternativas mais bem calibradas (Brentford, Arsenal)"],
+  ["Wiliete SC vence o Petro Luanda (Girabola, Angola)", "jogo não encontrado no Flashscore em 23 nem 24/12 para confirmar dia e hora; excluído por falta de confirmação"],
+  ["Cobertura da Betclic", "betclic.pt respondeu 403 (habitual na nuvem): usado betclic.com. Quase toda a Europa está em pausa de Natal: Liga Portugal Betclic só regressa a 27/12, Premier League/Championship/Primeira Liga da Escócia/Bélgica só a 26/12, La Liga/Serie A/Ligue 1 só a 2-4/1, Bundesliga/Eredivisie só a 8-10/1, Liga dos Campeões/Europa/Conferência só a 19-21/1; sem jogos ou com páginas vazias na Roménia, Sérvia, Áustria e Dinamarca/Bulgária (403); Argentina, Brasil, Colômbia, Uruguai, Chile e MLS sem jogos listados na Betclic; Arábia Saudita só com mercado de vencedor do campeonato, sem jogos individuais; Girabola (Angola) com 1 jogo mas não confirmado no Flashscore; as páginas de jogo individuais (dupla hipótese, golos, ambas marcam) devolveram 403 nesta execução, por isso só foi possível usar o mercado 'Resultado final', lido nas páginas de competição"]
  ],
  "provisorio": false
 }

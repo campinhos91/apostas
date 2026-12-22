@@ -1,7 +1,7 @@
 [
  {
-  "dia": "2026-12-22",
-  "rotulo": "Terça-feira · 22 de dezembro de 2026",
+  "dia": "2026-12-23",
+  "rotulo": "Quarta-feira · 23 de dezembro de 2026",
   "boletins": [
    {
     "t": "Aposta simples segura",
@@ -11,11 +11,127 @@
     "d": "",
     "legs": [
      {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Celtic vence o Motherwell",
+      "m": "Resultado final",
+      "o": "1,18",
+      "comp": "Primeira Liga (Escócia)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,92",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Celtic vence o Motherwell",
+      "m": "Resultado final",
+      "o": "1,18",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Brentford vence o Ipswich",
+      "m": "Resultado final",
+      "o": "1,63",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,21",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Celtic vence o Motherwell",
+      "m": "Resultado final",
+      "o": "1,18",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "West Ham vence o Norwich",
+      "m": "Resultado final",
+      "o": "1,67",
+      "comp": "Championship"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Brentford vence o Ipswich",
+      "m": "Resultado final",
+      "o": "1,63",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,93",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:30",
+      "d": "DOM",
+      "j": "Santa Clara vence o Estrela",
+      "m": "Resultado final",
+      "o": "1,95",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "19:00",
+      "d": "DOM",
+      "j": "Arsenal vence o Crystal Palace",
+      "m": "Resultado final",
+      "o": "1,39",
+      "comp": "Premier League"
+     },
+     {
+      "h": "20:45",
+      "d": "SEG",
+      "j": "Porto vence o Nacional",
+      "m": "Resultado final",
+      "o": "1,08",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "dia": "2026-12-22",
+  "rotulo": "Terça-feira · 22 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,18",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sporting vence o Estoril (3-1)",
+    "legs": [
+     {
       "h": "20:45",
       "j": "Sporting vence o Estoril",
       "m": "Resultado final",
       "o": "1,18",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    },
@@ -23,22 +139,26 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,65",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sporting vence o Estoril (3-1); Braga vence o Académico Viseu (3-2)",
     "legs": [
      {
       "h": "20:45",
       "j": "Sporting vence o Estoril",
       "m": "Resultado final",
       "o": "1,18",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "18:45",
       "j": "Braga vence o Académico Viseu",
       "m": "Resultado final",
       "o": "1,40",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-2"
      }
     ]
    },
@@ -46,29 +166,35 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,81",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: CR Belouizdad vence o JS Kabylie (1-1) · 2 certas",
     "legs": [
      {
       "h": "18:45",
       "j": "Braga vence o Académico Viseu",
       "m": "Resultado final",
       "o": "1,40",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-2"
      },
      {
       "h": "19:00",
       "j": "CR Belouizdad vence o JS Kabylie",
       "m": "Resultado final",
       "o": "1,70",
-      "comp": "Primeira Liga (Argélia)"
+      "comp": "Primeira Liga (Argélia)",
+      "r": "no",
+      "x": "1-1"
      },
      {
       "h": "20:45",
       "j": "Sporting vence o Estoril",
       "m": "Resultado final",
       "o": "1,18",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    },
@@ -76,8 +202,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,40",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "18:00",
@@ -214,7 +340,9 @@
       "j": "Braga vence o Académico Viseu",
       "m": "Resultado final",
       "o": "1,40",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-2"
      },
      {
       "h": "20:45",
@@ -222,7 +350,9 @@
       "j": "Sporting vence o Estoril",
       "m": "Resultado final",
       "o": "1,18",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      },
      {
       "h": "18:00",
@@ -343,8 +473,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,41",
-    "e": "nao verificado",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Benfica vence o Rio Ave (2-5); Athletic Bilbao vence o Betis (2-1); Sporting vence o Estoril (3-1)",
     "legs": [
      {
       "h": "18:45",
@@ -372,7 +502,9 @@
       "j": "Sporting vence o Estoril",
       "m": "Resultado final",
       "o": "1,16",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    }
@@ -486,7 +618,7 @@
     "c": "t4",
     "total": "2,36",
     "e": "perdido",
-    "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 1 certa, 1 por jogar",
+    "d": "Falhou: Chelsea vence o Aston Villa (0-2) · 2 certas",
     "legs": [
      {
       "h": "18:45",
@@ -514,7 +646,9 @@
       "j": "Sporting vence o Estoril",
       "m": "Resultado final",
       "o": "1,18",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    }
