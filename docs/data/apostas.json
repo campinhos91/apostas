@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T23:19:49+00:00",
+ "atualizado": "2026-12-23T23:55:03+00:00",
  "dia": "2026-12-24",
  "rotulo": "Quinta-feira · 24 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -13,23 +13,23 @@
  "ontem": [
   {
    "t": "Aposta simples segura",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "ganho",
+   "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "ganho",
+   "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 3 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -298,8 +298,8 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,18",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "ganho",
+     "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "15:00",
@@ -315,8 +315,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "1,92",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "15:00",
@@ -340,8 +340,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,21",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "ganho",
+     "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
      "legs": [
       {
        "h": "15:00",
@@ -374,7 +374,7 @@
      "c": "t4",
      "total": "2,93",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "15:30",
@@ -494,7 +494,7 @@
      "c": "t4",
      "total": "2,40",
      "e": "nao verificado",
-     "d": "2 de 3 pernas certas até agora",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:00",
@@ -502,7 +502,9 @@
        "j": "Olympiacos–AEK Atenas",
        "m": "Dupla hipótese: Olympiacos ou empate",
        "o": "1,19",
-       "comp": "Superliga (Grécia)"
+       "comp": "Superliga (Grécia)",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "16:00",
@@ -622,8 +624,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,03",
-     "e": "nao verificado",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Braga vence o Académico Viseu (3-2); Sporting vence o Estoril (3-1); Olympiacos–AEK Atenas (1-1)",
      "legs": [
       {
        "h": "18:45",
@@ -651,7 +653,9 @@
        "j": "Olympiacos–AEK Atenas",
        "m": "Dupla hipótese: Olympiacos ou empate",
        "o": "1,23",
-       "comp": "Superliga (Grécia)"
+       "comp": "Superliga (Grécia)",
+       "r": "ok",
+       "x": "1-1"
       }
      ]
     }
@@ -12805,40 +12809,40 @@
   }
  ],
  "estatisticas": {
-  "decididos": 343,
-  "ganhos": 187,
-  "pernas": 618,
-  "pernas_ok": 446,
+  "decididos": 347,
+  "ganhos": 191,
+  "pernas": 619,
+  "pernas_ok": 447,
   "dias": 92,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 74,
-    "dec": 87,
+    "ok": 75,
+    "dec": 88,
     "pct": 85,
     "nome": "Aposta simples segura",
-    "pend": 2
+    "pend": 1
    },
    {
-    "ok": 47,
-    "dec": 86,
+    "ok": 48,
+    "dec": 87,
     "pct": 55,
     "nome": "Múltipla segura",
-    "pend": 2
+    "pend": 1
    },
    {
-    "ok": 36,
-    "dec": 84,
-    "pct": 43,
+    "ok": 37,
+    "dec": 85,
+    "pct": 44,
     "nome": "Múltipla arriscada",
-    "pend": 2
+    "pend": 1
    },
    {
-    "ok": 30,
-    "dec": 86,
-    "pct": 35,
+    "ok": 31,
+    "dec": 87,
+    "pct": 36,
     "nome": "Múltipla dos próximos dias",
-    "pend": 5
+    "pend": 4
    }
   ],
   "mercados": [
@@ -13117,6 +13121,12 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Olympiacos ou empate"
    },
    {
     "ok": 0,
@@ -13793,8 +13803,8 @@
   ],
   "faixas": [
    {
-    "ok": 239,
-    "dec": 288,
+    "ok": 240,
+    "dec": 289,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -13820,11 +13830,11 @@
     "pend": 4
    },
    {
-    "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "ok": 3,
+    "dec": 3,
+    "pct": 100,
     "nome": "Quarta-feira, 23 de dezembro",
-    "pend": 4
+    "pend": 1
    },
    {
     "ok": 3,
@@ -13834,11 +13844,11 @@
     "pend": 1
    },
    {
-    "ok": 3,
-    "dec": 3,
+    "ok": 4,
+    "dec": 4,
     "pct": 100,
     "nome": "Segunda-feira, 21 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 4,

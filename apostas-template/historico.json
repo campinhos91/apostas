@@ -121,8 +121,8 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,18",
-    "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "e": "ganho",
+    "d": "Todas as pernas certas: PSV Eindhoven vence o Zwolle (1-0)",
     "legs": [
      {
       "h": "15:00",
@@ -138,8 +138,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,92",
-    "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
     "legs": [
      {
       "h": "15:00",
@@ -163,8 +163,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,21",
-    "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "e": "ganho",
+    "d": "Todas as pernas certas: NEC Nijmegen vence o ADO Den Haag (3-0); Brighton vence o Ipswich (4-0); Arsenal vence o Manchester United (3-2); PSV Eindhoven vence o Zwolle (1-0)",
     "legs": [
      {
       "h": "15:00",
@@ -197,7 +197,7 @@
     "c": "t4",
     "total": "2,93",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "15:30",
@@ -317,7 +317,7 @@
     "c": "t4",
     "total": "2,40",
     "e": "nao verificado",
-    "d": "2 de 3 pernas certas até agora",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "18:00",
@@ -325,7 +325,9 @@
       "j": "Olympiacos–AEK Atenas",
       "m": "Dupla hipótese: Olympiacos ou empate",
       "o": "1,19",
-      "comp": "Superliga (Grécia)"
+      "comp": "Superliga (Grécia)",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "16:00",
@@ -445,8 +447,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,03",
-    "e": "nao verificado",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Braga vence o Académico Viseu (3-2); Sporting vence o Estoril (3-1); Olympiacos–AEK Atenas (1-1)",
     "legs": [
      {
       "h": "18:45",
@@ -474,7 +476,9 @@
       "j": "Olympiacos–AEK Atenas",
       "m": "Dupla hipótese: Olympiacos ou empate",
       "o": "1,23",
-      "comp": "Superliga (Grécia)"
+      "comp": "Superliga (Grécia)",
+      "r": "ok",
+      "x": "1-1"
      }
     ]
    }
