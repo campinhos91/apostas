@@ -1,5 +1,128 @@
 [
  {
+  "dia": "2026-12-26",
+  "rotulo": "Sábado · 26 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,37",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "St Johnstone–Aberdeen",
+      "m": "Dupla hipótese: St Johnstone ou empate",
+      "o": "1,37",
+      "comp": "Primeira Liga (Escócia)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,14",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "Dundee–St Mirren",
+      "m": "Dupla hipótese: Dundee ou empate",
+      "o": "1,41",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "15:00",
+      "j": "St Johnstone–Aberdeen",
+      "m": "Dupla hipótese: St Johnstone ou empate",
+      "o": "1,37",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "15:00",
+      "j": "Wolves–Swansea",
+      "m": "Dupla hipótese: Wolves ou empate",
+      "o": "1,11",
+      "comp": "Championship"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,20",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "Falkirk–Dundee United",
+      "m": "Dupla hipótese: Falkirk ou empate",
+      "o": "1,46",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "15:00",
+      "j": "St Johnstone–Aberdeen",
+      "m": "Dupla hipótese: St Johnstone ou empate",
+      "o": "1,37",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "15:00",
+      "j": "Tottenham–Bournemouth",
+      "m": "Mais de 2,5 golos",
+      "o": "1,60",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "1,64",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:00",
+      "d": "DOM",
+      "j": "Crystal Palace–Arsenal",
+      "m": "Dupla hipótese: Arsenal ou empate",
+      "o": "1,08",
+      "comp": "Premier League"
+     },
+     {
+      "h": "18:00",
+      "d": "SEG",
+      "j": "Marítimo–SC Braga",
+      "m": "Mais de 1,5 golos",
+      "o": "1,22",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "19:45",
+      "d": "QUA",
+      "j": "Dundee United–Celtic",
+      "m": "Dupla hipótese: Celtic ou empate",
+      "o": "1,11",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "19:45",
+      "d": "QUA",
+      "j": "St Johnstone–Hearts",
+      "m": "Dupla hipótese: Hearts ou empate",
+      "o": "1,12",
+      "comp": "Primeira Liga (Escócia)"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-25",
   "rotulo": "Sexta-feira · 25 de dezembro de 2026",
   "boletins": [
@@ -7,8 +130,8 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,17",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "15:00",
@@ -24,8 +147,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,24",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "12:30",
@@ -57,8 +180,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,43",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "12:30",
@@ -98,8 +221,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,78",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "12:00",

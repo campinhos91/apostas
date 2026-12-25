@@ -1,7 +1,4 @@
 liga,data,casa,fora,gc,gf,o1,ox,o2
-ARG,2022-09-05,Defensa y Justicia,San Lorenzo,0,0,2.76,2.87,2.85
-ARG,2022-09-05,Godoy Cruz,Arsenal Sarandi,1,0,1.7,3.57,5.2
-ARG,2022-09-05,River Plate,Barracas Central,2,0,1.22,6.1,12.6
 ARG,2022-09-06,Atl. Tucuman,Banfield,0,0,1.86,3.17,4.68
 ARG,2022-09-08,Independiente,Aldosivi,3,0,1.62,3.6,6.11
 ARG,2022-09-09,Argentinos Jrs,Rosario Central,2,1,2.01,3.08,4.14
@@ -9858,7 +9855,6 @@ D2,2026-12-19,Wolfsburg,Bielefeld,1,1,1.8,3.66,3.85
 D2,2026-12-20,Darmstadt,Greuther Furth,2,0,2.22,3.4,2.9
 D2,2026-12-20,Hannover,Kaiserslautern,3,1,2.13,3.6,2.92
 D2,2026-12-20,Heidenheim,Braunschweig,3,2,1.77,3.88,3.74
-DNK,2022-09-05,Aarhus,Nordsjaelland,2,3,2.43,3.29,2.9
 DNK,2022-09-10,Odense,FC Copenhagen,2,1,4.69,3.86,1.7
 DNK,2022-09-11,Aalborg,Lyngby,1,1,1.9,3.74,3.72
 DNK,2022-09-11,Brondby,Randers FC,2,2,2,3.61,3.56
@@ -12303,7 +12299,6 @@ E0,2026-12-20,Brighton,Ipswich,4,0,1.3,5.53,8.72
 E0,2026-12-20,Nott'm Forest,Everton,2,1,2.14,3.3,3.41
 E0,2026-12-20,Sunderland,Crystal Palace,2,2,2.29,3.29,3.09
 E0,2026-12-21,Chelsea,Aston Villa,0,2,1.97,3.78,3.4
-E1,2022-09-05,Middlesbrough,Sunderland,1,0,1.77,3.66,4.59
 E1,2022-09-13,Blackburn,Watford,2,0,2.95,3.23,2.47
 E1,2022-09-13,Huddersfield,Wigan,1,2,2.63,3.21,2.77
 E1,2022-09-13,Hull,Stoke,0,3,2.79,3.21,2.6
@@ -16049,7 +16044,6 @@ F1,2026-12-12,Paris SG,Paris FC,2,0,1.42,4.89,6.29
 F1,2026-12-13,Lorient,Lille,2,0,2.95,3.11,2.45
 F1,2026-12-13,Lyon,Marseille,1,2,2.15,3.54,3.1
 F1,2026-12-13,Rennes,Monaco,4,2,2.35,3.55,2.76
-F2,2022-09-05,Pau FC,St Etienne,2,2,3.06,3.18,2.33
 F2,2022-09-10,Annecy,Quevilly Rouen,1,0,2.21,3.06,3.46
 F2,2022-09-10,Caen,Amiens,3,1,1.97,3.29,3.92
 F2,2022-09-10,Dijon,Sochaux,0,2,2.8,3.07,2.59
@@ -17486,7 +17480,6 @@ F2,2026-12-12,Metz,Reims,1,2,2.45,3.44,2.53
 F2,2026-12-12,Pau FC,St Etienne,3,3,4.09,3.53,1.77
 F2,2026-12-12,Red Star,Grenoble,1,0,1.59,3.78,5.01
 F2,2026-12-14,Sochaux,Montpellier,0,0,3.48,3.27,1.97
-FIN,2022-09-05,HJK,HIFK,2,1,1.17,7.04,14.01
 FIN,2022-09-11,HIFK,AC Oulu,1,6,2.85,3.49,2.33
 FIN,2022-09-11,Honka,HJK,1,2,2.7,3.04,2.7
 FIN,2022-09-11,Ilves,Inter Turku,1,1,2.78,3.35,2.43
@@ -19256,9 +19249,6 @@ G1,2026-12-20,OFI Crete,Kalamata,1,0,1.73,3.56,4.19
 G1,2026-12-20,Olympiakos,Panetolikos,4,0,1.08,8.81,19.66
 G1,2026-12-20,Panathinaikos,Iraklis,3,1,1.14,7.05,13.13
 G1,2026-12-23,Olympiakos,AEK,1,1,1.83,3.47,3.88
-I1,2022-09-05,Monza,Atalanta,0,2,5.64,4.3,1.58
-I1,2022-09-05,Salernitana,Empoli,2,2,2.27,3.43,3.21
-I1,2022-09-05,Torino,Lecce,1,0,1.73,3.7,5.11
 I1,2022-09-10,Inter,Torino,1,0,1.45,4.77,7.01
 I1,2022-09-10,Napoli,Spezia,1,0,1.26,6.27,11.33
 I1,2022-09-10,Sampdoria,Milan,1,2,6.31,4.37,1.52
@@ -28428,8 +28418,6 @@ NOR,2026-12-13,Rosenborg,KFUM Oslo,5,1,1.17,7.28,10.44
 NOR,2026-12-13,Sandefjord,Valerenga,3,0,1.85,4.01,3.33
 NOR,2026-12-13,Start,Kristiansund,1,3,3.78,4.06,1.72
 NOR,2026-12-13,Viking,HamKam,3,0,1.16,7.84,10.45
-P1,2022-09-05,Boavista,Pacos Ferreira,1,0,2.03,3.25,3.85
-P1,2022-09-05,Chaves,Rio Ave,1,1,2.51,3.08,2.95
 P1,2022-09-09,Guimaraes,Santa Clara,1,0,1.98,3.28,4.02
 P1,2022-09-10,Famalicao,Benfica,0,1,7.45,4.63,1.41
 P1,2022-09-10,Porto,Chaves,3,0,1.15,7.6,17.48
@@ -29743,8 +29731,6 @@ P1,2026-12-21,Famalicao,Porto,3,4,6.6,4.37,1.43
 P1,2026-12-21,Rio Ave,Benfica,2,5,15.88,8.74,1.11
 P1,2026-12-22,Sp Braga,Academico Viseu,3,2,1.44,4.5,6.46
 P1,2026-12-22,Sp Lisbon,Estoril,3,1,1.17,7.26,12.41
-POL,2022-09-05,Piast Gliwice,Legnica,2,1,1.8,3.36,4.6
-POL,2022-09-05,Wisla Plock,Gornik Z.,1,1,2.04,3.58,3.33
 POL,2022-09-09,Warta Poznan,Zaglebie,2,2,2.5,3.07,2.89
 POL,2022-09-09,Widzew Lodz,Cracovia,2,0,3.07,3.18,2.32
 POL,2022-09-10,Gornik Z.,Piast Gliwice,3,3,2.59,3.14,2.74
@@ -31062,8 +31048,6 @@ POL,2026-12-13,Korona Kielce,Jagiellonia,2,1,2.2,3.43,2.88
 POL,2026-12-14,Piast Gliwice,Zaglebie,3,1,1.88,3.47,3.64
 POL,2026-12-16,Jagiellonia,Pogon Szczecin,1,0,1.88,3.52,3.58
 POL,2026-12-17,Wisla Plock,Lech Poznan,1,1,3.56,3.67,1.85
-ROU,2022-09-05,FC Arges,FC Hermannstadt,0,1,2.51,2.85,3.02
-ROU,2022-09-05,Univ. Craiova,Farul Constanta,4,3,2.03,3.2,3.68
 ROU,2022-09-09,FC Botosani,UTA Arad,1,2,2.67,2.85,2.81
 ROU,2022-09-10,Chindia Targoviste,Sepsi Sf. Gheorghe,1,2,4.51,3.12,1.86
 ROU,2022-09-10,FC Hermannstadt,Petrolul,2,1,2.25,2.87,3.49
@@ -32433,7 +32417,6 @@ ROU,2026-12-19,Sepsi Sf. Gheorghe,Csikszereda M. Ciuc,4,1,1.82,3.31,3.98
 ROU,2026-12-20,Dinamo Bucuresti,FC Rapid Bucuresti,1,2,2,3.26,3.37
 ROU,2026-12-20,UTA Arad,U. Cluj,2,3,2.53,3.22,2.53
 ROU,2026-12-21,Univ. Craiova,Otelul,6,0,1.21,5.56,10.88
-RUS,2022-09-05,Torpedo Moscow,FK Rostov,0,1,5.24,3.94,1.64
 RUS,2022-09-09,Sochi,Dynamo Moscow,2,1,1.86,3.88,3.87
 RUS,2022-09-10,Akhmat Grozny,Pari NN,1,3,1.82,3.63,4.34
 RUS,2022-09-10,CSKA Moscow,Krasnodar,4,1,1.48,4.69,6.1
@@ -34341,7 +34324,6 @@ SC0,2026-12-19,Motherwell,Dundee,2,0,1.81,3.7,3.98
 SC0,2026-12-19,St Mirren,Falkirk,2,2,2.2,3.46,3.01
 SC0,2026-12-20,Aberdeen,Celtic,0,3,5.73,4.69,1.45
 SC0,2026-12-20,Rangers,Hearts,4,1,1.57,4.27,4.87
-SP1,2022-09-05,Valladolid,Almeria,1,0,2.34,3.3,3.19
 SP1,2022-09-09,Girona,Valladolid,2,1,2.27,3.2,3.46
 SP1,2022-09-10,Ath Madrid,Celta,4,1,1.65,3.81,5.76
 SP1,2022-09-10,Cadiz,Barcelona,0,4,13.05,6.27,1.24
@@ -35994,7 +35976,6 @@ SP1,2026-12-20,Getafe,Levante,1,0,2.38,3.13,3.05
 SP1,2026-12-20,La Coruna,Real Madrid,0,3,10.27,6.57,1.22
 SP1,2026-12-20,Vallecano,Malaga,3,2,1.57,4.2,5.24
 SP1,2026-12-21,Ath Bilbao,Betis,2,1,1.91,3.72,3.65
-SP2,2022-09-05,Oviedo,Levante,1,1,2.73,2.94,2.75
 SP2,2022-09-09,Las Palmas,Leganes,1,0,1.95,3.23,4.14
 SP2,2022-09-10,Burgos,Oviedo,0,0,2.84,2.84,2.77
 SP2,2022-09-10,Cartagena,Albacete,2,1,2.17,3.16,3.46
@@ -38008,10 +37989,6 @@ SP2,2026-12-20,Castellon,Granada,1,0,1.38,4.58,6.71
 SP2,2026-12-20,Sp Gijon,Leganes,3,0,1.93,3.25,3.73
 SP2,2026-12-20,Tenerife,Oviedo,0,0,2.19,3.05,3.23
 SP2,2026-12-21,Celta B,Eldense,1,3,2.55,3.24,2.54
-SWE,2022-09-05,Kalmar,Varberg,1,0,1.57,3.88,6.1
-SWE,2022-09-05,Mjallby,Goteborg,1,4,2.35,3.11,3.21
-SWE,2022-09-05,Norrkoping,Hammarby,4,1,4.2,3.8,1.8
-SWE,2022-09-05,Varnamo,Helsingborg,3,2,2.12,3.33,3.49
 SWE,2022-09-10,Degerfors,Mjallby,0,0,2.82,3.37,2.44
 SWE,2022-09-10,Sirius,Varnamo,2,3,2.1,3.42,3.43
 SWE,2022-09-11,Hammarby,Djurgarden,0,0,2.18,3.35,3.32
@@ -39048,7 +39025,6 @@ SWE,2026-11-29,Halmstad,Mjallby,2,1,1.52,4.24,5.27
 SWE,2026-11-29,Kalmar,AIK,5,0,1.88,3.75,3.47
 SWE,2026-11-29,Malmo FF,Brommapojkarna,1,1,1.42,4.68,5.94
 SWE,2026-11-29,Vasteras SK,Hammarby,1,0,8.52,5.64,1.27
-T1,2022-09-05,Galatasaray,Gaziantep,2,1,1.6,3.99,5.34
 T1,2022-09-09,Alanyaspor,Ankaragucu,2,1,1.71,3.91,4.54
 T1,2022-09-10,Karagumruk,Giresunspor,1,1,1.93,3.49,3.92
 T1,2022-09-10,Konyaspor,Hatayspor,1,0,1.72,3.85,4.62
@@ -40518,13 +40494,6 @@ T1,2026-12-20,Besiktas,Rizespor,3,0,1.36,5.1,6.49
 T1,2026-12-20,Genclerbirligi,Corum,2,1,2.63,3.28,2.48
 T1,2026-12-20,Samsunspor,Gaziantep,1,1,1.97,3.53,3.37
 T1,2026-12-21,Trabzonspor,Kocaelispor,0,1,1.44,4.49,5.89
-USA,2022-09-05,DC United,Colorado Rapids,0,0,2.26,3.72,2.88
-USA,2022-09-05,Los Angeles FC,Real Salt Lake,2,0,1.4,5.1,6.64
-USA,2022-09-05,Los Angeles Galaxy,Sporting Kansas City,2,2,1.62,4.43,4.65
-USA,2022-09-05,New England Revolution,New York City,3,0,2.01,3.73,3.41
-USA,2022-09-05,San Jose Earthquakes,Vancouver Whitecaps,2,0,2.04,3.76,3.3
-USA,2022-09-05,Seattle Sounders,Houston Dynamo,2,1,1.53,4.39,5.63
-USA,2022-09-05,Toronto FC,CF Montreal,3,4,2.2,3.7,2.99
 USA,2022-09-08,New York City,FC Cincinnati,1,1,1.66,4.12,4.62
 USA,2022-09-10,CF Montreal,Columbus Crew,2,2,1.98,3.54,3.67
 USA,2022-09-10,Charlotte,New York City,1,0,2.31,3.37,3.04
