@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T23:19:35+00:00",
+ "atualizado": "2026-12-26T23:55:03+00:00",
  "dia": "2026-12-27",
  "rotulo": "Domingo · 27 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -13,18 +13,18 @@
  "ontem": [
   {
    "t": "Aposta simples segura",
-   "e": "perdido",
-   "d": "Falhou: St Johnstone–Aberdeen (2-3) · 0 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Ipswich–Brentford (0-0)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: St Johnstone–Aberdeen (2-3) · 2 certas"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Falkirk–Dundee United (0-1); St Johnstone–Aberdeen (2-3); Tottenham–Bournemouth (1-0) · 0 certas"
+   "d": "Falhou: Sheffield United–Middlesbrough (1-0); West Ham–Norwich City (1-1) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -332,8 +332,8 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,37",
-     "e": "perdido",
-     "d": "Falhou: St Johnstone–Aberdeen (2-3) · 0 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Ipswich–Brentford (0-0)",
      "legs": [
       {
        "h": "15:00",
@@ -350,8 +350,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,14",
-     "e": "perdido",
-     "d": "Falhou: St Johnstone–Aberdeen (2-3) · 2 certas",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)",
      "legs": [
       {
        "h": "15:00",
@@ -488,8 +488,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,24",
-     "e": "nao verificado",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)",
      "legs": [
       {
        "h": "12:30",
@@ -517,7 +517,9 @@
        "j": "Newcastle–Manchester City",
        "m": "Dupla hipótese: Manchester City ou empate",
        "o": "1,23",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "1-2"
       }
      ]
     },
@@ -13282,26 +13284,26 @@
   }
  ],
  "estatisticas": {
-  "decididos": 356,
-  "ganhos": 192,
-  "pernas": 632,
-  "pernas_ok": 452,
+  "decididos": 357,
+  "ganhos": 195,
+  "pernas": 633,
+  "pernas_ok": 453,
   "dias": 95,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 76,
+    "ok": 77,
     "dec": 91,
-    "pct": 84,
+    "pct": 85,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
-    "ok": 48,
-    "dec": 89,
-    "pct": 54,
+    "ok": 50,
+    "dec": 90,
+    "pct": 56,
     "nome": "Múltipla segura",
-    "pend": 2
+    "pend": 1
    },
    {
     "ok": 37,
@@ -13377,6 +13379,12 @@
     "ok": 3,
     "dec": 4,
     "pct": 75,
+    "nome": "Dupla hipótese: Manchester City ou empate"
+   },
+   {
+    "ok": 3,
+    "dec": 4,
+    "pct": 75,
     "nome": "Dupla hipótese: Sporting ou empate"
    },
    {
@@ -13396,12 +13404,6 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Dortmund ou empate"
-   },
-   {
-    "ok": 2,
-    "dec": 3,
-    "pct": 67,
-    "nome": "Dupla hipótese: Manchester City ou empate"
    },
    {
     "ok": 2,
@@ -14288,8 +14290,8 @@
   ],
   "faixas": [
    {
-    "ok": 243,
-    "dec": 293,
+    "ok": 244,
+    "dec": 294,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -14315,18 +14317,18 @@
     "pend": 4
    },
    {
-    "ok": 0,
+    "ok": 2,
     "dec": 3,
-    "pct": 0,
+    "pct": 67,
     "nome": "Sábado, 26 de dezembro",
     "pend": 1
    },
    {
-    "ok": 1,
-    "dec": 2,
-    "pct": 50,
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
     "nome": "Sexta-feira, 25 de dezembro",
-    "pend": 2
+    "pend": 1
    },
    {
     "ok": 0,

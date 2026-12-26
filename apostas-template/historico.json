@@ -122,8 +122,8 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,37",
-    "e": "perdido",
-    "d": "Falhou: St Johnstone–Aberdeen (2-3) · 0 certas",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Ipswich–Brentford (0-0)",
     "legs": [
      {
       "h": "15:00",
@@ -140,8 +140,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,14",
-    "e": "perdido",
-    "d": "Falhou: St Johnstone–Aberdeen (2-3) · 2 certas",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)",
     "legs": [
      {
       "h": "15:00",
@@ -278,8 +278,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,24",
-    "e": "nao verificado",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)",
     "legs": [
      {
       "h": "12:30",
@@ -307,7 +307,9 @@
       "j": "Newcastle–Manchester City",
       "m": "Dupla hipótese: Manchester City ou empate",
       "o": "1,23",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-2"
      }
     ]
    },
