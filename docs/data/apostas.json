@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T16:55:07+00:00",
+ "atualizado": "2026-12-26T19:55:25+00:00",
  "dia": "2026-12-26",
  "rotulo": "Sábado · 26 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -13,18 +13,18 @@
  "ontem": [
   {
    "t": "Aposta simples segura",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Ipswich–Brentford (0-0)"
   },
   {
    "t": "Múltipla segura",
    "e": "nao verificado",
-   "d": "1 de 3 pernas certas até agora"
+   "d": "2 de 3 pernas certas até agora"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Sheffield United–Middlesbrough (1-0) · 0 certas, 3 por jogar"
+   "d": "Falhou: Sheffield United–Middlesbrough (1-0); West Ham–Norwich City (1-1) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -234,15 +234,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,37",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: St Johnstone–Aberdeen (2-3) · 0 certas",
      "legs": [
       {
        "h": "15:00",
        "j": "St Johnstone–Aberdeen",
        "m": "Dupla hipótese: St Johnstone ou empate",
        "o": "1,37",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "2-3"
       }
      ]
     },
@@ -250,29 +252,35 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,14",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: St Johnstone–Aberdeen (2-3) · 2 certas",
      "legs": [
       {
        "h": "15:00",
        "j": "Dundee–St Mirren",
        "m": "Dupla hipótese: Dundee ou empate",
        "o": "1,41",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "ok",
+       "x": "3-2"
       },
       {
        "h": "15:00",
        "j": "St Johnstone–Aberdeen",
        "m": "Dupla hipótese: St Johnstone ou empate",
        "o": "1,37",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "2-3"
       },
       {
        "h": "15:00",
        "j": "Wolves–Swansea",
        "m": "Dupla hipótese: Wolves ou empate",
        "o": "1,11",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "2-2"
       }
      ]
     },
@@ -280,29 +288,35 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,20",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Falkirk–Dundee United (0-1); St Johnstone–Aberdeen (2-3); Tottenham–Bournemouth (1-0) · 0 certas",
      "legs": [
       {
        "h": "15:00",
        "j": "Falkirk–Dundee United",
        "m": "Dupla hipótese: Falkirk ou empate",
        "o": "1,46",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "0-1"
       },
       {
        "h": "15:00",
        "j": "St Johnstone–Aberdeen",
        "m": "Dupla hipótese: St Johnstone ou empate",
        "o": "1,37",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "2-3"
       },
       {
        "h": "15:00",
        "j": "Tottenham–Bournemouth",
        "m": "Mais de 2,5 golos",
        "o": "1,60",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "1-0"
       }
      ]
     },
@@ -357,8 +371,8 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,17",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Ipswich–Brentford (0-0)",
      "legs": [
       {
        "h": "15:00",
@@ -366,7 +380,9 @@
        "j": "Ipswich–Brentford",
        "m": "Dupla hipótese: Brentford ou empate",
        "o": "1,17",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "0-0"
       }
      ]
     },
@@ -375,7 +391,7 @@
      "c": "t2",
      "total": "2,24",
      "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "d": "2 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "12:30",
@@ -393,7 +409,9 @@
        "j": "Ipswich–Brentford",
        "m": "Dupla hipótese: Brentford ou empate",
        "o": "1,17",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "0-0"
       },
       {
        "h": "20:00",
@@ -410,7 +428,7 @@
      "c": "t3",
      "total": "3,43",
      "e": "perdido",
-     "d": "Falhou: Sheffield United–Middlesbrough (1-0) · 0 certas, 3 por jogar",
+     "d": "Falhou: Sheffield United–Middlesbrough (1-0); West Ham–Norwich City (1-1) · 2 certas",
      "legs": [
       {
        "h": "12:30",
@@ -428,7 +446,9 @@
        "j": "QPR–Bristol City",
        "m": "Dupla hipótese: QPR ou empate",
        "o": "1,15",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "15:00",
@@ -436,7 +456,9 @@
        "j": "West Ham–Norwich City",
        "m": "Mais de 2,5 golos",
        "o": "1,49",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "15:00",
@@ -444,7 +466,9 @@
        "j": "Ipswich–Brentford",
        "m": "Dupla hipótese: Brentford ou empate",
        "o": "1,17",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "0-0"
       }
      ]
     },
@@ -507,8 +531,8 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,18",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "perdido",
+     "d": "Falhou: Celtic vence o Motherwell (1-1) · 0 certas",
      "legs": [
       {
        "h": "15:00",
@@ -516,7 +540,9 @@
        "j": "Celtic vence o Motherwell",
        "m": "Resultado final",
        "o": "1,18",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-1"
       }
      ]
     },
@@ -524,8 +550,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "1,90",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "perdido",
+     "d": "Falhou: Celtic vence o Motherwell (1-1); Brentford vence o Ipswich (0-0) · 0 certas",
      "legs": [
       {
        "h": "15:00",
@@ -533,7 +559,9 @@
        "j": "Celtic vence o Motherwell",
        "m": "Resultado final",
        "o": "1,18",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "15:00",
@@ -541,7 +569,9 @@
        "j": "Brentford vence o Ipswich",
        "m": "Resultado final",
        "o": "1,61",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "0-0"
       }
      ]
     },
@@ -549,8 +579,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,21",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "perdido",
+     "d": "Falhou: Celtic vence o Motherwell (1-1); Brentford vence o Ipswich (0-0); West Ham vence o Norwich (1-1) · 0 certas",
      "legs": [
       {
        "h": "15:00",
@@ -558,7 +588,9 @@
        "j": "Celtic vence o Motherwell",
        "m": "Resultado final",
        "o": "1,18",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "15:00",
@@ -566,7 +598,9 @@
        "j": "Brentford vence o Ipswich",
        "m": "Resultado final",
        "o": "1,61",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "0-0"
       },
       {
        "h": "15:00",
@@ -574,7 +608,9 @@
        "j": "West Ham vence o Norwich",
        "m": "Resultado final",
        "o": "1,69",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "1-1"
       }
      ]
     },
@@ -630,7 +666,9 @@
        "j": "Celtic vence o Motherwell",
        "m": "Resultado final",
        "o": "1,18",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-1"
       }
      ]
     },
@@ -647,7 +685,9 @@
        "j": "Celtic vence o Motherwell",
        "m": "Resultado final",
        "o": "1,18",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "15:00",
@@ -655,7 +695,9 @@
        "j": "Brentford vence o Ipswich",
        "m": "Resultado final",
        "o": "1,63",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "0-0"
       }
      ]
     },
@@ -672,7 +714,9 @@
        "j": "Celtic vence o Motherwell",
        "m": "Resultado final",
        "o": "1,18",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "15:00",
@@ -680,7 +724,9 @@
        "j": "West Ham vence o Norwich",
        "m": "Resultado final",
        "o": "1,67",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "15:00",
@@ -688,7 +734,9 @@
        "j": "Brentford vence o Ipswich",
        "m": "Resultado final",
        "o": "1,63",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "0-0"
       }
      ]
     },
@@ -816,8 +864,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,40",
-     "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Celtic vence o Motherwell (1-1); West Ham vence o Norwich (1-1) · 1 certa",
      "legs": [
       {
        "h": "18:00",
@@ -835,7 +883,9 @@
        "j": "Celtic vence o Motherwell",
        "m": "Resultado final",
        "o": "1,21",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "16:00",
@@ -843,7 +893,9 @@
        "j": "West Ham vence o Norwich",
        "m": "Resultado final",
        "o": "1,67",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "1-1"
       }
      ]
     }
@@ -13132,46 +13184,46 @@
   }
  ],
  "estatisticas": {
-  "decididos": 348,
-  "ganhos": 191,
-  "pernas": 621,
-  "pernas_ok": 448,
+  "decididos": 356,
+  "ganhos": 192,
+  "pernas": 632,
+  "pernas_ok": 452,
   "dias": 94,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 75,
-    "dec": 88,
-    "pct": 85,
+    "ok": 76,
+    "dec": 91,
+    "pct": 84,
     "nome": "Aposta simples segura",
-    "pend": 3
+    "pend": 0
    },
    {
     "ok": 48,
-    "dec": 87,
-    "pct": 55,
+    "dec": 89,
+    "pct": 54,
     "nome": "Múltipla segura",
-    "pend": 3
+    "pend": 1
    },
    {
     "ok": 37,
-    "dec": 86,
-    "pct": 43,
+    "dec": 88,
+    "pct": 42,
     "nome": "Múltipla arriscada",
-    "pend": 2
+    "pend": 0
    },
    {
     "ok": 31,
-    "dec": 87,
-    "pct": 36,
+    "dec": 88,
+    "pct": 35,
     "nome": "Múltipla dos próximos dias",
-    "pend": 6
+    "pend": 5
    }
   ],
   "mercados": [
    {
     "ok": 221,
-    "dec": 339,
+    "dec": 342,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -13180,6 +13232,12 @@
     "dec": 42,
     "pct": 81,
     "nome": "Mais de 1,5 golos"
+   },
+   {
+    "ok": 2,
+    "dec": 7,
+    "pct": 29,
+    "nome": "Mais de 2,5 golos"
    },
    {
     "ok": 5,
@@ -13198,12 +13256,6 @@
     "dec": 6,
     "pct": 83,
     "nome": "Dupla hipótese: Juventus ou empate"
-   },
-   {
-    "ok": 2,
-    "dec": 5,
-    "pct": 40,
-    "nome": "Mais de 2,5 golos"
    },
    {
     "ok": 3,
@@ -13296,10 +13348,34 @@
     "nome": "Dupla hipótese: Benfica ou empate"
    },
    {
+    "ok": 0,
+    "dec": 2,
+    "pct": 0,
+    "nome": "Dupla hipótese: St Johnstone ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
+    "nome": "Dupla hipótese: Falkirk ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Brentford ou empate"
+   },
+   {
     "ok": 2,
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Sheffield United ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: QPR ou empate"
    },
    {
     "ok": 2,
@@ -13455,6 +13531,18 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
+    "nome": "Dupla hipótese: Dundee ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Wolves ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
     "nome": "Dupla hipótese: Olympiacos ou empate"
    },
    {
@@ -13554,18 +13642,6 @@
     "nome": "Dupla hipótese: Empate ou Houston Dynamo"
    },
    {
-    "ok": 0,
-    "dec": 1,
-    "pct": 0,
-    "nome": "Dupla hipótese: St Johnstone ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
-    "nome": "Dupla hipótese: Falkirk ou empate"
-   },
-   {
     "ok": 1,
     "dec": 1,
     "pct": 100,
@@ -13648,12 +13724,6 @@
     "dec": 1,
     "pct": 100,
     "nome": "Dupla hipótese: Vancouver Whitecaps ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
-    "nome": "Dupla hipótese: Brentford ou empate"
    },
    {
     "ok": 0,
@@ -13905,12 +13975,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: QPR ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Famalicão ou empate"
    },
    {
@@ -14126,45 +14190,45 @@
   ],
   "faixas": [
    {
-    "ok": 240,
-    "dec": 289,
+    "ok": 243,
+    "dec": 293,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 116,
-    "dec": 153,
-    "pct": 76,
+    "ok": 117,
+    "dec": 155,
+    "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
     "ok": 92,
-    "dec": 179,
-    "pct": 51,
+    "dec": 184,
+    "pct": 50,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
     "ok": 0,
-    "dec": 0,
-    "pct": null,
-    "nome": "Sábado, 26 de dezembro",
-    "pend": 4
-   },
-   {
-    "ok": 0,
-    "dec": 1,
+    "dec": 3,
     "pct": 0,
+    "nome": "Sábado, 26 de dezembro",
+    "pend": 1
+   },
+   {
+    "ok": 1,
+    "dec": 2,
+    "pct": 50,
     "nome": "Sexta-feira, 25 de dezembro",
-    "pend": 3
+    "pend": 2
    },
    {
     "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "dec": 3,
+    "pct": 0,
     "nome": "Quinta-feira, 24 de dezembro",
-    "pend": 4
+    "pend": 1
    },
    {
     "ok": 3,
@@ -14175,10 +14239,10 @@
    },
    {
     "ok": 3,
-    "dec": 3,
-    "pct": 100,
+    "dec": 4,
+    "pct": 75,
     "nome": "Terça-feira, 22 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 4,
