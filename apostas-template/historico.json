@@ -148,7 +148,7 @@
     "c": "t2",
     "total": "2,24",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "12:30",
@@ -156,7 +156,9 @@
       "j": "Sheffield United–Middlesbrough",
       "m": "Dupla hipótese: Sheffield United ou empate",
       "o": "1,56",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "15:00",
@@ -180,8 +182,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,43",
-    "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "e": "perdido",
+    "d": "Falhou: Sheffield United–Middlesbrough (1-0) · 0 certas, 3 por jogar",
     "legs": [
      {
       "h": "12:30",
@@ -189,7 +191,9 @@
       "j": "Sheffield United–Middlesbrough",
       "m": "Mais de 2,5 golos",
       "o": "1,71",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "no",
+      "x": "1-0"
      },
      {
       "h": "15:00",

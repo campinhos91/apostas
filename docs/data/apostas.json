@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T23:18:21+00:00",
+ "atualizado": "2026-12-26T16:55:07+00:00",
  "dia": "2026-12-26",
  "rotulo": "Sábado · 26 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -19,12 +19,12 @@
   {
    "t": "Múltipla segura",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 3 pernas certas até agora"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "perdido",
+   "d": "Falhou: Sheffield United–Middlesbrough (1-0) · 0 certas, 3 por jogar"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -375,7 +375,7 @@
      "c": "t2",
      "total": "2,24",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "12:30",
@@ -383,7 +383,9 @@
        "j": "Sheffield United–Middlesbrough",
        "m": "Dupla hipótese: Sheffield United ou empate",
        "o": "1,56",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "15:00",
@@ -407,8 +409,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,43",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "perdido",
+     "d": "Falhou: Sheffield United–Middlesbrough (1-0) · 0 certas, 3 por jogar",
      "legs": [
       {
        "h": "12:30",
@@ -416,7 +418,9 @@
        "j": "Sheffield United–Middlesbrough",
        "m": "Mais de 2,5 golos",
        "o": "1,71",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "1-0"
       },
       {
        "h": "15:00",
@@ -13128,10 +13132,10 @@
   }
  ],
  "estatisticas": {
-  "decididos": 347,
+  "decididos": 348,
   "ganhos": 191,
-  "pernas": 619,
-  "pernas_ok": 447,
+  "pernas": 621,
+  "pernas_ok": 448,
   "dias": 94,
   "odd_media": "1,37",
   "tipos": [
@@ -13151,10 +13155,10 @@
    },
    {
     "ok": 37,
-    "dec": 85,
-    "pct": 44,
+    "dec": 86,
+    "pct": 43,
     "nome": "Múltipla arriscada",
-    "pend": 3
+    "pend": 2
    },
    {
     "ok": 31,
@@ -13196,6 +13200,12 @@
     "nome": "Dupla hipótese: Juventus ou empate"
    },
    {
+    "ok": 2,
+    "dec": 5,
+    "pct": 40,
+    "nome": "Mais de 2,5 golos"
+   },
+   {
     "ok": 3,
     "dec": 5,
     "pct": 60,
@@ -13212,12 +13222,6 @@
     "dec": 5,
     "pct": 80,
     "nome": "Dupla hipótese: Atalanta ou empate"
-   },
-   {
-    "ok": 2,
-    "dec": 4,
-    "pct": 50,
-    "nome": "Mais de 2,5 golos"
    },
    {
     "ok": 3,
@@ -13290,6 +13294,12 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Benfica ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Sheffield United ou empate"
    },
    {
     "ok": 2,
@@ -13997,12 +14007,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: Sheffield United ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Lille ou empate"
    },
    {
@@ -14134,8 +14138,8 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 91,
-    "dec": 177,
+    "ok": 92,
+    "dec": 179,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
@@ -14150,10 +14154,10 @@
    },
    {
     "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "dec": 1,
+    "pct": 0,
     "nome": "Sexta-feira, 25 de dezembro",
-    "pend": 4
+    "pend": 3
    },
    {
     "ok": 0,
