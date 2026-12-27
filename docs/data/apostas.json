@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T16:55:11+00:00",
+ "atualizado": "2026-12-27T19:55:16+00:00",
  "dia": "2026-12-27",
  "rotulo": "Domingo · 27 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -217,15 +217,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,20",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Santa Clara–Estrela Amadora (4-0)",
      "legs": [
       {
        "h": "15:30",
        "j": "Santa Clara–Estrela Amadora",
        "m": "Dupla hipótese: Santa Clara ou empate",
        "o": "1,20",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "4-0"
       }
      ]
     },
@@ -233,8 +235,8 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "1,71",
-     "e": "pendente",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Hearts–Hibernian (1-0); Coventry–Chelsea (1-3); Manchester United–Nottingham Forest (2-0)",
      "legs": [
       {
        "h": "12:00",
@@ -259,7 +261,9 @@
        "j": "Manchester United–Nottingham Forest",
        "m": "Dupla hipótese: Manchester United ou empate",
        "o": "1,29",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-0"
       }
      ]
     },
@@ -585,7 +589,7 @@
      "c": "t4",
      "total": "2,78",
      "e": "nao verificado",
-     "d": "1 de 5 pernas certas até agora",
+     "d": "3 de 5 pernas certas até agora",
      "legs": [
       {
        "h": "12:00",
@@ -603,7 +607,9 @@
        "j": "Santa Clara–Estrela Amadora",
        "m": "Dupla hipótese: Santa Clara ou empate",
        "o": "1,22",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "16:30",
@@ -611,7 +617,9 @@
        "j": "Manchester United–Nottingham Forest",
        "m": "Dupla hipótese: Manchester United ou empate",
        "o": "1,26",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "2-0"
       },
       {
        "h": "18:45",
@@ -729,7 +737,7 @@
      "c": "t4",
      "total": "2,61",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "15:30",
@@ -737,7 +745,9 @@
        "j": "Santa Clara–Estrela",
        "m": "Dupla hipótese: Santa Clara ou empate",
        "o": "1,22",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "18:45",
@@ -863,7 +873,9 @@
        "j": "Santa Clara vence o Estrela",
        "m": "Resultado final",
        "o": "1,95",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "4-0"
       },
       {
        "h": "19:00",
@@ -13294,26 +13306,26 @@
   }
  ],
  "estatisticas": {
-  "decididos": 357,
-  "ganhos": 195,
-  "pernas": 637,
-  "pernas_ok": 457,
+  "decididos": 359,
+  "ganhos": 197,
+  "pernas": 641,
+  "pernas_ok": 461,
   "dias": 95,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 77,
-    "dec": 91,
+    "ok": 78,
+    "dec": 92,
     "pct": 85,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
-    "ok": 50,
-    "dec": 90,
+    "ok": 51,
+    "dec": 91,
     "pct": 56,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 37,
@@ -13332,8 +13344,8 @@
   ],
   "mercados": [
    {
-    "ok": 222,
-    "dec": 343,
+    "ok": 223,
+    "dec": 344,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -13464,10 +13476,22 @@
     "nome": "Dupla hipótese: Benfica ou empate"
    },
    {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Santa Clara ou empate"
+   },
+   {
     "ok": 1,
     "dec": 2,
     "pct": 50,
     "nome": "Dupla hipótese: Chelsea ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Manchester United ou empate"
    },
    {
     "ok": 0,
@@ -14157,12 +14181,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: Manchester United ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Lyon ou empate"
    },
    {
@@ -14300,31 +14318,31 @@
   ],
   "faixas": [
    {
-    "ok": 246,
-    "dec": 296,
+    "ok": 248,
+    "dec": 298,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 117,
-    "dec": 155,
-    "pct": 75,
+    "ok": 118,
+    "dec": 156,
+    "pct": 76,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 94,
-    "dec": 186,
+    "ok": 95,
+    "dec": 187,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
-    "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
     "nome": "Domingo, 27 de dezembro",
-    "pend": 4
+    "pend": 2
    },
    {
     "ok": 2,

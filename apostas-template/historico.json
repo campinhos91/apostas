@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,20",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Santa Clara–Estrela Amadora (4-0)",
     "legs": [
      {
       "h": "15:30",
       "j": "Santa Clara–Estrela Amadora",
       "m": "Dupla hipótese: Santa Clara ou empate",
       "o": "1,20",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      }
     ]
    },
@@ -23,8 +25,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,71",
-    "e": "pendente",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Hearts–Hibernian (1-0); Coventry–Chelsea (1-3); Manchester United–Nottingham Forest (2-0)",
     "legs": [
      {
       "h": "12:00",
@@ -49,7 +51,9 @@
       "j": "Manchester United–Nottingham Forest",
       "m": "Dupla hipótese: Manchester United ou empate",
       "o": "1,29",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      }
     ]
    },
@@ -375,7 +379,7 @@
     "c": "t4",
     "total": "2,78",
     "e": "nao verificado",
-    "d": "1 de 5 pernas certas até agora",
+    "d": "3 de 5 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
@@ -393,7 +397,9 @@
       "j": "Santa Clara–Estrela Amadora",
       "m": "Dupla hipótese: Santa Clara ou empate",
       "o": "1,22",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      },
      {
       "h": "16:30",
@@ -401,7 +407,9 @@
       "j": "Manchester United–Nottingham Forest",
       "m": "Dupla hipótese: Manchester United ou empate",
       "o": "1,26",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      },
      {
       "h": "18:45",
@@ -519,7 +527,7 @@
     "c": "t4",
     "total": "2,61",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "15:30",
@@ -527,7 +535,9 @@
       "j": "Santa Clara–Estrela",
       "m": "Dupla hipótese: Santa Clara ou empate",
       "o": "1,22",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      },
      {
       "h": "18:45",
@@ -653,7 +663,9 @@
       "j": "Santa Clara vence o Estrela",
       "m": "Resultado final",
       "o": "1,95",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "4-0"
      },
      {
       "h": "19:00",
