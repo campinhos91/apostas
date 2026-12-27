@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-27T19:55:16+00:00",
- "dia": "2026-12-27",
- "rotulo": "Domingo · 27 de dezembro de 2026",
+ "atualizado": "2026-12-27T23:24:30+00:00",
+ "dia": "2026-12-28",
+ "rotulo": "Segunda-feira · 28 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,17 +14,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Ipswich–Brentford (0-0)"
+   "d": "Todas as pernas certas: Santa Clara–Estrela Amadora (4-0)"
   },
   {
    "t": "Múltipla segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)"
+   "d": "Todas as pernas certas: Hearts–Hibernian (1-0); Coventry–Chelsea (1-3); Manchester United–Nottingham Forest (2-0)"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Falkirk–Dundee United (0-1); St Johnstone–Aberdeen (2-3); Tottenham–Bournemouth (1-0) · 0 certas"
+   "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -39,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "15:30",
-     "j": "Santa Clara–Estrela Amadora",
-     "m": "Dupla hipótese: Santa Clara ou empate",
-     "o": "1,20",
+     "h": "18:00",
+     "j": "Marítimo–SC Braga",
+     "m": "Dupla hipótese: SC Braga ou empate",
+     "o": "1,16",
      "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "1,20",
+   "total": "1,16",
    "rodape": "Uma seleção"
   },
   {
@@ -55,29 +55,22 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "12:00",
-     "j": "Hearts–Hibernian",
-     "m": "Dupla hipótese: Hearts ou empate",
-     "o": "1,14",
-     "comp": "Primeira Liga (Escócia)"
+     "h": "18:00",
+     "j": "Marítimo–SC Braga",
+     "m": "Mais de 1,5 golos",
+     "o": "1,22",
+     "comp": "Liga Portugal Betclic"
     },
     {
-     "h": "14:00",
-     "j": "Coventry–Chelsea",
-     "m": "Dupla hipótese: Chelsea ou empate",
-     "o": "1,16",
-     "comp": "Premier League"
-    },
-    {
-     "h": "16:30",
-     "j": "Manchester United–Nottingham Forest",
-     "m": "Dupla hipótese: Manchester United ou empate",
-     "o": "1,29",
-     "comp": "Premier League"
+     "h": "18:45",
+     "j": "Gil Vicente–Arouca",
+     "m": "Dupla hipótese: Gil Vicente ou empate",
+     "o": "1,25",
+     "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "1,71",
-   "rodape": "3 seleções"
+   "total": "1,53",
+   "rodape": "2 seleções"
   },
   {
    "c": "t3",
@@ -85,28 +78,28 @@
    "risco": "alto",
    "legs": [
     {
-     "h": "12:00",
-     "j": "Hearts vence o Hibernian",
+     "h": "18:00",
+     "j": "SC Braga vence o Marítimo",
      "m": "Resultado final",
-     "o": "1,51",
-     "comp": "Primeira Liga (Escócia)"
+     "o": "1,67",
+     "comp": "Liga Portugal Betclic"
     },
     {
-     "h": "14:00",
-     "j": "Coventry–Chelsea",
-     "m": "Mais de 2,5 golos",
-     "o": "1,46",
-     "comp": "Premier League"
+     "h": "18:45",
+     "j": "Gil Vicente–Arouca",
+     "m": "Dupla hipótese: Gil Vicente ou empate",
+     "o": "1,25",
+     "comp": "Liga Portugal Betclic"
     },
     {
-     "h": "19:00",
-     "j": "Arsenal vence o Crystal Palace",
-     "m": "Resultado final",
-     "o": "1,35",
-     "comp": "Premier League"
+     "h": "20:45",
+     "j": "FC Porto–Nacional",
+     "m": "Dupla hipótese: FC Porto ou empate",
+     "o": "1,01",
+     "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "2,98",
+   "total": "2,11",
    "rodape": "3 seleções · falhar uma perde tudo"
   }
  ],
@@ -117,98 +110,219 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "18:00",
-     "d": "SEG",
-     "j": "SC Braga vence o Marítimo",
-     "m": "Resultado final",
-     "o": "1,62",
+     "h": "18:45",
+     "d": "TER",
+     "j": "Casa Pia–Famalicão",
+     "m": "Dupla hipótese: Famalicão ou empate",
+     "o": "1,32",
      "comp": "Liga Portugal Betclic"
     },
     {
-     "h": "19:45",
-     "d": "TER",
-     "j": "Middlesbrough vence o Bolton",
-     "m": "Resultado final",
-     "o": "1,32",
-     "comp": "Championship"
+     "h": "19:30",
+     "d": "QUA",
+     "j": "Manchester United–Sunderland",
+     "m": "Dupla hipótese: Manchester United ou empate",
+     "o": "1,13",
+     "comp": "Premier League"
     },
     {
      "h": "19:45",
      "d": "QUA",
      "j": "Celtic vence o Dundee United",
      "m": "Resultado final",
-     "o": "1,36",
+     "o": "1,37",
      "comp": "Primeira Liga (Escócia)"
     }
    ],
-   "total": "2,91",
-   "rodape": "3 seleções · segunda, terça e quarta"
+   "total": "2,04",
+   "rodape": "3 seleções · terça e quarta"
   }
  ],
  "amanha": [
   {
-   "h": "18:00",
-   "d": "SEG",
-   "j": "SC Braga vence o Marítimo",
+   "h": "18:45",
+   "d": "TER",
+   "j": "Casa Pia vence o Famalicão",
    "m": "Resultado final",
-   "o": "1,62",
+   "o": "2,30",
    "comp": "Liga Portugal Betclic",
-   "n": "Marítimo em casa só tem 1V-1E-5D nas últimas 2 épocas (forma DDDDDE); Braga fora venceu 15 de 35 jogos e é o modelo mais alinhado com a odd (58% vs 62% implícito)"
+   "n": "Dupla hipótese Famalicão/empate (75% no modelo) bate bem com a odd implícita (76%); confronto direto muito equilibrado (2V-2E-4D para o Casa Pia)"
   },
   {
-   "h": "18:45",
-   "d": "SEG",
-   "j": "Gil Vicente vence o Arouca",
+   "h": "19:30",
+   "d": "TER",
+   "j": "Tottenham vence o Brighton",
    "m": "Resultado final",
-   "o": "2,05",
-   "comp": "Liga Portugal Betclic",
-   "n": "Confronto direto muito equilibrado (0V-5E-2D), mas Gil Vicente em casa tem melhor registo (14V-7E-14D) e o modelo (43%) bate perto do que a odd implica (49%)"
+   "o": "2,63",
+   "comp": "Premier League",
+   "n": "Tottenham em casa só tem 8V-11E-18D nas últimas 2 épocas (forma VVEEDD); modelo dá 43% ao Brighton fora, muito perto do que a odd implica (41%)"
   },
   {
    "h": "20:45",
-   "d": "SEG",
-   "j": "FC Porto vence o CD Nacional",
+   "d": "TER",
+   "j": "Benfica vence o Sporting",
    "m": "Resultado final",
-   "o": "1,09",
+   "o": "1,68",
    "comp": "Liga Portugal Betclic",
-   "n": "Porto em casa é avassalador (26V-6E-1D) e o Nacional péssimo fora (7V-7E-19D), mas o modelo (73%) fica bem abaixo da odd implícita (92%) — divergência grande e recorrente em jogos muito desequilibrados"
+   "n": "Benfica em casa avassalador (23V-9E-1D), mas modelo dá só 43% à vitória caseira ante 60% implícito pela odd — divergência grande num clássico, confronto direto muito equilibrado (2V-4E-2D)"
+  },
+  {
+   "h": "19:45",
+   "d": "TER",
+   "j": "Middlesbrough vence o Bolton",
+   "m": "Resultado final",
+   "o": "1,33",
+   "comp": "Championship",
+   "n": "Middlesbrough em casa muito forte (25V-12E-8D, forma VDEVVV), mas modelo (60%) fica bem abaixo do que a odd implica (75%) — mesmo padrão de divergência de outros favoritos esmagadores desta execução"
   }
  ],
  "fora": [
   [
-   "Casa Pia–Famalicão, Famalicão vence (2,23)",
-   "modelo dá 47% (perto do que a odd implica, 45%), mas Famalicão fora só marca 1,1 golos/jogo e o confronto direto é muito equilibrado (2V-2E-4D)"
+   "FC Porto vence o Nacional (1,09)",
+   "modelo dá 73% ante 92% implícito pela odd — divergência grande e recorrente em favoritos esmagadores; preferiu-se a dupla hipótese (1,01) nos boletins de hoje"
   ],
   [
-   "Everton–Manchester City, City vence (1,58)",
-   "Everton empata muito em casa (13E em 37 jogos) e o confronto direto recente é equilibrado (0V-3E-5D para o Everton); preferiram-se seleções de outros jogos com odd total mais controlada"
+   "Rangers vence o Dundee (1,10)",
+   "modelo dá 73% ante ~91% implícito — mesma divergência grande já identificada noutras execuções"
   ],
   [
-   "Rangers–Dundee, Rangers vence (1,10)",
-   "modelo dá 73% ante os ~91% implícitos pela odd; mesma divergência grande em favoritos esmagadores já identificada noutras execuções (caso do FC Porto)"
+   "Kilmarnock vence o Falkirk (1,84)",
+   "modelo dá só 33% ao Kilmarnock em casa (menos do que os 40% do próprio Falkirk fora), claramente contraditório com o favoritismo implícito pela odd (54%)"
   ],
   [
-   "Watford–Wolves, Wolves vence (1,42)",
-   "amostra do Wolves fora pequena (só 11 jogos nos dados) e modelo (49%) bem abaixo dos ~70% implícitos pela odd"
+   "Aberdeen vence o Motherwell (1,98)",
+   "modelo dá 32% ante 50% implícito pela odd — divergência grande"
   ],
   [
-   "Fulham–Arsenal, Arsenal vence (1,41)",
-   "boa seleção (modelo 56% vs 71% implícito, gap moderado), mas ficou de fora da múltipla dos próximos dias para manter a odd total controlada"
+   "West Bromwich vence o Preston (1,32)",
+   "modelo dá 55% ante 76% implícito pela odd — divergência grande em mais um favorito esmagador"
   ],
   [
-   "St Johnstone–Hearts, Hearts vence (1,48)",
-   "seleção válida (modelo 56%), mas trocada por Middlesbrough–Bolton para a múltipla dos próximos dias passar dos 30% mínimos de probabilidade histórica (epocas.py --boletim)"
+   "Everton–Manchester City, City vence (1,59)",
+   "modelo dá 51% ante 63% implícito pela odd; Everton tem bom registo de empates em casa (13E em 37 jogos)"
+  ],
+  [
+   "Coventry–Brentford, Brentford vence (1,72)",
+   "modelo dá 54% ante 58% implícito pela odd (alinhamento razoável), mas trocada pela dupla hipótese do Manchester United para reforçar a probabilidade histórica da múltipla dos próximos dias (epocas.py --boletim)"
   ],
   [
    "Hull–Leeds",
-   "fixture reportada de forma inconsistente entre fontes (Hull não joga na Premier League esta época); excluída por precaução"
+   "amostra do Hull em casa muito pequena (8 jogos, confronto direto 0 jogos) e fixture já sinalizada em execuções anteriores como inconsistente entre fontes; excluída por precaução"
   ],
   [
    "Cobertura da Betclic",
-   "betclic.pt respondeu bem à maioria dos pedidos; betclic.com não foi necessário. As páginas de jogo da Fulham-Arsenal, Marítimo-Braga e St Johnstone-Hearts deram 403 ao pedir os mercados extra (dupla hipótese/golos/ambas marcam), por isso essas seleções da múltipla dos próximos dias e da previsão usaram só 'Resultado final'. La Liga, Serie A, Ligue 1 só regressam a 2/1, Bundesliga e Eredivisie a 8/1 e as três taças europeias a meados de janeiro — fora do alcance desta execução. Taça de Portugal sem jogos na página. Não consultadas: Brasil, Argentina, Chile, Arábia Saudita (fora da janela de datas usada), Grécia, Sérvia, Roménia e as restantes ligas secundárias."
+   "betclic.pt respondeu com 403 às primeiras tentativas (típico a partir da nuvem) mas recuperou com novas tentativas; betclic.com não foi necessário. La Liga, Serie A e Ligue 1 só regressam a 2/1, Bundesliga e Eredivisie a 8/1; Liga dos Campeões, Liga Europa e Liga Conferência em pausa (só mercado de vencedor da competição, sem jogos). Taça de Portugal sem jogos listados na página. Arábia Saudita tem jogos a 31/12 e 1/1 mas sem dados históricos fiáveis no epocas.py, por isso não entrou. Argentina, Brasil, Áustria, Roménia, Sérvia, Dinamarca e Grécia não mostraram jogos dentro da janela usada nas páginas consultadas."
   ]
  ],
  "historico": [
+  {
+   "dia": "2026-12-28",
+   "rotulo": "Segunda-feira · 28 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,16",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "18:00",
+       "j": "Marítimo–SC Braga",
+       "m": "Dupla hipótese: SC Braga ou empate",
+       "o": "1,16",
+       "comp": "Liga Portugal Betclic"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "1,53",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "18:00",
+       "j": "Marítimo–SC Braga",
+       "m": "Mais de 1,5 golos",
+       "o": "1,22",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "18:45",
+       "j": "Gil Vicente–Arouca",
+       "m": "Dupla hipótese: Gil Vicente ou empate",
+       "o": "1,25",
+       "comp": "Liga Portugal Betclic"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla arriscada",
+     "c": "t3",
+     "total": "2,11",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "18:00",
+       "j": "SC Braga vence o Marítimo",
+       "m": "Resultado final",
+       "o": "1,67",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "18:45",
+       "j": "Gil Vicente–Arouca",
+       "m": "Dupla hipótese: Gil Vicente ou empate",
+       "o": "1,25",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "20:45",
+       "j": "FC Porto–Nacional",
+       "m": "Dupla hipótese: FC Porto ou empate",
+       "o": "1,01",
+       "comp": "Liga Portugal Betclic"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "2,04",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "18:45",
+       "d": "TER",
+       "j": "Casa Pia–Famalicão",
+       "m": "Dupla hipótese: Famalicão ou empate",
+       "o": "1,32",
+       "comp": "Liga Portugal Betclic"
+      },
+      {
+       "h": "19:30",
+       "d": "QUA",
+       "j": "Manchester United–Sunderland",
+       "m": "Dupla hipótese: Manchester United ou empate",
+       "o": "1,13",
+       "comp": "Premier League"
+      },
+      {
+       "h": "19:45",
+       "d": "QUA",
+       "j": "Celtic vence o Dundee United",
+       "m": "Resultado final",
+       "o": "1,37",
+       "comp": "Primeira Liga (Escócia)"
+      }
+     ]
+    }
+   ]
+  },
   {
    "dia": "2026-12-27",
    "rotulo": "Domingo · 27 de dezembro de 2026",
@@ -271,8 +385,8 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,98",
-     "e": "pendente",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 2 certas",
      "legs": [
       {
        "h": "12:00",
@@ -297,7 +411,9 @@
        "j": "Arsenal vence o Crystal Palace",
        "m": "Resultado final",
        "o": "1,35",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "1-1"
       }
      ]
     },
@@ -305,8 +421,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,91",
-     "e": "pendente",
-     "d": "",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "18:00",
@@ -864,8 +980,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,93",
-     "e": "nao verificado",
-     "d": "1 de 3 pernas certas até agora",
+     "e": "perdido",
+     "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "15:30",
@@ -883,7 +999,9 @@
        "j": "Arsenal vence o Crystal Palace",
        "m": "Resultado final",
        "o": "1,39",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "no",
+       "x": "1-1"
       },
       {
        "h": "20:45",
@@ -13306,11 +13424,11 @@
   }
  ],
  "estatisticas": {
-  "decididos": 359,
+  "decididos": 361,
   "ganhos": 197,
-  "pernas": 641,
+  "pernas": 642,
   "pernas_ok": 461,
-  "dias": 95,
+  "dias": 96,
   "odd_media": "1,37",
   "tipos": [
    {
@@ -13318,25 +13436,25 @@
     "dec": 92,
     "pct": 85,
     "nome": "Aposta simples segura",
-    "pend": 0
+    "pend": 1
    },
    {
     "ok": 51,
     "dec": 91,
     "pct": 56,
     "nome": "Múltipla segura",
-    "pend": 0
+    "pend": 1
    },
    {
     "ok": 37,
-    "dec": 88,
+    "dec": 89,
     "pct": 42,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
    {
     "ok": 31,
-    "dec": 88,
+    "dec": 89,
     "pct": 35,
     "nome": "Múltipla dos próximos dias",
     "pend": 6
@@ -13345,7 +13463,7 @@
   "mercados": [
    {
     "ok": 223,
-    "dec": 344,
+    "dec": 345,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -14325,8 +14443,8 @@
    },
    {
     "ok": 118,
-    "dec": 156,
-    "pct": 76,
+    "dec": 157,
+    "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
@@ -14338,11 +14456,18 @@
   ],
   "por_dia": [
    {
+    "ok": 0,
+    "dec": 0,
+    "pct": null,
+    "nome": "Segunda-feira, 28 de dezembro",
+    "pend": 4
+   },
+   {
     "ok": 2,
-    "dec": 2,
-    "pct": 100,
+    "dec": 3,
+    "pct": 67,
     "nome": "Domingo, 27 de dezembro",
-    "pend": 2
+    "pend": 1
    },
    {
     "ok": 2,
@@ -14367,10 +14492,10 @@
    },
    {
     "ok": 3,
-    "dec": 3,
-    "pct": 100,
+    "dec": 4,
+    "pct": 75,
     "nome": "Quarta-feira, 23 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,

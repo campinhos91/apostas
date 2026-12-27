@@ -1,5 +1,113 @@
 [
  {
+  "dia": "2026-12-28",
+  "rotulo": "Segunda-feira · 28 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,16",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:00",
+      "j": "Marítimo–SC Braga",
+      "m": "Dupla hipótese: SC Braga ou empate",
+      "o": "1,16",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,53",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:00",
+      "j": "Marítimo–SC Braga",
+      "m": "Mais de 1,5 golos",
+      "o": "1,22",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "18:45",
+      "j": "Gil Vicente–Arouca",
+      "m": "Dupla hipótese: Gil Vicente ou empate",
+      "o": "1,25",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,11",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:00",
+      "j": "SC Braga vence o Marítimo",
+      "m": "Resultado final",
+      "o": "1,67",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "18:45",
+      "j": "Gil Vicente–Arouca",
+      "m": "Dupla hipótese: Gil Vicente ou empate",
+      "o": "1,25",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "20:45",
+      "j": "FC Porto–Nacional",
+      "m": "Dupla hipótese: FC Porto ou empate",
+      "o": "1,01",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,04",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:45",
+      "d": "TER",
+      "j": "Casa Pia–Famalicão",
+      "m": "Dupla hipótese: Famalicão ou empate",
+      "o": "1,32",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "19:30",
+      "d": "QUA",
+      "j": "Manchester United–Sunderland",
+      "m": "Dupla hipótese: Manchester United ou empate",
+      "o": "1,13",
+      "comp": "Premier League"
+     },
+     {
+      "h": "19:45",
+      "d": "QUA",
+      "j": "Celtic vence o Dundee United",
+      "m": "Resultado final",
+      "o": "1,37",
+      "comp": "Primeira Liga (Escócia)"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-27",
   "rotulo": "Domingo · 27 de dezembro de 2026",
   "boletins": [
@@ -61,8 +169,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,98",
-    "e": "pendente",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 2 certas",
     "legs": [
      {
       "h": "12:00",
@@ -87,7 +195,9 @@
       "j": "Arsenal vence o Crystal Palace",
       "m": "Resultado final",
       "o": "1,35",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "no",
+      "x": "1-1"
      }
     ]
    },
@@ -95,8 +205,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,91",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "18:00",
@@ -654,8 +764,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,93",
-    "e": "nao verificado",
-    "d": "1 de 3 pernas certas até agora",
+    "e": "perdido",
+    "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 1 certa, 1 por jogar",
     "legs": [
      {
       "h": "15:30",
@@ -673,7 +783,9 @@
       "j": "Arsenal vence o Crystal Palace",
       "m": "Resultado final",
       "o": "1,39",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "no",
+      "x": "1-1"
      },
      {
       "h": "20:45",
