@@ -24,21 +24,25 @@
     "c": "t2",
     "total": "1,71",
     "e": "pendente",
-    "d": "",
+    "d": "2 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
       "j": "Hearts–Hibernian",
       "m": "Dupla hipótese: Hearts ou empate",
       "o": "1,14",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "14:00",
       "j": "Coventry–Chelsea",
       "m": "Dupla hipótese: Chelsea ou empate",
       "o": "1,16",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-3"
      },
      {
       "h": "16:30",
@@ -54,21 +58,25 @@
     "c": "t3",
     "total": "2,98",
     "e": "pendente",
-    "d": "",
+    "d": "2 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
       "j": "Hearts vence o Hibernian",
       "m": "Resultado final",
       "o": "1,51",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "14:00",
       "j": "Coventry–Chelsea",
       "m": "Mais de 2,5 golos",
       "o": "1,46",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-3"
      },
      {
       "h": "19:00",
@@ -367,7 +375,7 @@
     "c": "t4",
     "total": "2,78",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 5 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
@@ -375,7 +383,9 @@
       "j": "Hearts–Hibernian",
       "m": "Dupla hipótese: Hearts ou empate",
       "o": "1,13",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "15:30",
