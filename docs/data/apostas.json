@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:24:30+00:00",
+ "atualizado": "2026-12-27T23:54:55+00:00",
  "dia": "2026-12-28",
  "rotulo": "Segunda-feira · 28 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Santa Clara–Estrela Amadora (4-0)"
+   "d": "Todas as pernas certas: Ipswich–Brentford (0-0)"
   },
   {
    "t": "Múltipla segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Hearts–Hibernian (1-0); Coventry–Chelsea (1-3); Manchester United–Nottingham Forest (2-0)"
+   "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 2 certas"
+   "d": "Falhou: Falkirk–Dundee United (0-1); St Johnstone–Aberdeen (2-3); Tottenham–Bournemouth (1-0) · 0 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 4 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -332,7 +332,7 @@
      "c": "t1",
      "total": "1,20",
      "e": "ganho",
-     "d": "Todas as pernas certas: Santa Clara–Estrela Amadora (4-0)",
+     "d": "Todas as pernas certas: Ipswich–Brentford (0-0)",
      "legs": [
       {
        "h": "15:30",
@@ -350,7 +350,7 @@
      "c": "t2",
      "total": "1,71",
      "e": "ganho",
-     "d": "Todas as pernas certas: Hearts–Hibernian (1-0); Coventry–Chelsea (1-3); Manchester United–Nottingham Forest (2-0)",
+     "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)",
      "legs": [
       {
        "h": "12:00",
@@ -422,7 +422,7 @@
      "c": "t4",
      "total": "2,91",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "18:00",
@@ -551,7 +551,7 @@
      "c": "t4",
      "total": "1,64",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "19:00",
@@ -559,7 +559,9 @@
        "j": "Crystal Palace–Arsenal",
        "m": "Dupla hipótese: Arsenal ou empate",
        "o": "1,08",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "18:00",
@@ -13426,8 +13428,8 @@
  "estatisticas": {
   "decididos": 361,
   "ganhos": 197,
-  "pernas": 642,
-  "pernas_ok": 461,
+  "pernas": 643,
+  "pernas_ok": 462,
   "dias": 96,
   "odd_media": "1,37",
   "tipos": [
@@ -13480,16 +13482,16 @@
     "nome": "Mais de 2,5 golos"
    },
    {
+    "ok": 6,
+    "dec": 7,
+    "pct": 86,
+    "nome": "Dupla hipótese: Arsenal ou empate"
+   },
+   {
     "ok": 5,
     "dec": 7,
     "pct": 71,
     "nome": "Ambas marcam"
-   },
-   {
-    "ok": 5,
-    "dec": 6,
-    "pct": 83,
-    "nome": "Dupla hipótese: Arsenal ou empate"
    },
    {
     "ok": 5,
@@ -14436,8 +14438,8 @@
   ],
   "faixas": [
    {
-    "ok": 248,
-    "dec": 298,
+    "ok": 249,
+    "dec": 299,
     "pct": 83,
     "nome": "Odd até 1,25"
    },

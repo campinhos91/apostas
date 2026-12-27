@@ -116,7 +116,7 @@
     "c": "t1",
     "total": "1,20",
     "e": "ganho",
-    "d": "Todas as pernas certas: Santa Clara–Estrela Amadora (4-0)",
+    "d": "Todas as pernas certas: Ipswich–Brentford (0-0)",
     "legs": [
      {
       "h": "15:30",
@@ -134,7 +134,7 @@
     "c": "t2",
     "total": "1,71",
     "e": "ganho",
-    "d": "Todas as pernas certas: Hearts–Hibernian (1-0); Coventry–Chelsea (1-3); Manchester United–Nottingham Forest (2-0)",
+    "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)",
     "legs": [
      {
       "h": "12:00",
@@ -206,7 +206,7 @@
     "c": "t4",
     "total": "2,91",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "18:00",
@@ -335,7 +335,7 @@
     "c": "t4",
     "total": "1,64",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 4 pernas certas até agora",
     "legs": [
      {
       "h": "19:00",
@@ -343,7 +343,9 @@
       "j": "Crystal Palace–Arsenal",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,08",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "18:00",
