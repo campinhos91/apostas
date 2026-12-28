@@ -1,5 +1,135 @@
 [
  {
+  "dia": "2026-12-29",
+  "rotulo": "Terça-feira · 29 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,16",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "20:45",
+      "j": "Benfica–Sporting",
+      "m": "Dupla hipótese: Benfica ou empate",
+      "o": "1,16",
+      "comp": "Liga Portugal Betclic"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "1,83",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:00",
+      "j": "Wrexham–Blackburn",
+      "m": "Dupla hipótese: Wrexham ou empate",
+      "o": "1,17",
+      "comp": "Championship"
+     },
+     {
+      "h": "18:45",
+      "j": "Casa Pia–Famalicão",
+      "m": "Dupla hipótese: Famalicão ou empate",
+      "o": "1,36",
+      "comp": "Liga Portugal Betclic"
+     },
+     {
+      "h": "20:15",
+      "j": "Everton–Manchester City",
+      "m": "Dupla hipótese: Manchester City ou empate",
+      "o": "1,15",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,06",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "18:00",
+      "j": "Wrexham–Blackburn",
+      "m": "Dupla hipótese: Wrexham ou empate",
+      "o": "1,17",
+      "comp": "Championship"
+     },
+     {
+      "h": "19:30",
+      "j": "Tottenham–Brighton",
+      "m": "Dupla hipótese: Brighton ou empate",
+      "o": "1,37",
+      "comp": "Premier League"
+     },
+     {
+      "h": "19:45",
+      "j": "Norwich–Charlton",
+      "m": "Dupla hipótese: Norwich ou empate",
+      "o": "1,12",
+      "comp": "Championship"
+     },
+     {
+      "h": "20:15",
+      "j": "Everton–Manchester City",
+      "m": "Dupla hipótese: Manchester City ou empate",
+      "o": "1,15",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "1,60",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "19:30",
+      "d": "QUA",
+      "j": "Fulham–Arsenal",
+      "m": "Dupla hipótese: Arsenal ou empate",
+      "o": "1,10",
+      "comp": "Premier League"
+     },
+     {
+      "h": "19:30",
+      "d": "QUA",
+      "j": "Manchester United–Sunderland",
+      "m": "Dupla hipótese: Manchester United ou empate",
+      "o": "1,13",
+      "comp": "Premier League"
+     },
+     {
+      "h": "19:45",
+      "d": "QUA",
+      "j": "Dundee United–Celtic",
+      "m": "Dupla hipótese: Celtic ou empate",
+      "o": "1,13",
+      "comp": "Primeira Liga (Escócia)"
+     },
+     {
+      "h": "20:15",
+      "d": "QUA",
+      "j": "Ipswich–Chelsea",
+      "m": "Dupla hipótese: Chelsea ou empate",
+      "o": "1,14",
+      "comp": "Premier League"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-28",
   "rotulo": "Segunda-feira · 28 de dezembro de 2026",
   "boletins": [
@@ -25,8 +155,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,53",
-    "e": "pendente",
-    "d": "1 de 2 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)",
     "legs": [
      {
       "h": "18:00",
@@ -42,7 +172,9 @@
       "j": "Gil Vicente–Arouca",
       "m": "Dupla hipótese: Gil Vicente ou empate",
       "o": "1,25",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "1-1"
      }
     ]
    },
@@ -50,8 +182,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,11",
-    "e": "pendente",
-    "d": "1 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)",
     "legs": [
      {
       "h": "18:00",
@@ -67,14 +199,18 @@
       "j": "Gil Vicente–Arouca",
       "m": "Dupla hipótese: Gil Vicente ou empate",
       "o": "1,25",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "20:45",
       "j": "FC Porto–Nacional",
       "m": "Dupla hipótese: FC Porto ou empate",
       "o": "1,01",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    },
@@ -82,8 +218,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,04",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "18:45",
@@ -501,7 +637,7 @@
     "c": "t4",
     "total": "2,78",
     "e": "nao verificado",
-    "d": "3 de 5 pernas certas até agora",
+    "d": "4 de 5 pernas certas até agora",
     "legs": [
      {
       "h": "12:00",
@@ -539,7 +675,9 @@
       "j": "Gil Vicente–Arouca",
       "m": "Dupla hipótese: Gil Vicente ou empate",
       "o": "1,24",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "18:45",
@@ -649,7 +787,7 @@
     "c": "t4",
     "total": "2,61",
     "e": "nao verificado",
-    "d": "1 de 3 pernas certas até agora",
+    "d": "2 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "15:30",
@@ -667,7 +805,9 @@
       "j": "Gil Vicente–Arouca",
       "m": "Dupla hipótese: Arouca ou empate",
       "o": "1,63",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "1-1"
      },
      {
       "h": "18:45",
@@ -777,7 +917,7 @@
     "c": "t4",
     "total": "2,93",
     "e": "perdido",
-    "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 1 certa, 1 por jogar",
+    "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 2 certas",
     "legs": [
      {
       "h": "15:30",
@@ -805,7 +945,9 @@
       "j": "Porto vence o Nacional",
       "m": "Resultado final",
       "o": "1,08",
-      "comp": "Liga Portugal Betclic"
+      "comp": "Liga Portugal Betclic",
+      "r": "ok",
+      "x": "3-1"
      }
     ]
    }

@@ -1,175 +1,52 @@
 {
- "data": "Segunda-feira · 28 de dezembro de 2026",
+ "data": "Terça-feira · 29 de dezembro de 2026",
  "titulo": "Apostas de hoje",
+ "provisorio": false,
  "ontem": [
-  {
-   "t": "Aposta simples segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Ipswich–Brentford (0-0)"
-  },
-  {
-   "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Sheffield United–Middlesbrough (1-0); Ipswich–Brentford (0-0); Newcastle–Manchester City (1-2)"
-  },
-  {
-   "t": "Múltipla arriscada",
-   "e": "perdido",
-   "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 2 certas"
-  },
-  {
-   "t": "Múltipla dos próximos dias",
-   "e": "nao verificado",
-   "d": "1 de 3 pernas certas até agora"
-  }
+  {"t": "Aposta simples segura", "e": "ganho", "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)"},
+  {"t": "Múltipla segura", "e": "ganho", "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)"},
+  {"t": "Múltipla arriscada", "e": "ganho", "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)"},
+  {"t": "Múltipla dos próximos dias", "e": "nao verificado", "d": "Ainda sem resultados dos jogos"}
  ],
  "hoje": [
-  {
-   "c": "t1",
-   "t": "Aposta simples segura",
-   "risco": "baixo",
-   "legs": [
-    {
-     "h": "18:00",
-     "j": "Marítimo–SC Braga",
-     "m": "Dupla hipótese: SC Braga ou empate",
-     "o": "1,16",
-     "comp": "Liga Portugal Betclic"
-    }
-   ]
-  },
-  {
-   "c": "t2",
-   "t": "Múltipla segura",
-   "risco": "médio",
-   "legs": [
-    {
-     "h": "18:00",
-     "j": "Marítimo–SC Braga",
-     "m": "Mais de 1,5 golos",
-     "o": "1,22",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "18:45",
-     "j": "Gil Vicente–Arouca",
-     "m": "Dupla hipótese: Gil Vicente ou empate",
-     "o": "1,25",
-     "comp": "Liga Portugal Betclic"
-    }
-   ]
-  },
-  {
-   "c": "t3",
-   "t": "Múltipla arriscada",
-   "risco": "alto",
-   "extra": "falhar uma perde tudo",
-   "legs": [
-    {
-     "h": "18:00",
-     "j": "SC Braga vence o Marítimo",
-     "m": "Resultado final",
-     "o": "1,67",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "18:45",
-     "j": "Gil Vicente–Arouca",
-     "m": "Dupla hipótese: Gil Vicente ou empate",
-     "o": "1,25",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "20:45",
-     "j": "FC Porto–Nacional",
-     "m": "Dupla hipótese: FC Porto ou empate",
-     "o": "1,01",
-     "comp": "Liga Portugal Betclic"
-    }
-   ]
-  }
+  {"c": "t1", "t": "Aposta simples segura", "risco": "baixo", "legs": [
+    {"h": "20:45", "j": "Benfica–Sporting", "m": "Dupla hipótese: Benfica ou empate", "o": "1,16", "comp": "Liga Portugal Betclic"}
+  ]},
+  {"c": "t2", "t": "Múltipla segura", "risco": "médio", "legs": [
+    {"h": "18:00", "j": "Wrexham–Blackburn", "m": "Dupla hipótese: Wrexham ou empate", "o": "1,17", "comp": "Championship"},
+    {"h": "18:45", "j": "Casa Pia–Famalicão", "m": "Dupla hipótese: Famalicão ou empate", "o": "1,36", "comp": "Liga Portugal Betclic"},
+    {"h": "20:15", "j": "Everton–Manchester City", "m": "Dupla hipótese: Manchester City ou empate", "o": "1,15", "comp": "Premier League"}
+  ]},
+  {"c": "t3", "t": "Múltipla arriscada", "risco": "alto", "extra": "falhar uma perde tudo", "legs": [
+    {"h": "18:00", "j": "Wrexham–Blackburn", "m": "Dupla hipótese: Wrexham ou empate", "o": "1,17", "comp": "Championship"},
+    {"h": "19:30", "j": "Tottenham–Brighton", "m": "Dupla hipótese: Brighton ou empate", "o": "1,37", "comp": "Premier League"},
+    {"h": "19:45", "j": "Norwich–Charlton", "m": "Dupla hipótese: Norwich ou empate", "o": "1,12", "comp": "Championship"},
+    {"h": "20:15", "j": "Everton–Manchester City", "m": "Dupla hipótese: Manchester City ou empate", "o": "1,15", "comp": "Premier League"}
+  ]}
  ],
  "proximos": [
-  {
-   "c": "t4",
-   "t": "Múltipla dos próximos dias",
-   "risco": "médio",
-   "legs": [
-    {
-     "h": "18:45",
-     "d": "TER",
-     "j": "Casa Pia–Famalicão",
-     "m": "Dupla hipótese: Famalicão ou empate",
-     "o": "1,32",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "19:30",
-     "d": "QUA",
-     "j": "Manchester United–Sunderland",
-     "m": "Dupla hipótese: Manchester United ou empate",
-     "o": "1,13",
-     "comp": "Premier League"
-    },
-    {
-     "h": "19:45",
-     "d": "QUA",
-     "j": "Celtic vence o Dundee United",
-     "m": "Resultado final",
-     "o": "1,37",
-     "comp": "Primeira Liga (Escócia)"
-    }
-   ]
-  }
+  {"c": "t4", "t": "Múltipla dos próximos dias", "risco": "médio", "legs": [
+    {"h": "19:30", "d": "QUA", "j": "Fulham–Arsenal", "m": "Dupla hipótese: Arsenal ou empate", "o": "1,10", "comp": "Premier League"},
+    {"h": "19:30", "d": "QUA", "j": "Manchester United–Sunderland", "m": "Dupla hipótese: Manchester United ou empate", "o": "1,13", "comp": "Premier League"},
+    {"h": "19:45", "d": "QUA", "j": "Dundee United–Celtic", "m": "Dupla hipótese: Celtic ou empate", "o": "1,13", "comp": "Primeira Liga (Escócia)"},
+    {"h": "20:15", "d": "QUA", "j": "Ipswich–Chelsea", "m": "Dupla hipótese: Chelsea ou empate", "o": "1,14", "comp": "Premier League"}
+  ]}
  ],
  "amanha": [
-  {
-   "h": "18:45",
-   "d": "TER",
-   "j": "Casa Pia vence o Famalicão",
-   "m": "Resultado final",
-   "o": "2,30",
-   "comp": "Liga Portugal Betclic",
-   "n": "Dupla hipótese Famalicão/empate (75% no modelo) bate bem com a odd implícita (76%); confronto direto muito equilibrado (2V-2E-4D para o Casa Pia)"
-  },
-  {
-   "h": "19:30",
-   "d": "TER",
-   "j": "Tottenham vence o Brighton",
-   "m": "Resultado final",
-   "o": "2,63",
-   "comp": "Premier League",
-   "n": "Tottenham em casa só tem 8V-11E-18D nas últimas 2 épocas (forma VVEEDD); modelo dá 43% ao Brighton fora, muito perto do que a odd implica (41%)"
-  },
-  {
-   "h": "20:45",
-   "d": "TER",
-   "j": "Benfica vence o Sporting",
-   "m": "Resultado final",
-   "o": "1,68",
-   "comp": "Liga Portugal Betclic",
-   "n": "Benfica em casa avassalador (23V-9E-1D), mas modelo dá só 43% à vitória caseira ante 60% implícito pela odd — divergência grande num clássico, confronto direto muito equilibrado (2V-4E-2D)"
-  },
-  {
-   "h": "19:45",
-   "d": "TER",
-   "j": "Middlesbrough vence o Bolton",
-   "m": "Resultado final",
-   "o": "1,33",
-   "comp": "Championship",
-   "n": "Middlesbrough em casa muito forte (25V-12E-8D, forma VDEVVV), mas modelo (60%) fica bem abaixo do que a odd implica (75%) — mesmo padrão de divergência de outros favoritos esmagadores desta execução"
-  }
+  {"h": "19:45", "d": "QUA", "j": "Rangers vence o Dundee", "m": "Resultado final", "o": "1,11", "comp": "Primeira Liga (Escócia)", "n": "Rangers estão em 6 vitórias seguidas em casa (25V 6E 7D em 2 épocas) e o Dundee só venceu 9 dos 39 jogos fora."},
+  {"h": "19:30", "d": "QUA", "j": "Arsenal vence o Fulham", "m": "Resultado final", "o": "1,44", "comp": "Premier League", "n": "Arsenal só perdeu 4 dos 37 jogos fora em 2 épocas (forma EEEEVV) e já venceu 4 dos últimos 4 confrontos diretos com o Fulham."},
+  {"h": "19:45", "d": "QUA", "j": "Celtic vence o Dundee United", "m": "Resultado final", "o": "1,44", "comp": "Primeira Liga (Escócia)", "n": "Celtic está em grande forma fora (VVDVVV, 23V 5E 10D) e tem mais que o dobro das vitórias em casa do Dundee United (14V 10E 14D)."},
+  {"h": "20:15", "d": "QUA", "j": "Chelsea vence o Ipswich", "m": "Resultado final", "o": "1,54", "comp": "Premier League", "n": "Ipswich é a pior equipa em casa da liga (3V 2E 12D, forma DEDDDD) e o Chelsea já venceu 11 dos 36 jogos fora em 2 épocas."}
  ],
  "fora": [
-  ["FC Porto vence o Nacional (1,09)", "modelo dá 73% ante 92% implícito pela odd — divergência grande e recorrente em favoritos esmagadores; preferiu-se a dupla hipótese (1,01) nos boletins de hoje"],
-  ["Rangers vence o Dundee (1,10)", "modelo dá 73% ante ~91% implícito — mesma divergência grande já identificada noutras execuções"],
-  ["Kilmarnock vence o Falkirk (1,84)", "modelo dá só 33% ao Kilmarnock em casa (menos do que os 40% do próprio Falkirk fora), claramente contraditório com o favoritismo implícito pela odd (54%)"],
-  ["Aberdeen vence o Motherwell (1,98)", "modelo dá 32% ante 50% implícito pela odd — divergência grande"],
-  ["West Bromwich vence o Preston (1,32)", "modelo dá 55% ante 76% implícito pela odd — divergência grande em mais um favorito esmagador"],
-  ["Everton–Manchester City, City vence (1,59)", "modelo dá 51% ante 63% implícito pela odd; Everton tem bom registo de empates em casa (13E em 37 jogos)"],
-  ["Coventry–Brentford, Brentford vence (1,72)", "modelo dá 54% ante 58% implícito pela odd (alinhamento razoável), mas trocada pela dupla hipótese do Manchester United para reforçar a probabilidade histórica da múltipla dos próximos dias (epocas.py --boletim)"],
-  ["Hull–Leeds", "amostra do Hull em casa muito pequena (8 jogos, confronto direto 0 jogos) e fixture já sinalizada em execuções anteriores como inconsistente entre fontes; excluída por precaução"],
-  ["Cobertura da Betclic", "betclic.pt respondeu com 403 às primeiras tentativas (típico a partir da nuvem) mas recuperou com novas tentativas; betclic.com não foi necessário. La Liga, Serie A e Ligue 1 só regressam a 2/1, Bundesliga e Eredivisie a 8/1; Liga dos Campeões, Liga Europa e Liga Conferência em pausa (só mercado de vencedor da competição, sem jogos). Taça de Portugal sem jogos listados na página. Arábia Saudita tem jogos a 31/12 e 1/1 mas sem dados históricos fiáveis no epocas.py, por isso não entrou. Argentina, Brasil, Áustria, Roménia, Sérvia, Dinamarca e Grécia não mostraram jogos dentro da janela usada nas páginas consultadas."]
- ],
- "provisorio": false
+  ["Hull–Leeds (1,81)", "modelo dá só 28% de vitória ao Leeds fora, bem abaixo dos ~55% implícitos pela odd — divergência grande, seleção duvidosa"],
+  ["Middlesbrough–Bolton (1,33)", "modelo dá 60% de vitória ao Middlesbrough, a odd implica ~75% — divergência grande"],
+  ["West Bromwich–Preston North End (1,36)", "sem dados fiáveis (equipa não encontrada nos dados históricos)"],
+  ["Watford–Wolves (1,33 dupla hipótese)", "AVISO de poucos jogos recentes do Wolves fora (só 11 jogos na amostra)"],
+  ["Burnley–Lincoln (1,23 dupla hipótese)", "amostra pequena do Lincoln fora (só 11 jogos) e confronto direto único"],
+  ["Swansea–QPR", "jogo equilibrado (2,00/3,45/3,20), sem seleção de baixo risco clara"],
+  ["Bristol City–Stoke City", "forma mista dos dois lados, sem vantagem clara em nenhum mercado"],
+  ["Derby–Sheffield Utd", "jogo equilibrado (3,12/3,28/2,12), sem seleção de baixo risco clara"],
+  ["Cobertura da Betclic", "consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões e Primeira Liga (Escócia); Brasil Série A e Argentina sem jogos (fora de época); FA Cup, League One, Arábia Saudita e Grécia devolveram erro 403 e não foram confirmadas"]
+ ]
 }
