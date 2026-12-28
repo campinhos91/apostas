@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:54:55+00:00",
+ "atualizado": "2026-12-28T19:54:53+00:00",
  "dia": "2026-12-28",
  "rotulo": "Segunda-feira · 28 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -24,12 +24,12 @@
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Falkirk–Dundee United (0-1); St Johnstone–Aberdeen (2-3); Tottenham–Bournemouth (1-0) · 0 certas"
+   "d": "Falhou: Arsenal vence o Crystal Palace (1-1) · 2 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "1 de 4 pernas certas até agora"
+   "d": "1 de 3 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -223,15 +223,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,16",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)",
      "legs": [
       {
        "h": "18:00",
        "j": "Marítimo–SC Braga",
        "m": "Dupla hipótese: SC Braga ou empate",
        "o": "1,16",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "0-2"
       }
      ]
     },
@@ -240,14 +242,16 @@
      "c": "t2",
      "total": "1,53",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 2 pernas certas até agora",
      "legs": [
       {
        "h": "18:00",
        "j": "Marítimo–SC Braga",
        "m": "Mais de 1,5 golos",
        "o": "1,22",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "0-2"
       },
       {
        "h": "18:45",
@@ -263,14 +267,16 @@
      "c": "t3",
      "total": "2,11",
      "e": "pendente",
-     "d": "",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:00",
        "j": "SC Braga vence o Marítimo",
        "m": "Resultado final",
        "o": "1,67",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "0-2"
       },
       {
        "h": "18:45",
@@ -422,7 +428,7 @@
      "c": "t4",
      "total": "2,91",
      "e": "nao verificado",
-     "d": "1 de 4 pernas certas até agora",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:00",
@@ -430,7 +436,9 @@
        "j": "SC Braga vence o Marítimo",
        "m": "Resultado final",
        "o": "1,62",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "0-2"
       },
       {
        "h": "19:45",
@@ -551,7 +559,7 @@
      "c": "t4",
      "total": "1,64",
      "e": "nao verificado",
-     "d": "1 de 4 pernas certas até agora",
+     "d": "2 de 4 pernas certas até agora",
      "legs": [
       {
        "h": "19:00",
@@ -569,7 +577,9 @@
        "j": "Marítimo–SC Braga",
        "m": "Mais de 1,5 golos",
        "o": "1,22",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "0-2"
       },
       {
        "h": "19:45",
@@ -13426,19 +13436,19 @@
   }
  ],
  "estatisticas": {
-  "decididos": 361,
-  "ganhos": 197,
-  "pernas": 643,
-  "pernas_ok": 462,
+  "decididos": 362,
+  "ganhos": 198,
+  "pernas": 646,
+  "pernas_ok": 465,
   "dias": 96,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 78,
-    "dec": 92,
+    "ok": 79,
+    "dec": 93,
     "pct": 85,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 51,
@@ -13464,14 +13474,14 @@
   ],
   "mercados": [
    {
-    "ok": 223,
-    "dec": 345,
+    "ok": 224,
+    "dec": 346,
     "pct": 65,
     "nome": "Resultado final"
    },
    {
-    "ok": 34,
-    "dec": 42,
+    "ok": 35,
+    "dec": 43,
     "pct": 81,
     "nome": "Mais de 1,5 golos"
    },
@@ -13528,6 +13538,12 @@
     "dec": 4,
     "pct": 75,
     "nome": "Dupla hipótese: Sporting ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
+    "nome": "Dupla hipótese: SC Braga ou empate"
    },
    {
     "ok": 3,
@@ -13684,12 +13700,6 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Marselha ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 2,
-    "pct": 50,
-    "nome": "Dupla hipótese: SC Braga ou empate"
    },
    {
     "ok": 1,
@@ -14438,8 +14448,8 @@
   ],
   "faixas": [
    {
-    "ok": 249,
-    "dec": 299,
+    "ok": 251,
+    "dec": 301,
     "pct": 83,
     "nome": "Odd até 1,25"
    },
@@ -14450,19 +14460,19 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 95,
-    "dec": 187,
+    "ok": 96,
+    "dec": 188,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
-    "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
     "nome": "Segunda-feira, 28 de dezembro",
-    "pend": 4
+    "pend": 3
    },
    {
     "ok": 2,
