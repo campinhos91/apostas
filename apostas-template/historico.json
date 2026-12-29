@@ -145,7 +145,7 @@
     "c": "t1",
     "total": "1,16",
     "e": "ganho",
-    "d": "Todas as pernas certas: Benfica–Sporting (3-1)",
+    "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)",
     "legs": [
      {
       "h": "20:45",
@@ -162,8 +162,8 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,83",
-    "e": "perdido",
-    "d": "Falhou: Wrexham–Blackburn (0-1) · 2 certas",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)",
     "legs": [
      {
       "h": "18:00",
@@ -198,8 +198,8 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,06",
-    "e": "perdido",
-    "d": "Falhou: Wrexham–Blackburn (0-1) · 3 certas",
+    "e": "ganho",
+    "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)",
     "legs": [
      {
       "h": "18:00",
@@ -244,7 +244,7 @@
     "c": "t4",
     "total": "1,60",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "19:30",
@@ -503,7 +503,7 @@
     "c": "t4",
     "total": "2,91",
     "e": "nao verificado",
-    "d": "1 de 3 pernas certas até agora",
+    "d": "2 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "18:00",
@@ -521,7 +521,9 @@
       "j": "Middlesbrough vence o Bolton",
       "m": "Resultado final",
       "o": "1,32",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "3-2"
      },
      {
       "h": "19:45",
