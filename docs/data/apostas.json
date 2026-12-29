@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-28T23:24:52+00:00",
- "dia": "2026-12-29",
- "rotulo": "Terça-feira · 29 de dezembro de 2026",
+ "atualizado": "2026-12-29T23:20:54+00:00",
+ "dia": "2026-12-30",
+ "rotulo": "Quarta-feira · 30 de dezembro de 2026",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "aviso": "",
@@ -14,17 +14,17 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)"
+   "d": "Todas as pernas certas: Benfica–Sporting (3-1)"
   },
   {
    "t": "Múltipla segura",
-   "e": "ganho",
-   "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)"
+   "e": "perdido",
+   "d": "Falhou: Wrexham–Blackburn (0-1) · 2 certas"
   },
   {
    "t": "Múltipla arriscada",
-   "e": "ganho",
-   "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)"
+   "e": "perdido",
+   "d": "Falhou: Wrexham–Blackburn (0-1) · 3 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
@@ -39,14 +39,14 @@
    "risco": "baixo",
    "legs": [
     {
-     "h": "20:45",
-     "j": "Benfica–Sporting",
-     "m": "Dupla hipótese: Benfica ou empate",
-     "o": "1,16",
-     "comp": "Liga Portugal Betclic"
+     "h": "19:45",
+     "j": "Hibernian–St Mirren",
+     "m": "Dupla hipótese: Hibernian ou empate",
+     "o": "1,17",
+     "comp": "Primeira Liga (Escócia)"
     }
    ],
-   "total": "1,16",
+   "total": "1,17",
    "rodape": "Uma seleção"
   },
   {
@@ -55,28 +55,28 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "18:00",
-     "j": "Wrexham–Blackburn",
-     "m": "Dupla hipótese: Wrexham ou empate",
-     "o": "1,17",
-     "comp": "Championship"
-    },
-    {
-     "h": "18:45",
-     "j": "Casa Pia–Famalicão",
-     "m": "Dupla hipótese: Famalicão ou empate",
-     "o": "1,36",
-     "comp": "Liga Portugal Betclic"
-    },
-    {
-     "h": "20:15",
-     "j": "Everton–Manchester City",
-     "m": "Dupla hipótese: Manchester City ou empate",
-     "o": "1,15",
+     "h": "19:30",
+     "j": "Fulham–Arsenal",
+     "m": "Dupla hipótese: Arsenal ou empate",
+     "o": "1,10",
      "comp": "Premier League"
+    },
+    {
+     "h": "19:45",
+     "j": "Dundee United–Celtic",
+     "m": "Dupla hipótese: Celtic ou empate",
+     "o": "1,12",
+     "comp": "Primeira Liga (Escócia)"
+    },
+    {
+     "h": "19:45",
+     "j": "St Johnstone–Hearts",
+     "m": "Dupla hipótese: Hearts ou empate",
+     "o": "1,14",
+     "comp": "Primeira Liga (Escócia)"
     }
    ],
-   "total": "1,83",
+   "total": "1,40",
    "rodape": "3 seleções"
   },
   {
@@ -85,36 +85,43 @@
    "risco": "alto",
    "legs": [
     {
-     "h": "18:00",
-     "j": "Wrexham–Blackburn",
-     "m": "Dupla hipótese: Wrexham ou empate",
-     "o": "1,17",
-     "comp": "Championship"
+     "h": "19:30",
+     "j": "Fulham–Arsenal",
+     "m": "Dupla hipótese: Arsenal ou empate",
+     "o": "1,10",
+     "comp": "Premier League"
     },
     {
      "h": "19:30",
-     "j": "Tottenham–Brighton",
-     "m": "Dupla hipótese: Brighton ou empate",
-     "o": "1,37",
+     "j": "Manchester United–Sunderland",
+     "m": "Dupla hipótese: Manchester United ou empate",
+     "o": "1,13",
      "comp": "Premier League"
     },
     {
      "h": "19:45",
-     "j": "Norwich–Charlton",
-     "m": "Dupla hipótese: Norwich ou empate",
+     "j": "Dundee United–Celtic",
+     "m": "Dupla hipótese: Celtic ou empate",
      "o": "1,12",
-     "comp": "Championship"
+     "comp": "Primeira Liga (Escócia)"
+    },
+    {
+     "h": "19:45",
+     "j": "St Johnstone–Hearts",
+     "m": "Dupla hipótese: Hearts ou empate",
+     "o": "1,14",
+     "comp": "Primeira Liga (Escócia)"
     },
     {
      "h": "20:15",
-     "j": "Everton–Manchester City",
-     "m": "Dupla hipótese: Manchester City ou empate",
-     "o": "1,15",
+     "j": "Ipswich–Chelsea",
+     "m": "Dupla hipótese: Chelsea ou empate",
+     "o": "1,16",
      "comp": "Premier League"
     }
    ],
-   "total": "2,06",
-   "rodape": "4 seleções · falhar uma perde tudo"
+   "total": "1,84",
+   "rodape": "5 seleções · falhar uma perde tudo"
   }
  ],
  "proximos": [
@@ -124,119 +131,219 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "19:30",
-     "d": "QUA",
-     "j": "Fulham–Arsenal",
-     "m": "Dupla hipótese: Arsenal ou empate",
-     "o": "1,10",
-     "comp": "Premier League"
+     "h": "15:00",
+     "d": "SEX",
+     "j": "Norwich City–Lincoln",
+     "m": "Dupla hipótese: Norwich City ou empate",
+     "o": "1,15",
+     "comp": "Championship"
     },
     {
-     "h": "19:30",
-     "d": "QUA",
-     "j": "Manchester United–Sunderland",
-     "m": "Dupla hipótese: Manchester United ou empate",
-     "o": "1,13",
-     "comp": "Premier League"
+     "h": "15:00",
+     "d": "SEX",
+     "j": "West Bromwich–Stoke City",
+     "m": "Dupla hipótese: West Bromwich ou empate",
+     "o": "1,21",
+     "comp": "Championship"
     },
     {
-     "h": "19:45",
-     "d": "QUA",
-     "j": "Dundee United–Celtic",
-     "m": "Dupla hipótese: Celtic ou empate",
-     "o": "1,13",
-     "comp": "Primeira Liga (Escócia)"
+     "h": "17:00",
+     "d": "SÁB",
+     "j": "Roma–Frosinone",
+     "m": "Dupla hipótese: Roma ou empate",
+     "o": "1,11",
+     "comp": "Superliga (Itália)"
     },
     {
-     "h": "20:15",
-     "d": "QUA",
-     "j": "Ipswich–Chelsea",
-     "m": "Dupla hipótese: Chelsea ou empate",
-     "o": "1,14",
-     "comp": "Premier League"
+     "h": "20:30",
+     "d": "SÁB",
+     "j": "Sporting CP–Santa Clara",
+     "m": "Dupla hipótese: Sporting CP ou empate",
+     "o": "1,06",
+     "comp": "Liga Portugal Betclic"
     }
    ],
-   "total": "1,60",
-   "rodape": "4 seleções · todas no quarta"
+   "total": "1,64",
+   "rodape": "4 seleções · sexta e sábado"
   }
  ],
- "amanha": [
-  {
-   "h": "19:45",
-   "d": "QUA",
-   "j": "Rangers vence o Dundee",
-   "m": "Resultado final",
-   "o": "1,11",
-   "comp": "Primeira Liga (Escócia)",
-   "n": "Rangers estão em 6 vitórias seguidas em casa (25V 6E 7D em 2 épocas) e o Dundee só venceu 9 dos 39 jogos fora."
-  },
-  {
-   "h": "19:30",
-   "d": "QUA",
-   "j": "Arsenal vence o Fulham",
-   "m": "Resultado final",
-   "o": "1,44",
-   "comp": "Premier League",
-   "n": "Arsenal só perdeu 4 dos 37 jogos fora em 2 épocas (forma EEEEVV) e já venceu 4 dos últimos 4 confrontos diretos com o Fulham."
-  },
-  {
-   "h": "19:45",
-   "d": "QUA",
-   "j": "Celtic vence o Dundee United",
-   "m": "Resultado final",
-   "o": "1,44",
-   "comp": "Primeira Liga (Escócia)",
-   "n": "Celtic está em grande forma fora (VVDVVV, 23V 5E 10D) e tem mais que o dobro das vitórias em casa do Dundee United (14V 10E 14D)."
-  },
-  {
-   "h": "20:15",
-   "d": "QUA",
-   "j": "Chelsea vence o Ipswich",
-   "m": "Resultado final",
-   "o": "1,54",
-   "comp": "Premier League",
-   "n": "Ipswich é a pior equipa em casa da liga (3V 2E 12D, forma DEDDDD) e o Chelsea já venceu 11 dos 36 jogos fora em 2 épocas."
-  }
- ],
+ "amanha": [],
  "fora": [
   [
-   "Hull–Leeds (1,81)",
-   "modelo dá só 28% de vitória ao Leeds fora, bem abaixo dos ~55% implícitos pela odd — divergência grande, seleção duvidosa"
+   "Newcastle–Nottingham Forest (2,00)",
+   "jogo em aberto no modelo (47%/26%/27%), sem seleção de baixo risco clara"
   ],
   [
-   "Middlesbrough–Bolton (1,33)",
-   "modelo dá 60% de vitória ao Middlesbrough, a odd implica ~75% — divergência grande"
+   "Crystal Palace–Bournemouth (1,24 dupla hipótese)",
+   "modelo dá 66% à dupla hipótese do Bournemouth, a odd implica 81% — divergência grande"
   ],
   [
-   "West Bromwich–Preston North End (1,36)",
-   "sem dados fiáveis (equipa não encontrada nos dados históricos)"
+   "Coventry–Brentford",
+   "amostra pequena do Coventry em casa (só 9 jogos em 2 épocas) e sem confrontos diretos"
   ],
   [
-   "Watford–Wolves (1,33 dupla hipótese)",
-   "AVISO de poucos jogos recentes do Wolves fora (só 11 jogos na amostra)"
+   "Aston Villa–Liverpool (2,45/3,65/2,40)",
+   "jogo equilibrado no modelo, sem seleção de baixo risco clara"
   ],
   [
-   "Burnley–Lincoln (1,23 dupla hipótese)",
-   "amostra pequena do Lincoln fora (só 11 jogos) e confronto direto único"
+   "Kilmarnock–Falkirk",
+   "jogo equilibrado no modelo (33%/27%/41%), sem seleção de baixo risco clara"
   ],
   [
-   "Swansea–QPR",
-   "jogo equilibrado (2,00/3,45/3,20), sem seleção de baixo risco clara"
+   "Aberdeen–Motherwell",
+   "jogo equilibrado no modelo (32%/28%/40%), sem seleção de baixo risco clara"
   ],
   [
-   "Bristol City–Stoke City",
-   "forma mista dos dois lados, sem vantagem clara em nenhum mercado"
+   "Millwall–Wolves (1 jan)",
+   "amostra pequena do Wolves fora (só 11 jogos em 2 épocas)"
   ],
   [
-   "Derby–Sheffield Utd",
-   "jogo equilibrado (3,12/3,28/2,12), sem seleção de baixo risco clara"
+   "Birmingham–Portsmouth (1 jan, 1,68)",
+   "modelo dá 78% à dupla hipótese do Birmingham, a odd de resultado final implica só 60% — divergência grande"
   ],
   [
    "Cobertura da Betclic",
-   "consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Liga dos Campeões e Primeira Liga (Escócia); Brasil Série A e Argentina sem jogos (fora de época); FA Cup, League One, Arábia Saudita e Grécia devolveram erro 403 e não foram confirmadas"
+   "consultadas Liga Portugal Betclic, Premier League, Championship, Primeira Liga (Escócia), La Liga, Superliga (Itália), Ligue 1, Eredivisie, Liga dos Campeões, FA Cup, Liga das Nações, Primeira Liga (Arábia Saudita), Grécia, Bulgária e Roménia; Bundesliga, Eredivisie, FA Cup, Liga dos Campeões, Liga das Nações, Grécia, Bulgária e Roménia sem jogos dentro da janela (pausa de inverno ou calendário mais à frente); Áustria, Brasil, Argentina e MLS devolveram erro 403 e não foram confirmadas; 31 de dezembro sem jogos com dados fiáveis em nenhuma competição consultada"
   ]
  ],
  "historico": [
+  {
+   "dia": "2026-12-30",
+   "rotulo": "Quarta-feira · 30 de dezembro de 2026",
+   "boletins": [
+    {
+     "t": "Aposta simples segura",
+     "c": "t1",
+     "total": "1,17",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:45",
+       "j": "Hibernian–St Mirren",
+       "m": "Dupla hipótese: Hibernian ou empate",
+       "o": "1,17",
+       "comp": "Primeira Liga (Escócia)"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla segura",
+     "c": "t2",
+     "total": "1,40",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:30",
+       "j": "Fulham–Arsenal",
+       "m": "Dupla hipótese: Arsenal ou empate",
+       "o": "1,10",
+       "comp": "Premier League"
+      },
+      {
+       "h": "19:45",
+       "j": "Dundee United–Celtic",
+       "m": "Dupla hipótese: Celtic ou empate",
+       "o": "1,12",
+       "comp": "Primeira Liga (Escócia)"
+      },
+      {
+       "h": "19:45",
+       "j": "St Johnstone–Hearts",
+       "m": "Dupla hipótese: Hearts ou empate",
+       "o": "1,14",
+       "comp": "Primeira Liga (Escócia)"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla arriscada",
+     "c": "t3",
+     "total": "1,84",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "19:30",
+       "j": "Fulham–Arsenal",
+       "m": "Dupla hipótese: Arsenal ou empate",
+       "o": "1,10",
+       "comp": "Premier League"
+      },
+      {
+       "h": "19:30",
+       "j": "Manchester United–Sunderland",
+       "m": "Dupla hipótese: Manchester United ou empate",
+       "o": "1,13",
+       "comp": "Premier League"
+      },
+      {
+       "h": "19:45",
+       "j": "Dundee United–Celtic",
+       "m": "Dupla hipótese: Celtic ou empate",
+       "o": "1,12",
+       "comp": "Primeira Liga (Escócia)"
+      },
+      {
+       "h": "19:45",
+       "j": "St Johnstone–Hearts",
+       "m": "Dupla hipótese: Hearts ou empate",
+       "o": "1,14",
+       "comp": "Primeira Liga (Escócia)"
+      },
+      {
+       "h": "20:15",
+       "j": "Ipswich–Chelsea",
+       "m": "Dupla hipótese: Chelsea ou empate",
+       "o": "1,16",
+       "comp": "Premier League"
+      }
+     ]
+    },
+    {
+     "t": "Múltipla dos próximos dias",
+     "c": "t4",
+     "total": "1,64",
+     "e": "pendente",
+     "d": "",
+     "legs": [
+      {
+       "h": "15:00",
+       "d": "SEX",
+       "j": "Norwich City–Lincoln",
+       "m": "Dupla hipótese: Norwich City ou empate",
+       "o": "1,15",
+       "comp": "Championship"
+      },
+      {
+       "h": "15:00",
+       "d": "SEX",
+       "j": "West Bromwich–Stoke City",
+       "m": "Dupla hipótese: West Bromwich ou empate",
+       "o": "1,21",
+       "comp": "Championship"
+      },
+      {
+       "h": "17:00",
+       "d": "SÁB",
+       "j": "Roma–Frosinone",
+       "m": "Dupla hipótese: Roma ou empate",
+       "o": "1,11",
+       "comp": "Superliga (Itália)"
+      },
+      {
+       "h": "20:30",
+       "d": "SÁB",
+       "j": "Sporting CP–Santa Clara",
+       "m": "Dupla hipótese: Sporting CP ou empate",
+       "o": "1,06",
+       "comp": "Liga Portugal Betclic"
+      }
+     ]
+    }
+   ]
+  },
   {
    "dia": "2026-12-29",
    "rotulo": "Terça-feira · 29 de dezembro de 2026",
@@ -245,15 +352,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,16",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Benfica–Sporting (3-1)",
      "legs": [
       {
        "h": "20:45",
        "j": "Benfica–Sporting",
        "m": "Dupla hipótese: Benfica ou empate",
        "o": "1,16",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "3-1"
       }
      ]
     },
@@ -261,29 +370,35 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "1,83",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Wrexham–Blackburn (0-1) · 2 certas",
      "legs": [
       {
        "h": "18:00",
        "j": "Wrexham–Blackburn",
        "m": "Dupla hipótese: Wrexham ou empate",
        "o": "1,17",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "0-1"
       },
       {
        "h": "18:45",
        "j": "Casa Pia–Famalicão",
        "m": "Dupla hipótese: Famalicão ou empate",
        "o": "1,36",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-2"
       },
       {
        "h": "20:15",
        "j": "Everton–Manchester City",
        "m": "Dupla hipótese: Manchester City ou empate",
        "o": "1,15",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "0-0"
       }
      ]
     },
@@ -291,36 +406,44 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,06",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Wrexham–Blackburn (0-1) · 3 certas",
      "legs": [
       {
        "h": "18:00",
        "j": "Wrexham–Blackburn",
        "m": "Dupla hipótese: Wrexham ou empate",
        "o": "1,17",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "0-1"
       },
       {
        "h": "19:30",
        "j": "Tottenham–Brighton",
        "m": "Dupla hipótese: Brighton ou empate",
        "o": "1,37",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "1-1"
       },
       {
        "h": "19:45",
        "j": "Norwich–Charlton",
        "m": "Dupla hipótese: Norwich ou empate",
        "o": "1,12",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "20:15",
        "j": "Everton–Manchester City",
        "m": "Dupla hipótese: Manchester City ou empate",
        "o": "1,15",
-       "comp": "Premier League"
+       "comp": "Premier League",
+       "r": "ok",
+       "x": "0-0"
       }
      ]
     },
@@ -328,8 +451,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "1,60",
-     "e": "pendente",
-     "d": "",
+     "e": "nao verificado",
+     "d": "Ainda sem resultados dos jogos",
      "legs": [
       {
        "h": "19:30",
@@ -457,7 +580,7 @@
      "c": "t4",
      "total": "2,04",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 3 pernas certas até agora",
      "legs": [
       {
        "h": "18:45",
@@ -465,7 +588,9 @@
        "j": "Casa Pia–Famalicão",
        "m": "Dupla hipótese: Famalicão ou empate",
        "o": "1,32",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-2"
       },
       {
        "h": "19:30",
@@ -874,8 +999,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,78",
-     "e": "nao verificado",
-     "d": "4 de 5 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Hearts–Hibernian (1-0); Santa Clara–Estrela Amadora (4-0); Manchester United–Nottingham Forest (2-0); Gil Vicente–Arouca (1-1); Casa Pia–Famalicão (2-2)",
      "legs": [
       {
        "h": "12:00",
@@ -923,7 +1048,9 @@
        "j": "Casa Pia–Famalicão",
        "m": "Dupla hipótese: Famalicão ou empate",
        "o": "1,29",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-2"
       }
      ]
     }
@@ -1024,8 +1151,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,61",
-     "e": "nao verificado",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Santa Clara–Estrela (4-0); Gil Vicente–Arouca (1-1); Casa Pia–Famalicão (2-2)",
      "legs": [
       {
        "h": "15:30",
@@ -1053,7 +1180,9 @@
        "j": "Casa Pia–Famalicão",
        "m": "Dupla hipótese: Famalicão ou empate",
        "o": "1,31",
-       "comp": "Liga Portugal Betclic"
+       "comp": "Liga Portugal Betclic",
+       "r": "ok",
+       "x": "2-2"
       }
      ]
     }
@@ -13600,40 +13729,40 @@
   }
  ],
  "estatisticas": {
-  "decididos": 364,
-  "ganhos": 200,
-  "pernas": 650,
-  "pernas_ok": 469,
-  "dias": 97,
+  "decididos": 369,
+  "ganhos": 203,
+  "pernas": 656,
+  "pernas_ok": 474,
+  "dias": 98,
   "odd_media": "1,37",
   "tipos": [
    {
-    "ok": 79,
-    "dec": 93,
+    "ok": 80,
+    "dec": 94,
     "pct": 85,
     "nome": "Aposta simples segura",
     "pend": 1
    },
    {
     "ok": 52,
-    "dec": 92,
-    "pct": 57,
+    "dec": 93,
+    "pct": 56,
     "nome": "Múltipla segura",
     "pend": 1
    },
    {
     "ok": 38,
-    "dec": 90,
+    "dec": 91,
     "pct": 42,
     "nome": "Múltipla arriscada",
     "pend": 1
    },
    {
-    "ok": 31,
-    "dec": 89,
-    "pct": 35,
+    "ok": 33,
+    "dec": 91,
+    "pct": 36,
     "nome": "Múltipla dos próximos dias",
-    "pend": 7
+    "pend": 6
    }
   ],
   "mercados": [
@@ -13674,6 +13803,12 @@
     "nome": "Dupla hipótese: Juventus ou empate"
    },
    {
+    "ok": 4,
+    "dec": 5,
+    "pct": 80,
+    "nome": "Dupla hipótese: Manchester City ou empate"
+   },
+   {
     "ok": 3,
     "dec": 5,
     "pct": 60,
@@ -13692,16 +13827,22 @@
     "nome": "Dupla hipótese: Atalanta ou empate"
    },
    {
-    "ok": 3,
+    "ok": 4,
     "dec": 4,
-    "pct": 75,
-    "nome": "Dupla hipótese: Manchester City ou empate"
+    "pct": 100,
+    "nome": "Dupla hipótese: Benfica ou empate"
    },
    {
     "ok": 3,
     "dec": 4,
     "pct": 75,
     "nome": "Dupla hipótese: Sporting ou empate"
+   },
+   {
+    "ok": 3,
+    "dec": 3,
+    "pct": 100,
+    "nome": "Dupla hipótese: Brighton ou empate"
    },
    {
     "ok": 2,
@@ -13776,10 +13917,10 @@
     "nome": "Dupla hipótese: Flamengo ou empate"
    },
    {
-    "ok": 3,
-    "dec": 3,
+    "ok": 2,
+    "dec": 2,
     "pct": 100,
-    "nome": "Dupla hipótese: Benfica ou empate"
+    "nome": "Dupla hipótese: Famalicão ou empate"
    },
    {
     "ok": 2,
@@ -13834,12 +13975,6 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Bayer Leverkusen ou empate"
-   },
-   {
-    "ok": 2,
-    "dec": 2,
-    "pct": 100,
-    "nome": "Dupla hipótese: Brighton ou empate"
    },
    {
     "ok": 1,
@@ -13960,6 +14095,18 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 0,
+    "dec": 1,
+    "pct": 0,
+    "nome": "Dupla hipótese: Wrexham ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Norwich ou empate"
    },
    {
     "ok": 1,
@@ -14415,12 +14562,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: Famalicão ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Derby ou empate"
    },
    {
@@ -14624,14 +14765,14 @@
   ],
   "faixas": [
    {
-    "ok": 254,
-    "dec": 304,
-    "pct": 84,
+    "ok": 257,
+    "dec": 308,
+    "pct": 83,
     "nome": "Odd até 1,25"
    },
    {
-    "ok": 118,
-    "dec": 157,
+    "ok": 120,
+    "dec": 159,
     "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },
@@ -14647,8 +14788,15 @@
     "ok": 0,
     "dec": 0,
     "pct": null,
-    "nome": "Terça-feira, 29 de dezembro",
+    "nome": "Quarta-feira, 30 de dezembro",
     "pend": 4
+   },
+   {
+    "ok": 1,
+    "dec": 3,
+    "pct": 33,
+    "nome": "Terça-feira, 29 de dezembro",
+    "pend": 1
    },
    {
     "ok": 3,
@@ -14672,18 +14820,18 @@
     "pend": 1
    },
    {
-    "ok": 2,
-    "dec": 3,
-    "pct": 67,
+    "ok": 3,
+    "dec": 4,
+    "pct": 75,
     "nome": "Sexta-feira, 25 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
-    "ok": 0,
-    "dec": 3,
-    "pct": 0,
+    "ok": 1,
+    "dec": 4,
+    "pct": 25,
     "nome": "Quinta-feira, 24 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,
