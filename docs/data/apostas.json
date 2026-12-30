@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T23:19:07+00:00",
+ "atualizado": "2026-12-30T23:54:55+00:00",
  "dia": "2026-12-31",
  "rotulo": "Quinta-feira · 31 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -14,22 +14,22 @@
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Hibernian–St Mirren (1-0)"
+   "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)"
   },
   {
    "t": "Múltipla segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0)"
+   "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)"
   },
   {
    "t": "Múltipla arriscada",
    "e": "ganho",
-   "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0); Ipswich–Chelsea (0-4)"
+   "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)"
   },
   {
    "t": "Múltipla dos próximos dias",
-   "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); Ipswich–Chelsea (0-4)"
   }
  ],
  "hoje": [
@@ -383,7 +383,7 @@
      "c": "t1",
      "total": "1,17",
      "e": "ganho",
-     "d": "Todas as pernas certas: Hibernian–St Mirren (1-0)",
+     "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)",
      "legs": [
       {
        "h": "19:45",
@@ -401,7 +401,7 @@
      "c": "t2",
      "total": "1,40",
      "e": "ganho",
-     "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0)",
+     "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)",
      "legs": [
       {
        "h": "19:30",
@@ -437,7 +437,7 @@
      "c": "t3",
      "total": "1,84",
      "e": "ganho",
-     "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0); Ipswich–Chelsea (0-4)",
+     "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)",
      "legs": [
       {
        "h": "19:30",
@@ -490,8 +490,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "1,64",
-     "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); Ipswich–Chelsea (0-4)",
      "legs": [
       {
        "h": "15:00",
@@ -772,8 +772,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,04",
-     "e": "nao verificado",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Casa Pia–Famalicão (2-2); Manchester United–Sunderland (2-0); Celtic vence o Dundee United (2-1)",
      "legs": [
       {
        "h": "18:45",
@@ -801,7 +801,9 @@
        "j": "Celtic vence o Dundee United",
        "m": "Resultado final",
        "o": "1,37",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "ok",
+       "x": "2-1"
       }
      ]
     }
@@ -905,8 +907,8 @@
      "t": "Múltipla dos próximos dias",
      "c": "t4",
      "total": "2,91",
-     "e": "nao verificado",
-     "d": "2 de 3 pernas certas até agora",
+     "e": "ganho",
+     "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Middlesbrough vence o Bolton (3-2); Celtic vence o Dundee United (2-1)",
      "legs": [
       {
        "h": "18:00",
@@ -934,7 +936,9 @@
        "j": "Celtic vence o Dundee United",
        "m": "Resultado final",
        "o": "1,36",
-       "comp": "Primeira Liga (Escócia)"
+       "comp": "Primeira Liga (Escócia)",
+       "r": "ok",
+       "x": "2-1"
       }
      ]
     }
@@ -13930,8 +13934,8 @@
   }
  ],
  "estatisticas": {
-  "decididos": 374,
-  "ganhos": 210,
+  "decididos": 377,
+  "ganhos": 213,
   "pernas": 663,
   "pernas_ok": 481,
   "dias": 99,
@@ -13959,11 +13963,11 @@
     "pend": 1
    },
    {
-    "ok": 35,
-    "dec": 93,
-    "pct": 38,
+    "ok": 38,
+    "dec": 96,
+    "pct": 40,
     "nome": "Múltipla dos próximos dias",
-    "pend": 5
+    "pend": 2
    }
   ],
   "mercados": [
@@ -14999,11 +15003,11 @@
     "pend": 4
    },
    {
-    "ok": 3,
-    "dec": 3,
+    "ok": 4,
+    "dec": 4,
     "pct": 100,
     "nome": "Quarta-feira, 30 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 4,
@@ -15013,18 +15017,18 @@
     "pend": 0
    },
    {
-    "ok": 3,
-    "dec": 3,
+    "ok": 4,
+    "dec": 4,
     "pct": 100,
     "nome": "Segunda-feira, 28 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
-    "ok": 2,
-    "dec": 3,
-    "pct": 67,
+    "ok": 3,
+    "dec": 4,
+    "pct": 75,
     "nome": "Domingo, 27 de dezembro",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 3,

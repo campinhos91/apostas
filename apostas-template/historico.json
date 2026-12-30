@@ -146,7 +146,7 @@
     "c": "t1",
     "total": "1,17",
     "e": "ganho",
-    "d": "Todas as pernas certas: Hibernian–St Mirren (1-0)",
+    "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)",
     "legs": [
      {
       "h": "19:45",
@@ -164,7 +164,7 @@
     "c": "t2",
     "total": "1,40",
     "e": "ganho",
-    "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0)",
+    "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)",
     "legs": [
      {
       "h": "19:30",
@@ -200,7 +200,7 @@
     "c": "t3",
     "total": "1,84",
     "e": "ganho",
-    "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0); Ipswich–Chelsea (0-4)",
+    "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)",
     "legs": [
      {
       "h": "19:30",
@@ -253,8 +253,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,64",
-    "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); Ipswich–Chelsea (0-4)",
     "legs": [
      {
       "h": "15:00",
@@ -535,8 +535,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,04",
-    "e": "nao verificado",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Casa Pia–Famalicão (2-2); Manchester United–Sunderland (2-0); Celtic vence o Dundee United (2-1)",
     "legs": [
      {
       "h": "18:45",
@@ -564,7 +564,9 @@
       "j": "Celtic vence o Dundee United",
       "m": "Resultado final",
       "o": "1,37",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "2-1"
      }
     ]
    }
@@ -668,8 +670,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,91",
-    "e": "nao verificado",
-    "d": "2 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Middlesbrough vence o Bolton (3-2); Celtic vence o Dundee United (2-1)",
     "legs": [
      {
       "h": "18:00",
@@ -697,7 +699,9 @@
       "j": "Celtic vence o Dundee United",
       "m": "Resultado final",
       "o": "1,36",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "2-1"
      }
     ]
    }
