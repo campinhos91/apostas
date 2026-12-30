@@ -1,5 +1,143 @@
 [
  {
+  "dia": "2026-12-31",
+  "rotulo": "Quinta-feira · 31 de dezembro de 2026",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,13",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "17:00",
+      "j": "Al Ittihad Jeddah–Al Taawon",
+      "m": "Dupla hipótese: Al Ittihad Jeddah ou empate",
+      "o": "1,13",
+      "comp": "Primeira Liga (Arábia Saudita)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,05",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "11:00",
+      "j": "Felgueiras–Estrela",
+      "m": "Dupla hipótese: Estrela ou empate",
+      "o": "1,28",
+      "comp": "Taça de Portugal"
+     },
+     {
+      "h": "13:10",
+      "j": "Al Ittifaq–Al Faiha",
+      "m": "Dupla hipótese: Al Ittifaq ou empate",
+      "o": "1,25",
+      "comp": "Primeira Liga (Arábia Saudita)"
+     },
+     {
+      "h": "15:10",
+      "j": "Al Kholood–Al Hazm",
+      "m": "Dupla hipótese: Al Kholood ou empate",
+      "o": "1,28",
+      "comp": "Primeira Liga (Arábia Saudita)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "3,09",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "11:00",
+      "j": "Felgueiras–Estrela",
+      "m": "Dupla hipótese: Estrela ou empate",
+      "o": "1,28",
+      "comp": "Taça de Portugal"
+     },
+     {
+      "h": "13:10",
+      "j": "Al Ittifaq–Al Faiha",
+      "m": "Dupla hipótese: Al Ittifaq ou empate",
+      "o": "1,25",
+      "comp": "Primeira Liga (Arábia Saudita)"
+     },
+     {
+      "h": "15:10",
+      "j": "Al Kholood–Al Hazm",
+      "m": "Dupla hipótese: Al Kholood ou empate",
+      "o": "1,28",
+      "comp": "Primeira Liga (Arábia Saudita)"
+     },
+     {
+      "h": "17:00",
+      "j": "Al Ittihad Jeddah vence o Al Taawon",
+      "m": "Resultado final",
+      "o": "1,51",
+      "comp": "Primeira Liga (Arábia Saudita)"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,86",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "d": "SEX",
+      "j": "Norwich City–Lincoln",
+      "m": "Dupla hipótese: Norwich City ou empate",
+      "o": "1,15",
+      "comp": "Championship"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Liverpool vence o Coventry",
+      "m": "Resultado final",
+      "o": "1,20",
+      "comp": "Premier League"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Arsenal vence o Ipswich",
+      "m": "Resultado final",
+      "o": "1,14",
+      "comp": "Premier League"
+     },
+     {
+      "h": "14:00",
+      "d": "DOM",
+      "j": "Chelsea vence o Newcastle",
+      "m": "Resultado final",
+      "o": "1,70",
+      "comp": "Premier League"
+     },
+     {
+      "h": "15:15",
+      "d": "DOM",
+      "j": "Real Madrid vence o Getafe",
+      "m": "Resultado final",
+      "o": "1,07",
+      "comp": "La Liga"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-30",
   "rotulo": "Quarta-feira · 30 de dezembro de 2026",
   "boletins": [
@@ -7,15 +145,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,17",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Hibernian–St Mirren (1-0)",
     "legs": [
      {
       "h": "19:45",
       "j": "Hibernian–St Mirren",
       "m": "Dupla hipótese: Hibernian ou empate",
       "o": "1,17",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-0"
      }
     ]
    },
@@ -23,29 +163,35 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "1,40",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0)",
     "legs": [
      {
       "h": "19:30",
       "j": "Fulham–Arsenal",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,10",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "19:45",
       "j": "Dundee United–Celtic",
       "m": "Dupla hipótese: Celtic ou empate",
       "o": "1,12",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "19:45",
       "j": "St Johnstone–Hearts",
       "m": "Dupla hipótese: Hearts ou empate",
       "o": "1,14",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "0-0"
      }
     ]
    },
@@ -53,43 +199,53 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "1,84",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0); Ipswich–Chelsea (0-4)",
     "legs": [
      {
       "h": "19:30",
       "j": "Fulham–Arsenal",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,10",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "19:30",
       "j": "Manchester United–Sunderland",
       "m": "Dupla hipótese: Manchester United ou empate",
       "o": "1,13",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      },
      {
       "h": "19:45",
       "j": "Dundee United–Celtic",
       "m": "Dupla hipótese: Celtic ou empate",
       "o": "1,12",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "19:45",
       "j": "St Johnstone–Hearts",
       "m": "Dupla hipótese: Hearts ou empate",
       "o": "1,14",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "0-0"
      },
      {
       "h": "20:15",
       "j": "Ipswich–Chelsea",
       "m": "Dupla hipótese: Chelsea ou empate",
       "o": "1,16",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "0-4"
      }
     ]
    },
@@ -97,8 +253,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,64",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "15:00",
@@ -243,8 +399,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,60",
-    "e": "nao verificado",
-    "d": "1 de 3 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); Ipswich–Chelsea (0-4)",
     "legs": [
      {
       "h": "19:30",
@@ -252,7 +408,9 @@
       "j": "Fulham–Arsenal",
       "m": "Dupla hipótese: Arsenal ou empate",
       "o": "1,10",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "19:30",
@@ -260,7 +418,9 @@
       "j": "Manchester United–Sunderland",
       "m": "Dupla hipótese: Manchester United ou empate",
       "o": "1,13",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      },
      {
       "h": "19:45",
@@ -268,7 +428,9 @@
       "j": "Dundee United–Celtic",
       "m": "Dupla hipótese: Celtic ou empate",
       "o": "1,13",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "20:15",
@@ -276,7 +438,9 @@
       "j": "Ipswich–Chelsea",
       "m": "Dupla hipótese: Chelsea ou empate",
       "o": "1,14",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "0-4"
      }
     ]
    }
@@ -372,7 +536,7 @@
     "c": "t4",
     "total": "2,04",
     "e": "nao verificado",
-    "d": "1 de 3 pernas certas até agora",
+    "d": "2 de 3 pernas certas até agora",
     "legs": [
      {
       "h": "18:45",
@@ -390,7 +554,9 @@
       "j": "Manchester United–Sunderland",
       "m": "Dupla hipótese: Manchester United ou empate",
       "o": "1,13",
-      "comp": "Premier League"
+      "comp": "Premier League",
+      "r": "ok",
+      "x": "2-0"
      },
      {
       "h": "19:45",
@@ -635,8 +801,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "1,64",
-    "e": "nao verificado",
-    "d": "2 de 4 pernas certas até agora",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Crystal Palace–Arsenal (1-1); Marítimo–SC Braga (0-2); Dundee United–Celtic (1-2); St Johnstone–Hearts (0-0)",
     "legs": [
      {
       "h": "19:00",
@@ -664,7 +830,9 @@
       "j": "Dundee United–Celtic",
       "m": "Dupla hipótese: Celtic ou empate",
       "o": "1,11",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "1-2"
      },
      {
       "h": "19:45",
@@ -672,7 +840,9 @@
       "j": "St Johnstone–Hearts",
       "m": "Dupla hipótese: Hearts ou empate",
       "o": "1,12",
-      "comp": "Primeira Liga (Escócia)"
+      "comp": "Primeira Liga (Escócia)",
+      "r": "ok",
+      "x": "0-0"
      }
     ]
    }
