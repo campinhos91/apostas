@@ -1,52 +1,171 @@
 {
- "data": "Quinta-feira · 31 de dezembro de 2026",
+ "data": "Sexta-feira · 1 de janeiro de 2027",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "ontem": [
-  {"t": "Aposta simples segura", "e": "ganho", "d": "Todas as pernas certas: Marítimo–SC Braga (0-2)"},
-  {"t": "Múltipla segura", "e": "ganho", "d": "Todas as pernas certas: Marítimo–SC Braga (0-2); Gil Vicente–Arouca (1-1)"},
-  {"t": "Múltipla arriscada", "e": "ganho", "d": "Todas as pernas certas: SC Braga vence o Marítimo (0-2); Gil Vicente–Arouca (1-1); FC Porto–Nacional (3-1)"},
-  {"t": "Múltipla dos próximos dias", "e": "ganho", "d": "Todas as pernas certas: Fulham–Arsenal (1-2); Manchester United–Sunderland (2-0); Dundee United–Celtic (1-2); Ipswich–Chelsea (0-4)"}
+  {
+   "t": "Aposta simples segura",
+   "e": "ganho",
+   "d": "Todas as pernas certas: Al Ittihad Jeddah–Al Taawon (2-2)"
+  },
+  {
+   "t": "Múltipla segura",
+   "e": "perdido",
+   "d": "Falhou: Felgueiras–Estrela (2-0); Al Kholood–Al Hazm (1-3) · 1 certa"
+  },
+  {
+   "t": "Múltipla arriscada",
+   "e": "perdido",
+   "d": "Falhou: Felgueiras–Estrela (2-0); Al Kholood–Al Hazm (1-3); Al Ittihad Jeddah vence o Al Taawon (2-2) · 1 certa"
+  },
+  {
+   "t": "Múltipla dos próximos dias",
+   "e": "nao verificado",
+   "d": "Ainda sem resultados dos jogos"
+  }
  ],
  "hoje": [
-  {"c": "t1", "t": "Aposta simples segura", "risco": "baixo", "legs": [
-    {"h": "17:00", "j": "Al Ittihad Jeddah–Al Taawon", "m": "Dupla hipótese: Al Ittihad Jeddah ou empate", "o": "1,13", "comp": "Primeira Liga (Arábia Saudita)"}
-  ]},
-  {"c": "t2", "t": "Múltipla segura", "risco": "médio", "legs": [
-    {"h": "11:00", "j": "Felgueiras–Estrela", "m": "Dupla hipótese: Estrela ou empate", "o": "1,28", "comp": "Taça de Portugal"},
-    {"h": "13:10", "j": "Al Ittifaq–Al Faiha", "m": "Dupla hipótese: Al Ittifaq ou empate", "o": "1,25", "comp": "Primeira Liga (Arábia Saudita)"},
-    {"h": "15:10", "j": "Al Kholood–Al Hazm", "m": "Dupla hipótese: Al Kholood ou empate", "o": "1,28", "comp": "Primeira Liga (Arábia Saudita)"}
-  ]},
-  {"c": "t3", "t": "Múltipla arriscada", "risco": "alto", "extra": "falhar uma perde tudo", "legs": [
-    {"h": "11:00", "j": "Felgueiras–Estrela", "m": "Dupla hipótese: Estrela ou empate", "o": "1,28", "comp": "Taça de Portugal"},
-    {"h": "13:10", "j": "Al Ittifaq–Al Faiha", "m": "Dupla hipótese: Al Ittifaq ou empate", "o": "1,25", "comp": "Primeira Liga (Arábia Saudita)"},
-    {"h": "15:10", "j": "Al Kholood–Al Hazm", "m": "Dupla hipótese: Al Kholood ou empate", "o": "1,28", "comp": "Primeira Liga (Arábia Saudita)"},
-    {"h": "17:00", "j": "Al Ittihad Jeddah vence o Al Taawon", "m": "Resultado final", "o": "1,51", "comp": "Primeira Liga (Arábia Saudita)"}
-  ]}
+  {
+   "c": "t1",
+   "t": "Aposta simples segura",
+   "risco": "baixo",
+   "legs": [
+    {
+     "h": "15:00",
+     "j": "Birmingham–Portsmouth",
+     "m": "Dupla hipótese: Birmingham ou empate",
+     "o": "1,16",
+     "comp": "Championship"
+    }
+   ]
+  },
+  {
+   "c": "t2",
+   "t": "Múltipla segura",
+   "risco": "médio",
+   "legs": [
+    {
+     "h": "15:00",
+     "j": "Norwich City vence o Lincoln",
+     "m": "Resultado final",
+     "o": "1,60",
+     "comp": "Championship"
+    },
+    {
+     "h": "15:00",
+     "j": "West Bromwich–Stoke City",
+     "m": "Dupla hipótese: West Bromwich ou empate",
+     "o": "1,30",
+     "comp": "Championship"
+    }
+   ]
+  },
+  {
+   "c": "t3",
+   "t": "Múltipla arriscada",
+   "risco": "alto",
+   "extra": "falhar uma perde tudo",
+   "legs": [
+    {
+     "h": "15:00",
+     "j": "Birmingham–Portsmouth",
+     "m": "Dupla hipótese: Birmingham ou empate",
+     "o": "1,16",
+     "comp": "Championship"
+    },
+    {
+     "h": "15:00",
+     "j": "Norwich City vence o Lincoln",
+     "m": "Resultado final",
+     "o": "1,60",
+     "comp": "Championship"
+    },
+    {
+     "h": "15:00",
+     "j": "West Bromwich–Stoke City",
+     "m": "Dupla hipótese: West Bromwich ou empate",
+     "o": "1,30",
+     "comp": "Championship"
+    },
+    {
+     "h": "15:00",
+     "j": "Wrexham–Bolton",
+     "m": "Dupla hipótese: Wrexham ou empate",
+     "o": "1,22",
+     "comp": "Championship"
+    }
+   ]
+  }
  ],
  "proximos": [
-  {"c": "t4", "t": "Múltipla dos próximos dias", "risco": "médio", "legs": [
-   {"h": "15:00", "d": "SEX", "j": "Norwich City–Lincoln", "m": "Dupla hipótese: Norwich City ou empate", "o": "1,15", "comp": "Championship"},
-   {"h": "15:00", "d": "SÁB", "j": "Liverpool vence o Coventry", "m": "Resultado final", "o": "1,20", "comp": "Premier League"},
-   {"h": "15:00", "d": "SÁB", "j": "Arsenal vence o Ipswich", "m": "Resultado final", "o": "1,14", "comp": "Premier League"},
-   {"h": "14:00", "d": "DOM", "j": "Chelsea vence o Newcastle", "m": "Resultado final", "o": "1,70", "comp": "Premier League"},
-   {"h": "15:15", "d": "DOM", "j": "Real Madrid vence o Getafe", "m": "Resultado final", "o": "1,07", "comp": "La Liga"}
-  ]}
+  {
+   "c": "t4",
+   "t": "Múltipla dos próximos dias",
+   "risco": "médio",
+   "legs": [
+    {
+     "h": "15:00",
+     "d": "SÁB",
+     "j": "Arsenal vence o Ipswich",
+     "m": "Resultado final",
+     "o": "1,15",
+     "comp": "Premier League"
+    },
+    {
+     "h": "15:00",
+     "d": "SÁB",
+     "j": "Liverpool vence o Coventry",
+     "m": "Resultado final",
+     "o": "1,21",
+     "comp": "Premier League"
+    },
+    {
+     "h": "13:00",
+     "d": "DOM",
+     "j": "Villarreal vence o Sevilla",
+     "m": "Resultado final",
+     "o": "1,74",
+     "comp": "La Liga"
+    }
+   ]
+  }
  ],
  "amanha": [
-  {"h": "15:00", "d": "SEX", "j": "Middlesbrough vence o Preston", "m": "Resultado final", "o": "1,26", "comp": "Championship", "n": "Middlesbrough favorito claro em casa (61% no modelo) e lidera o confronto direto dos últimos jogos (4V-2E-2D)."},
-  {"h": "15:00", "d": "SEX", "j": "West Bromwich vence o Stoke", "m": "Resultado final", "o": "2,20", "comp": "Championship", "n": "Jogo equilibrado no modelo (48%/28%/24%), West Brom com vantagem mas Stoke pouco produtivo fora (só 41% dos jogos com mais de 2,5 golos)."},
-  {"h": "20:00", "d": "SEX", "j": "Leeds vence o Everton", "m": "Resultado final", "o": "1,74", "comp": "Premier League", "n": "Leeds favorito em casa (48% no modelo, 1X 76%), mas o confronto direto é equilibrado (1V-1E-1D nos últimos 3 jogos)."}
+  {
+   "h": "12:30",
+   "d": "SÁB",
+   "j": "Brighton vence o Manchester United",
+   "m": "Resultado final",
+   "o": "1,78",
+   "comp": "Premier League",
+   "n": "Brighton ganhou 20 e empatou 10 dos últimos 37 em casa (apenas 7 derrotas); Man Utd está 9V-14E-15D fora em 2 épocas. Modelo dá 53% ao Brighton, alinhado com a odd (56%)."
+  },
+  {
+   "h": "17:00",
+   "d": "SÁB",
+   "j": "Roma vence o Frosinone",
+   "m": "Resultado final",
+   "o": "1,43",
+   "comp": "Superliga (Itália)",
+   "n": "Roma venceu os 2 confrontos diretos recentes e tem 27V-6E-4D em casa em 2 épocas; Frosinone só tem 2V-2E-3D fora. Modelo dá 61% à Roma."
+  },
+  {
+   "h": "20:30",
+   "d": "SÁB",
+   "j": "Sporting CP vence o Santa Clara",
+   "m": "Resultado final",
+   "o": "1,32",
+   "comp": "Liga Portugal Betclic",
+   "n": "Sporting CP tem 26V-5E-3D em casa nas últimas 2 épocas e ganhou 5 dos últimos 6 confrontos diretos com o Santa Clara. Modelo dá 63%."
+  }
  ],
  "fora": [
-  ["Sunderland–Hull (1,93/3,20/3,70)", "jogo equilibrado no modelo (30%/29%/41%), sem seleção de baixo risco clara"],
-  ["Bournemouth–Aston Villa (2,17/3,48/2,85)", "modelo também equilibrado (39%/27%/35%), sem seleção de baixo risco clara"],
-  ["Rangers–Celtic (1,79/3,83/3,85)", "clássico escocês equilibrado no modelo (38%/26%/36%), odds também muito próximas"],
-  ["Dundee–Dundee United (2,78/3,65/2,23)", "modelo equilibrado (37%/26%/36%), sem confronto direto decisivo"],
-  ["Monza–Milan (4,50/3,70/1,65)", "Milan favorito claro fora (55% no modelo), fica fora por os boletins de hoje já estarem completos"],
-  ["Roma–Frosinone (1,41/5,10/5,10)", "Roma favorito claro (61% no modelo), fica fora por falta de espaço nos boletins"],
-  ["Vitoria Guimaraes–Rio Ave (1,50/4,00/5,40)", "modelo dá 52% ao Guimaraes em casa (1X 79%), fica fora por os boletins já estarem completos"],
-  ["Al Nassr–Al Hilal (1 jan)", "clássico saudita sem dados no modelo (liga não coberta) e sem informação fiável e atual de forma/lesões"],
-  ["Cobertura da Betclic", "betclic.pt dá 403 a partir da nuvem; usado betclic.com (1h à frente de Lisboa). Consultadas com jogos: Liga Portugal Betclic, Premier League, Championship, Primeira Liga (Escócia), Championship (Escócia), La Liga, Superliga (Itália), Ligue 1, Primeira Liga (Arábia Saudita), Taça de Portugal. Bundesliga e Eredivisie em pausa de inverno até 8/1. Taça de Rei de Espanha só com odd de vencedor do torneio, sem jogos da ronda atual. Primeira Liga (Roménia), (Argentina), (Brasil) e Superliga (Grécia) só têm jogos a partir de meados de janeiro, fora da janela. Liga dos Campeões só retoma a 19/1. Primeira Liga (Sérvia) e (Bulgária) sem jogos individuais disponíveis (403 ou só mercado de vencedor do campeonato). Liga das Nações e amigáveis de seleções sem jogos (fora de janela internacional). Não foram consultadas as restantes ligas menores (nórdicas, irlandesas, sul-americanas e asiáticas de menor expressão)."]
+  ["Middlesbrough–Preston (1,28)", "odd baixíssima mas o modelo só dá 59% de vitória ao Middlesbrough (a odd implica 78%); confronto direto renhido (4V 2E 2D em 8 jogos) - fica de fora por duvidoso"],
+  ["Real Madrid–Getafe (1,06)", "modelo dá só 74% ao Real Madrid apesar de a odd implicar mais de 90% - gap grande, fica de fora apesar da odd baixíssima"],
+  ["Chelsea–Newcastle (1,69)", "modelo dá só 45% ao Chelsea (a odd implica 59%); Newcastle tem 13V-7E-16D fora, fica de fora por duvidoso"],
+  ["Swansea–Charlton (1,52)", "modelo dá só 50% ao Swansea (a odd implica 66%) - gap de 16 pontos"],
+  ["Vitória Guimarães–Rio Ave (1,50)", "modelo dá só 52% (a odd implica 67%) - gap de 15 pontos"],
+  ["Millwall–Wolverhampton (2,05)", "sem favorito claro no modelo (34% Millwall, 28% empate, 37% Wolves)"],
+  ["Cobertura da Betclic", "consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Série A (Itália), Bundesliga, Ligue 1, Taça de Portugal e Taça de Inglaterra via betclic.com (betclic.pt deu 403); Bundesliga e Taça de Inglaterra só têm jogos a partir de 8/1, fora da janela dos próximos dias. Não foram consultadas as ligas secundárias (Escócia, Países Baixos, Bélgica, nórdicos, Brasil, Argentina, etc.) por as ligas principais terem chegado para os 4 boletins."]
  ]
 }

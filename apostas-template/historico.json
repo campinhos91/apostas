@@ -1,5 +1,120 @@
 [
  {
+  "dia": "2027-01-01",
+  "rotulo": "Sexta-feira · 1 de janeiro de 2027",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,16",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "Birmingham–Portsmouth",
+      "m": "Dupla hipótese: Birmingham ou empate",
+      "o": "1,16",
+      "comp": "Championship"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,08",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "Norwich City vence o Lincoln",
+      "m": "Resultado final",
+      "o": "1,60",
+      "comp": "Championship"
+     },
+     {
+      "h": "15:00",
+      "j": "West Bromwich–Stoke City",
+      "m": "Dupla hipótese: West Bromwich ou empate",
+      "o": "1,30",
+      "comp": "Championship"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,94",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "Birmingham–Portsmouth",
+      "m": "Dupla hipótese: Birmingham ou empate",
+      "o": "1,16",
+      "comp": "Championship"
+     },
+     {
+      "h": "15:00",
+      "j": "Norwich City vence o Lincoln",
+      "m": "Resultado final",
+      "o": "1,60",
+      "comp": "Championship"
+     },
+     {
+      "h": "15:00",
+      "j": "West Bromwich–Stoke City",
+      "m": "Dupla hipótese: West Bromwich ou empate",
+      "o": "1,30",
+      "comp": "Championship"
+     },
+     {
+      "h": "15:00",
+      "j": "Wrexham–Bolton",
+      "m": "Dupla hipótese: Wrexham ou empate",
+      "o": "1,22",
+      "comp": "Championship"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,42",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Arsenal vence o Ipswich",
+      "m": "Resultado final",
+      "o": "1,15",
+      "comp": "Premier League"
+     },
+     {
+      "h": "15:00",
+      "d": "SÁB",
+      "j": "Liverpool vence o Coventry",
+      "m": "Resultado final",
+      "o": "1,21",
+      "comp": "Premier League"
+     },
+     {
+      "h": "13:00",
+      "d": "DOM",
+      "j": "Villarreal vence o Sevilla",
+      "m": "Resultado final",
+      "o": "1,74",
+      "comp": "La Liga"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2026-12-31",
   "rotulo": "Quinta-feira · 31 de dezembro de 2026",
   "boletins": [
@@ -106,8 +221,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,86",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "15:00",
