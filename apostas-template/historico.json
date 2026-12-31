@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,13",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Al Ittihad Jeddah–Al Taawon (2-2)",
     "legs": [
      {
       "h": "17:00",
       "j": "Al Ittihad Jeddah–Al Taawon",
       "m": "Dupla hipótese: Al Ittihad Jeddah ou empate",
       "o": "1,13",
-      "comp": "Primeira Liga (Arábia Saudita)"
+      "comp": "Primeira Liga (Arábia Saudita)",
+      "r": "ok",
+      "x": "2-2"
      }
     ]
    },
@@ -24,7 +26,7 @@
     "c": "t2",
     "total": "2,05",
     "e": "perdido",
-    "d": "Falhou: Felgueiras–Estrela (2-0) · 1 certa, 1 por jogar",
+    "d": "Falhou: Felgueiras–Estrela (2-0); Al Kholood–Al Hazm (1-3) · 1 certa",
     "legs": [
      {
       "h": "11:00",
@@ -49,7 +51,9 @@
       "j": "Al Kholood–Al Hazm",
       "m": "Dupla hipótese: Al Kholood ou empate",
       "o": "1,28",
-      "comp": "Primeira Liga (Arábia Saudita)"
+      "comp": "Primeira Liga (Arábia Saudita)",
+      "r": "no",
+      "x": "1-3"
      }
     ]
    },
@@ -58,7 +62,7 @@
     "c": "t3",
     "total": "3,09",
     "e": "perdido",
-    "d": "Falhou: Felgueiras–Estrela (2-0) · 1 certa, 2 por jogar",
+    "d": "Falhou: Felgueiras–Estrela (2-0); Al Kholood–Al Hazm (1-3); Al Ittihad Jeddah vence o Al Taawon (2-2) · 1 certa",
     "legs": [
      {
       "h": "11:00",
@@ -83,14 +87,18 @@
       "j": "Al Kholood–Al Hazm",
       "m": "Dupla hipótese: Al Kholood ou empate",
       "o": "1,28",
-      "comp": "Primeira Liga (Arábia Saudita)"
+      "comp": "Primeira Liga (Arábia Saudita)",
+      "r": "no",
+      "x": "1-3"
      },
      {
       "h": "17:00",
       "j": "Al Ittihad Jeddah vence o Al Taawon",
       "m": "Resultado final",
       "o": "1,51",
-      "comp": "Primeira Liga (Arábia Saudita)"
+      "comp": "Primeira Liga (Arábia Saudita)",
+      "r": "no",
+      "x": "2-2"
      }
     ]
    },
