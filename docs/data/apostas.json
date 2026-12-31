@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T23:54:55+00:00",
+ "atualizado": "2026-12-31T13:54:58+00:00",
  "dia": "2026-12-31",
  "rotulo": "Quinta-feira · 31 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -260,15 +260,17 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,05",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Felgueiras–Estrela (2-0) · 0 certas, 2 por jogar",
      "legs": [
       {
        "h": "11:00",
        "j": "Felgueiras–Estrela",
        "m": "Dupla hipótese: Estrela ou empate",
        "o": "1,28",
-       "comp": "Taça de Portugal"
+       "comp": "Taça de Portugal",
+       "r": "no",
+       "x": "2-0"
       },
       {
        "h": "13:10",
@@ -290,15 +292,17 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "3,09",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Felgueiras–Estrela (2-0) · 0 certas, 3 por jogar",
      "legs": [
       {
        "h": "11:00",
        "j": "Felgueiras–Estrela",
        "m": "Dupla hipótese: Estrela ou empate",
        "o": "1,28",
-       "comp": "Taça de Portugal"
+       "comp": "Taça de Portugal",
+       "r": "no",
+       "x": "2-0"
       },
       {
        "h": "13:10",
@@ -13934,9 +13938,9 @@
   }
  ],
  "estatisticas": {
-  "decididos": 377,
+  "decididos": 379,
   "ganhos": 213,
-  "pernas": 663,
+  "pernas": 664,
   "pernas_ok": 481,
   "dias": 99,
   "odd_media": "1,37",
@@ -13950,17 +13954,17 @@
    },
    {
     "ok": 54,
-    "dec": 94,
+    "dec": 95,
     "pct": 57,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 40,
-    "dec": 92,
+    "dec": 93,
     "pct": 43,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 38,
@@ -14306,6 +14310,12 @@
     "dec": 2,
     "pct": 100,
     "nome": "Dupla hipótese: Lazio ou empate"
+   },
+   {
+    "ok": 0,
+    "dec": 1,
+    "pct": 0,
+    "nome": "Dupla hipótese: Estrela ou empate"
    },
    {
     "ok": 1,
@@ -14983,8 +14993,8 @@
    },
    {
     "ok": 121,
-    "dec": 160,
-    "pct": 76,
+    "dec": 161,
+    "pct": 75,
     "nome": "Odd de 1,26 a 1,45"
    },
    {
@@ -14997,10 +15007,10 @@
   "por_dia": [
    {
     "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "dec": 2,
+    "pct": 0,
     "nome": "Quinta-feira, 31 de dezembro",
-    "pend": 4
+    "pend": 2
    },
    {
     "ok": 4,

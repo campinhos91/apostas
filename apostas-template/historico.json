@@ -23,15 +23,17 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,05",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Felgueiras–Estrela (2-0) · 0 certas, 2 por jogar",
     "legs": [
      {
       "h": "11:00",
       "j": "Felgueiras–Estrela",
       "m": "Dupla hipótese: Estrela ou empate",
       "o": "1,28",
-      "comp": "Taça de Portugal"
+      "comp": "Taça de Portugal",
+      "r": "no",
+      "x": "2-0"
      },
      {
       "h": "13:10",
@@ -53,15 +55,17 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "3,09",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Felgueiras–Estrela (2-0) · 0 certas, 3 por jogar",
     "legs": [
      {
       "h": "11:00",
       "j": "Felgueiras–Estrela",
       "m": "Dupla hipótese: Estrela ou empate",
       "o": "1,28",
-      "comp": "Taça de Portugal"
+      "comp": "Taça de Portugal",
+      "r": "no",
+      "x": "2-0"
      },
      {
       "h": "13:10",
