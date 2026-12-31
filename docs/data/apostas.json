@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T13:54:58+00:00",
+ "atualizado": "2026-12-31T16:55:00+00:00",
  "dia": "2026-12-31",
  "rotulo": "Quinta-feira · 31 de dezembro de 2026",
  "titulo": "Apostas de hoje",
@@ -261,7 +261,7 @@
      "c": "t2",
      "total": "2,05",
      "e": "perdido",
-     "d": "Falhou: Felgueiras–Estrela (2-0) · 0 certas, 2 por jogar",
+     "d": "Falhou: Felgueiras–Estrela (2-0) · 1 certa, 1 por jogar",
      "legs": [
       {
        "h": "11:00",
@@ -277,7 +277,9 @@
        "j": "Al Ittifaq–Al Faiha",
        "m": "Dupla hipótese: Al Ittifaq ou empate",
        "o": "1,25",
-       "comp": "Primeira Liga (Arábia Saudita)"
+       "comp": "Primeira Liga (Arábia Saudita)",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "15:10",
@@ -293,7 +295,7 @@
      "c": "t3",
      "total": "3,09",
      "e": "perdido",
-     "d": "Falhou: Felgueiras–Estrela (2-0) · 0 certas, 3 por jogar",
+     "d": "Falhou: Felgueiras–Estrela (2-0) · 1 certa, 2 por jogar",
      "legs": [
       {
        "h": "11:00",
@@ -309,7 +311,9 @@
        "j": "Al Ittifaq–Al Faiha",
        "m": "Dupla hipótese: Al Ittifaq ou empate",
        "o": "1,25",
-       "comp": "Primeira Liga (Arábia Saudita)"
+       "comp": "Primeira Liga (Arábia Saudita)",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "15:10",
@@ -13940,8 +13944,8 @@
  "estatisticas": {
   "decididos": 379,
   "ganhos": 213,
-  "pernas": 664,
-  "pernas_ok": 481,
+  "pernas": 665,
+  "pernas_ok": 482,
   "dias": 99,
   "odd_media": "1,37",
   "tipos": [
@@ -14316,6 +14320,12 @@
     "dec": 1,
     "pct": 0,
     "nome": "Dupla hipótese: Estrela ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
+    "nome": "Dupla hipótese: Al Ittifaq ou empate"
    },
    {
     "ok": 1,
@@ -14986,8 +14996,8 @@
   ],
   "faixas": [
    {
-    "ok": 263,
-    "dec": 314,
+    "ok": 264,
+    "dec": 315,
     "pct": 84,
     "nome": "Odd até 1,25"
    },
