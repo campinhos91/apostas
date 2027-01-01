@@ -7,15 +7,17 @@
     "t": "Aposta simples segura",
     "c": "t1",
     "total": "1,16",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Birmingham–Portsmouth (2-1)",
     "legs": [
      {
       "h": "15:00",
       "j": "Birmingham–Portsmouth",
       "m": "Dupla hipótese: Birmingham ou empate",
       "o": "1,16",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "2-1"
      }
     ]
    },
@@ -23,22 +25,26 @@
     "t": "Múltipla segura",
     "c": "t2",
     "total": "2,08",
-    "e": "pendente",
-    "d": "",
+    "e": "ganho",
+    "d": "Todas as pernas certas: Norwich City vence o Lincoln (3-0); West Bromwich–Stoke City (1-0)",
     "legs": [
      {
       "h": "15:00",
       "j": "Norwich City vence o Lincoln",
       "m": "Resultado final",
       "o": "1,60",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "15:00",
       "j": "West Bromwich–Stoke City",
       "m": "Dupla hipótese: West Bromwich ou empate",
       "o": "1,30",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "1-0"
      }
     ]
    },
@@ -46,36 +52,44 @@
     "t": "Múltipla arriscada",
     "c": "t3",
     "total": "2,94",
-    "e": "pendente",
-    "d": "",
+    "e": "perdido",
+    "d": "Falhou: Wrexham–Bolton (1-2) · 3 certas",
     "legs": [
      {
       "h": "15:00",
       "j": "Birmingham–Portsmouth",
       "m": "Dupla hipótese: Birmingham ou empate",
       "o": "1,16",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "2-1"
      },
      {
       "h": "15:00",
       "j": "Norwich City vence o Lincoln",
       "m": "Resultado final",
       "o": "1,60",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "15:00",
       "j": "West Bromwich–Stoke City",
       "m": "Dupla hipótese: West Bromwich ou empate",
       "o": "1,30",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "15:00",
       "j": "Wrexham–Bolton",
       "m": "Dupla hipótese: Wrexham ou empate",
       "o": "1,22",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "no",
+      "x": "1-2"
      }
     ]
    },
@@ -222,7 +236,7 @@
     "c": "t4",
     "total": "2,86",
     "e": "nao verificado",
-    "d": "Ainda sem resultados dos jogos",
+    "d": "1 de 5 pernas certas até agora",
     "legs": [
      {
       "h": "15:00",
@@ -230,7 +244,9 @@
       "j": "Norwich City–Lincoln",
       "m": "Dupla hipótese: Norwich City ou empate",
       "o": "1,15",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "15:00",
@@ -393,7 +409,9 @@
       "j": "Norwich City–Lincoln",
       "m": "Dupla hipótese: Norwich City ou empate",
       "o": "1,15",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "3-0"
      },
      {
       "h": "15:00",
@@ -401,7 +419,9 @@
       "j": "West Bromwich–Stoke City",
       "m": "Dupla hipótese: West Bromwich ou empate",
       "o": "1,21",
-      "comp": "Championship"
+      "comp": "Championship",
+      "r": "ok",
+      "x": "1-0"
      },
      {
       "h": "17:00",

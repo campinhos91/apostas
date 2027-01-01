@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T23:19:08+00:00",
+ "atualizado": "2027-01-01T19:55:28+00:00",
  "dia": "2027-01-01",
  "rotulo": "Sexta-feira · 1 de janeiro de 2027",
  "titulo": "Apostas de hoje",
@@ -29,7 +29,7 @@
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "Ainda sem resultados dos jogos"
+   "d": "1 de 5 pernas certas até agora"
   }
  ],
  "hoje": [
@@ -213,15 +213,17 @@
      "t": "Aposta simples segura",
      "c": "t1",
      "total": "1,16",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Birmingham–Portsmouth (2-1)",
      "legs": [
       {
        "h": "15:00",
        "j": "Birmingham–Portsmouth",
        "m": "Dupla hipótese: Birmingham ou empate",
        "o": "1,16",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "2-1"
       }
      ]
     },
@@ -229,22 +231,26 @@
      "t": "Múltipla segura",
      "c": "t2",
      "total": "2,08",
-     "e": "pendente",
-     "d": "",
+     "e": "ganho",
+     "d": "Todas as pernas certas: Norwich City vence o Lincoln (3-0); West Bromwich–Stoke City (1-0)",
      "legs": [
       {
        "h": "15:00",
        "j": "Norwich City vence o Lincoln",
        "m": "Resultado final",
        "o": "1,60",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "3-0"
       },
       {
        "h": "15:00",
        "j": "West Bromwich–Stoke City",
        "m": "Dupla hipótese: West Bromwich ou empate",
        "o": "1,30",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "1-0"
       }
      ]
     },
@@ -252,36 +258,44 @@
      "t": "Múltipla arriscada",
      "c": "t3",
      "total": "2,94",
-     "e": "pendente",
-     "d": "",
+     "e": "perdido",
+     "d": "Falhou: Wrexham–Bolton (1-2) · 3 certas",
      "legs": [
       {
        "h": "15:00",
        "j": "Birmingham–Portsmouth",
        "m": "Dupla hipótese: Birmingham ou empate",
        "o": "1,16",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "2-1"
       },
       {
        "h": "15:00",
        "j": "Norwich City vence o Lincoln",
        "m": "Resultado final",
        "o": "1,60",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "3-0"
       },
       {
        "h": "15:00",
        "j": "West Bromwich–Stoke City",
        "m": "Dupla hipótese: West Bromwich ou empate",
        "o": "1,30",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "15:00",
        "j": "Wrexham–Bolton",
        "m": "Dupla hipótese: Wrexham ou empate",
        "o": "1,22",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "no",
+       "x": "1-2"
       }
      ]
     },
@@ -428,7 +442,7 @@
      "c": "t4",
      "total": "2,86",
      "e": "nao verificado",
-     "d": "Ainda sem resultados dos jogos",
+     "d": "1 de 5 pernas certas até agora",
      "legs": [
       {
        "h": "15:00",
@@ -436,7 +450,9 @@
        "j": "Norwich City–Lincoln",
        "m": "Dupla hipótese: Norwich City ou empate",
        "o": "1,15",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "3-0"
       },
       {
        "h": "15:00",
@@ -599,7 +615,9 @@
        "j": "Norwich City–Lincoln",
        "m": "Dupla hipótese: Norwich City ou empate",
        "o": "1,15",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "3-0"
       },
       {
        "h": "15:00",
@@ -607,7 +625,9 @@
        "j": "West Bromwich–Stoke City",
        "m": "Dupla hipótese: West Bromwich ou empate",
        "o": "1,21",
-       "comp": "Championship"
+       "comp": "Championship",
+       "r": "ok",
+       "x": "1-0"
       },
       {
        "h": "17:00",
@@ -14034,33 +14054,33 @@
   }
  ],
  "estatisticas": {
-  "decididos": 380,
-  "ganhos": 214,
-  "pernas": 668,
-  "pernas_ok": 483,
+  "decididos": 383,
+  "ganhos": 216,
+  "pernas": 673,
+  "pernas_ok": 487,
   "dias": 100,
   "odd_media": "1,36",
   "tipos": [
    {
-    "ok": 82,
-    "dec": 96,
-    "pct": 85,
+    "ok": 83,
+    "dec": 97,
+    "pct": 86,
     "nome": "Aposta simples segura",
-    "pend": 1
+    "pend": 0
    },
    {
-    "ok": 54,
-    "dec": 95,
+    "ok": 55,
+    "dec": 96,
     "pct": 57,
     "nome": "Múltipla segura",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 40,
-    "dec": 93,
+    "dec": 94,
     "pct": 43,
     "nome": "Múltipla arriscada",
-    "pend": 1
+    "pend": 0
    },
    {
     "ok": 38,
@@ -14072,8 +14092,8 @@
   ],
   "mercados": [
    {
-    "ok": 226,
-    "dec": 349,
+    "ok": 227,
+    "dec": 350,
     "pct": 65,
     "nome": "Resultado final"
    },
@@ -14232,6 +14252,18 @@
     "dec": 3,
     "pct": 100,
     "nome": "Dupla hipótese: Flamengo ou empate"
+   },
+   {
+    "ok": 2,
+    "dec": 2,
+    "pct": 100,
+    "nome": "Dupla hipótese: Birmingham ou empate"
+   },
+   {
+    "ok": 0,
+    "dec": 2,
+    "pct": 0,
+    "nome": "Dupla hipótese: Wrexham ou empate"
    },
    {
     "ok": 2,
@@ -14411,6 +14443,12 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
+    "nome": "Dupla hipótese: West Bromwich ou empate"
+   },
+   {
+    "ok": 1,
+    "dec": 1,
+    "pct": 100,
     "nome": "Dupla hipótese: Al Ittihad Jeddah ou empate"
    },
    {
@@ -14435,13 +14473,13 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: Hibernian ou empate"
+    "nome": "Dupla hipótese: Norwich City ou empate"
    },
    {
-    "ok": 0,
+    "ok": 1,
     "dec": 1,
-    "pct": 0,
-    "nome": "Dupla hipótese: Wrexham ou empate"
+    "pct": 100,
+    "nome": "Dupla hipótese: Hibernian ou empate"
    },
    {
     "ok": 1,
@@ -14897,12 +14935,6 @@
     "ok": 1,
     "dec": 1,
     "pct": 100,
-    "nome": "Dupla hipótese: Birmingham ou empate"
-   },
-   {
-    "ok": 1,
-    "dec": 1,
-    "pct": 100,
     "nome": "Dupla hipótese: Derby ou empate"
    },
    {
@@ -15100,8 +15132,8 @@
   ],
   "faixas": [
    {
-    "ok": 265,
-    "dec": 316,
+    "ok": 268,
+    "dec": 320,
     "pct": 84,
     "nome": "Odd até 1,25"
    },
@@ -15112,19 +15144,19 @@
     "nome": "Odd de 1,26 a 1,45"
    },
    {
-    "ok": 97,
-    "dec": 190,
+    "ok": 98,
+    "dec": 191,
     "pct": 51,
     "nome": "Odd acima de 1,45"
    }
   ],
   "por_dia": [
    {
-    "ok": 0,
-    "dec": 0,
-    "pct": null,
+    "ok": 2,
+    "dec": 3,
+    "pct": 67,
     "nome": "Sexta-feira, 1 de janeiro",
-    "pend": 4
+    "pend": 1
    },
    {
     "ok": 1,
