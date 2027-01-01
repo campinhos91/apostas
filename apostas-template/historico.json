@@ -1,5 +1,127 @@
 [
  {
+  "dia": "2027-01-02",
+  "rotulo": "Sábado · 2 de janeiro de 2027",
+  "boletins": [
+   {
+    "t": "Aposta simples segura",
+    "c": "t1",
+    "total": "1,12",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "Arsenal vence o Ipswich",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla segura",
+    "c": "t2",
+    "total": "2,36",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "15:00",
+      "j": "Brentford–Crystal Palace",
+      "m": "Dupla hipótese: Brentford ou empate",
+      "o": "1,13",
+      "comp": "Premier League"
+     },
+     {
+      "h": "17:00",
+      "j": "Roma–Frosinone",
+      "m": "Dupla hipótese: Roma ou empate",
+      "o": "1,13",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:00",
+      "j": "Monaco vence o Nice",
+      "m": "Resultado final",
+      "o": "1,85",
+      "comp": "Ligue 1"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla arriscada",
+    "c": "t3",
+    "total": "2,74",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "14:00",
+      "j": "Lazio vence o Fiorentina",
+      "m": "Resultado final",
+      "o": "1,95",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "15:00",
+      "j": "Arsenal vence o Ipswich",
+      "m": "Resultado final",
+      "o": "1,12",
+      "comp": "Premier League"
+     },
+     {
+      "h": "17:00",
+      "j": "Roma–Frosinone",
+      "m": "Dupla hipótese: Roma ou empate",
+      "o": "1,13",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "20:00",
+      "j": "Toulouse–Angers",
+      "m": "Dupla hipótese: Toulouse ou empate",
+      "o": "1,11",
+      "comp": "Ligue 1"
+     }
+    ]
+   },
+   {
+    "t": "Múltipla dos próximos dias",
+    "c": "t4",
+    "total": "2,84",
+    "e": "pendente",
+    "d": "",
+    "legs": [
+     {
+      "h": "11:30",
+      "d": "DOM",
+      "j": "Inter vence o Sassuolo",
+      "m": "Resultado final",
+      "o": "1,21",
+      "comp": "Superliga (Itália)"
+     },
+     {
+      "h": "13:00",
+      "d": "DOM",
+      "j": "Villarreal vence o Sevilha",
+      "m": "Resultado final",
+      "o": "1,74",
+      "comp": "La Liga"
+     },
+     {
+      "h": "15:15",
+      "d": "DOM",
+      "j": "Real Madrid vence o Getafe",
+      "m": "Resultado final",
+      "o": "1,35",
+      "comp": "La Liga"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "dia": "2027-01-01",
   "rotulo": "Sexta-feira · 1 de janeiro de 2027",
   "boletins": [
@@ -97,8 +219,8 @@
     "t": "Múltipla dos próximos dias",
     "c": "t4",
     "total": "2,42",
-    "e": "pendente",
-    "d": "",
+    "e": "nao verificado",
+    "d": "Ainda sem resultados dos jogos",
     "legs": [
      {
       "h": "15:00",

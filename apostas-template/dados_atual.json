@@ -1,27 +1,27 @@
 {
- "data": "Sexta-feira · 1 de janeiro de 2027",
+ "data": "Sábado · 2 de janeiro de 2027",
  "titulo": "Apostas de hoje",
  "provisorio": false,
  "ontem": [
   {
    "t": "Aposta simples segura",
    "e": "ganho",
-   "d": "Todas as pernas certas: Al Ittihad Jeddah–Al Taawon (2-2)"
+   "d": "Todas as pernas certas: Birmingham–Portsmouth (2-1)"
   },
   {
    "t": "Múltipla segura",
-   "e": "perdido",
-   "d": "Falhou: Felgueiras–Estrela (2-0); Al Kholood–Al Hazm (1-3) · 1 certa"
+   "e": "ganho",
+   "d": "Todas as pernas certas: Norwich City vence o Lincoln (3-0); West Bromwich–Stoke City (1-0)"
   },
   {
    "t": "Múltipla arriscada",
    "e": "perdido",
-   "d": "Falhou: Felgueiras–Estrela (2-0); Al Kholood–Al Hazm (1-3); Al Ittihad Jeddah vence o Al Taawon (2-2) · 1 certa"
+   "d": "Falhou: Wrexham–Bolton (1-2) · 3 certas"
   },
   {
    "t": "Múltipla dos próximos dias",
    "e": "nao verificado",
-   "d": "1 de 5 pernas certas até agora"
+   "d": "Ainda sem resultados dos jogos"
   }
  ],
  "hoje": [
@@ -32,10 +32,10 @@
    "legs": [
     {
      "h": "15:00",
-     "j": "Birmingham–Portsmouth",
-     "m": "Dupla hipótese: Birmingham ou empate",
-     "o": "1,16",
-     "comp": "Championship"
+     "j": "Arsenal vence o Ipswich",
+     "m": "Resultado final",
+     "o": "1,12",
+     "comp": "Premier League"
     }
    ]
   },
@@ -46,17 +46,24 @@
    "legs": [
     {
      "h": "15:00",
-     "j": "Norwich City vence o Lincoln",
-     "m": "Resultado final",
-     "o": "1,60",
-     "comp": "Championship"
+     "j": "Brentford–Crystal Palace",
+     "m": "Dupla hipótese: Brentford ou empate",
+     "o": "1,13",
+     "comp": "Premier League"
     },
     {
-     "h": "15:00",
-     "j": "West Bromwich–Stoke City",
-     "m": "Dupla hipótese: West Bromwich ou empate",
-     "o": "1,30",
-     "comp": "Championship"
+     "h": "17:00",
+     "j": "Roma–Frosinone",
+     "m": "Dupla hipótese: Roma ou empate",
+     "o": "1,13",
+     "comp": "Superliga (Itália)"
+    },
+    {
+     "h": "20:00",
+     "j": "Monaco vence o Nice",
+     "m": "Resultado final",
+     "o": "1,85",
+     "comp": "Ligue 1"
     }
    ]
   },
@@ -67,32 +74,32 @@
    "extra": "falhar uma perde tudo",
    "legs": [
     {
-     "h": "15:00",
-     "j": "Birmingham–Portsmouth",
-     "m": "Dupla hipótese: Birmingham ou empate",
-     "o": "1,16",
-     "comp": "Championship"
-    },
-    {
-     "h": "15:00",
-     "j": "Norwich City vence o Lincoln",
+     "h": "14:00",
+     "j": "Lazio vence o Fiorentina",
      "m": "Resultado final",
-     "o": "1,60",
-     "comp": "Championship"
+     "o": "1,95",
+     "comp": "Superliga (Itália)"
     },
     {
      "h": "15:00",
-     "j": "West Bromwich–Stoke City",
-     "m": "Dupla hipótese: West Bromwich ou empate",
-     "o": "1,30",
-     "comp": "Championship"
+     "j": "Arsenal vence o Ipswich",
+     "m": "Resultado final",
+     "o": "1,12",
+     "comp": "Premier League"
     },
     {
-     "h": "15:00",
-     "j": "Wrexham–Bolton",
-     "m": "Dupla hipótese: Wrexham ou empate",
-     "o": "1,22",
-     "comp": "Championship"
+     "h": "17:00",
+     "j": "Roma–Frosinone",
+     "m": "Dupla hipótese: Roma ou empate",
+     "o": "1,13",
+     "comp": "Superliga (Itália)"
+    },
+    {
+     "h": "20:00",
+     "j": "Toulouse–Angers",
+     "m": "Dupla hipótese: Toulouse ou empate",
+     "o": "1,11",
+     "comp": "Ligue 1"
     }
    ]
   }
@@ -104,27 +111,27 @@
    "risco": "médio",
    "legs": [
     {
-     "h": "15:00",
-     "d": "SÁB",
-     "j": "Arsenal vence o Ipswich",
-     "m": "Resultado final",
-     "o": "1,15",
-     "comp": "Premier League"
-    },
-    {
-     "h": "15:00",
-     "d": "SÁB",
-     "j": "Liverpool vence o Coventry",
+     "h": "11:30",
+     "d": "DOM",
+     "j": "Inter vence o Sassuolo",
      "m": "Resultado final",
      "o": "1,21",
-     "comp": "Premier League"
+     "comp": "Superliga (Itália)"
     },
     {
      "h": "13:00",
      "d": "DOM",
-     "j": "Villarreal vence o Sevilla",
+     "j": "Villarreal vence o Sevilha",
      "m": "Resultado final",
      "o": "1,74",
+     "comp": "La Liga"
+    },
+    {
+     "h": "15:15",
+     "d": "DOM",
+     "j": "Real Madrid vence o Getafe",
+     "m": "Resultado final",
+     "o": "1,35",
      "comp": "La Liga"
     }
    ]
@@ -132,40 +139,49 @@
  ],
  "amanha": [
   {
-   "h": "12:30",
-   "d": "SÁB",
-   "j": "Brighton vence o Manchester United",
+   "h": "14:00",
+   "d": "DOM",
+   "j": "Atalanta vence o Udinese",
    "m": "Resultado final",
-   "o": "1,78",
-   "comp": "Premier League",
-   "n": "Brighton ganhou 20 e empatou 10 dos últimos 37 em casa (apenas 7 derrotas); Man Utd está 9V-14E-15D fora em 2 épocas. Modelo dá 53% ao Brighton, alinhado com a odd (56%)."
+   "o": "1,98",
+   "comp": "Superliga (Itália)",
+   "n": "Atalanta tem 15V-11E-9D fora nas últimas 2 épocas; Udinese só 10V-8E-19D em casa e o confronto direto é equilibrado (1V 5E 2D para Udinese). Modelo dá 50% à Atalanta, alinhado com a odd (50%)."
   },
   {
-   "h": "17:00",
-   "d": "SÁB",
-   "j": "Roma vence o Frosinone",
+   "h": "16:15",
+   "d": "DOM",
+   "j": "Lille vence o Estrasburgo",
    "m": "Resultado final",
-   "o": "1,43",
-   "comp": "Superliga (Itália)",
-   "n": "Roma venceu os 2 confrontos diretos recentes e tem 27V-6E-4D em casa em 2 épocas; Frosinone só tem 2V-2E-3D fora. Modelo dá 61% à Roma."
+   "o": "1,79",
+   "comp": "Ligue 1",
+   "n": "Lille tem 18V-10E-6D em casa nas últimas 2 épocas; Estrasburgo é irregular fora (13V-7E-14D) e perdeu 4 dos 8 confrontos diretos recentes. Modelo dá 49% ao Lille, perto da odd (56%)."
+  },
+  {
+   "h": "16:30",
+   "d": "DOM",
+   "j": "Manchester City vence o Tottenham",
+   "m": "Resultado final",
+   "o": "1,62",
+   "comp": "Premier League",
+   "n": "Man City tem 28V-6E-4D em casa nas últimas 2 épocas e marca em média 2,4 golos; Tottenham está 11V-8E-18D fora. Modelo dá 62% ao City, alinhado com a odd (62%)."
   },
   {
    "h": "20:30",
-   "d": "SÁB",
-   "j": "Sporting CP vence o Santa Clara",
+   "d": "DOM",
+   "j": "Vitória SC vence o Rio Ave",
    "m": "Resultado final",
-   "o": "1,32",
+   "o": "1,55",
    "comp": "Liga Portugal Betclic",
-   "n": "Sporting CP tem 26V-5E-3D em casa nas últimas 2 épocas e ganhou 5 dos últimos 6 confrontos diretos com o Santa Clara. Modelo dá 63%."
+   "n": "Vitória SC tem 16V-10E-9D em casa nas últimas 2 épocas e ganhou 5 dos últimos 8 confrontos diretos com o Rio Ave, que é irregular fora (9V-10E-14D). Modelo dá 52%, abaixo da odd (65%) - seguir com alguma cautela."
   }
  ],
  "fora": [
-  ["Middlesbrough–Preston (1,28)", "odd baixíssima mas o modelo só dá 59% de vitória ao Middlesbrough (a odd implica 78%); confronto direto renhido (4V 2E 2D em 8 jogos) - fica de fora por duvidoso"],
-  ["Real Madrid–Getafe (1,06)", "modelo dá só 74% ao Real Madrid apesar de a odd implicar mais de 90% - gap grande, fica de fora apesar da odd baixíssima"],
-  ["Chelsea–Newcastle (1,69)", "modelo dá só 45% ao Chelsea (a odd implica 59%); Newcastle tem 13V-7E-16D fora, fica de fora por duvidoso"],
-  ["Swansea–Charlton (1,52)", "modelo dá só 50% ao Swansea (a odd implica 66%) - gap de 16 pontos"],
-  ["Vitória Guimarães–Rio Ave (1,50)", "modelo dá só 52% (a odd implica 67%) - gap de 15 pontos"],
-  ["Millwall–Wolverhampton (2,05)", "sem favorito claro no modelo (34% Millwall, 28% empate, 37% Wolves)"],
-  ["Cobertura da Betclic", "consultadas Liga Portugal Betclic, Premier League, Championship, La Liga, Série A (Itália), Bundesliga, Ligue 1, Taça de Portugal e Taça de Inglaterra via betclic.com (betclic.pt deu 403); Bundesliga e Taça de Inglaterra só têm jogos a partir de 8/1, fora da janela dos próximos dias. Não foram consultadas as ligas secundárias (Escócia, Países Baixos, Bélgica, nórdicos, Brasil, Argentina, etc.) por as ligas principais terem chegado para os 4 boletins."]
+  ["Espanyol–Barcelona (1,13 no Barcelona)", "modelo dá só 64% ao Barcelona apesar de a odd implicar 88% - gap de 24 pontos, fica de fora por duvidoso"],
+  ["Real Sociedad–Osasuna (1,57)", "modelo dá só 49% à Real Sociedad (a odd implica 64%) - gap de 15 pontos"],
+  ["Lens–PSG (1,53 no PSG)", "modelo dá só 47% ao PSG apesar de a odd implicar 65% - gap de 18 pontos"],
+  ["Como–Lecce (1,22 no Como)", "modelo dá 67% ao Como mas a odd implica 82% - gap de 15 pontos"],
+  ["Rayo Vallecano–Atlético Madrid (1,61 no Atlético)", "modelo dá só 48% ao Atlético (a odd implica 62%) - gap de 14 pontos"],
+  ["Moreirense–Académico Viseu", "sem favorito claro no modelo: 34% Moreirense, 28% empate, 38% Académico Viseu"],
+  ["Cobertura da Betclic", "consultadas em betclic.pt (sem 403): Liga Portugal Betclic, Premier League, La Liga, Superliga (Itália), Ligue 1, Bundesliga (só a partir de 8/1, fora da janela), Eredivisie (só a partir de 8/1), Liga dos Campeões (só a partir de 19/1) e Championship (só a partir de 15/1, fora da janela); a página de Monaco–Nice devolveu 403 ao pedir os mercados extra, por isso essa perna ficou só com 'Resultado final'. Não foram consultadas as ligas secundárias (Escócia, Bélgica, nórdicos, Brasil, Argentina, MLS, etc.) por as principais terem chegado para os 4 boletins."]
  ]
 }
